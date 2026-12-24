@@ -72,6 +72,31 @@ Known limits:
   Scored once, after the practice run, with no changes afterwards.
 - **A stricter score**: how many known problems the quote found *and* backed with a shop note it had read.
 
+## Results, round two (the final test)
+
+Run once on 24 December 2026 with claude-sonnet-5-6. Raw quotes: `results/round-2.json`.
+
+| Version | Average error | Underquoted by over 10% | Overpriced for a fixed problem | Problems backed by a shop note | Tokens in, per quote |
+|---|---|---|---|---|---|
+| Enquiry only | 13.6% | 21 of 40 | 0 of 6 | 0 of 28 | 261 |
+| Hours table | 9.7% | 11 of 40 | 2 of 6 | 0 of 28 | 823 |
+| Meko, shop notes only | 4.5% | 0 of 40 | 0 of 6 | 27 of 28 | 4,189 |
+| **Gaffer (Meko notes and debriefs)** | **4.5%** | **0 of 40** | **0 of 6** | **28 of 28** | **12,696** |
+| Every note pasted in | 4.3% | 0 of 40 | 0 of 6 | 28 of 28 | 25,799 |
+
+No version overpriced a clean job by more than 10%. Gaffer beats the hours table by 5.2 points (95% bootstrap interval
+2.7 to 7.8).
+
+What it doesn't show:
+
+- **The debriefs didn't improve accuracy here.** Shop notes alone did as well on a third of the tokens. The debriefs also
+  cost about 81,000 tokens once, up front.
+- **The galvanising enquiries were too easy.** They say "zinc" and "dipping", and so do the shop notes. The check for reused
+  wording looked for four-word runs and missed single words. In the practice set, which says "galvanised" and "hot dip",
+  round one's search backed 19 of 28 problems and Gaffer backed 28 of 28. That gap mixes two changes: the debriefs, and
+  keeping quote records out of the shop's memory.
+- One run, on synthetic jobs.
+
 ## Run it
 
 1. In Vercel, set `ANTHROPIC_API_KEY`, `MEKO_TOKEN` and `RUN_PASSWORD` for Production, then deploy.
