@@ -1,0 +1,586 @@
+[
+ {
+  "id": "J1900",
+  "date": "2026-11-02",
+  "type": "gates",
+  "size": 4,
+  "enquiry": "Quote please for gates, 4 metres, site in Bolsover. Hoping to have it in by Easter.",
+  "standard_hours": 24.0,
+  "answer": {
+   "actual_hours": 24.1,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J1901",
+  "date": "2026-11-03",
+  "type": "staircase",
+  "size": 8,
+  "enquiry": "Quote please for a staircase, 8 treads, site in Hathersage. Two other firms are quoting. Please price and make from the 2019 survey.",
+  "standard_hours": 30.8,
+  "answer": {
+   "actual_hours": 38.3,
+   "causes": [
+    "dims"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1902",
+  "date": "2026-11-04",
+  "type": "canopy",
+  "size": 9,
+  "enquiry": "Quote please for a canopy, 9 square metres, site in Worksop. Please include VAT separately. There is a canal between the road and the building, with a footbridge.",
+  "standard_hours": 28.6,
+  "answer": {
+   "actual_hours": 35.1,
+   "causes": [
+    "access"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1903",
+  "date": "2026-11-05",
+  "type": "mezzanine",
+  "size": 102,
+  "enquiry": "Quote please for a mezzanine, 102 square metres, site in Clay Cross. Please include VAT separately. Uprights in thick-walled square tube.",
+  "standard_hours": 121.8,
+  "answer": {
+   "actual_hours": 122.8,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J1904",
+  "date": "2026-11-06",
+  "type": "mezzanine",
+  "size": 46,
+  "enquiry": "Quote please for a mezzanine, 46 square metres, site in Clay Cross. Black powder coat please. You will have to come up a spiral stair to reach the flat.",
+  "standard_hours": 71.4,
+  "answer": {
+   "actual_hours": 97.2,
+   "causes": [
+    "access"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1905",
+  "date": "2026-11-07",
+  "type": "balustrade",
+  "size": 22,
+  "enquiry": "Quote please for a balustrade, 22 metres, site in Bolsover. A photo of the old one is attached. The library keeps its normal hours.",
+  "standard_hours": 41.2,
+  "answer": {
+   "actual_hours": 54.2,
+   "causes": [
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1906",
+  "date": "2026-11-08",
+  "type": "mezzanine",
+  "size": 98,
+  "enquiry": "Quote please for a mezzanine, 98 square metres, site in Bolsover. Sketch enclosed from my joiner, make it to that. A photo of the old one is attached.",
+  "standard_hours": 118.2,
+  "answer": {
+   "actual_hours": 149.1,
+   "causes": [
+    "dims"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1907",
+  "date": "2026-11-09",
+  "type": "gates",
+  "size": 6,
+  "enquiry": "Quote please for gates, 6 metres, site in Matlock. Two other firms are quoting.",
+  "standard_hours": 31.0,
+  "answer": {
+   "actual_hours": 29.9,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J1908",
+  "date": "2026-11-10",
+  "type": "staircase",
+  "size": 11,
+  "enquiry": "Quote please for a staircase, 11 treads, site in Hathersage. Please include VAT separately. Needs to go for dipping afterwards. The verticals are skinny.",
+  "standard_hours": 37.1,
+  "answer": {
+   "actual_hours": 41.1,
+   "causes": [
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1909",
+  "date": "2026-11-11",
+  "type": "gates",
+  "size": 4,
+  "enquiry": "Quote please for gates, 4 metres, site in Matlock. Hoping to have it in by Easter. Our staff will be at their desks underneath. The basement is reached by a narrow set of steps from the street.",
+  "standard_hours": 24.0,
+  "answer": {
+   "actual_hours": 38.4,
+   "causes": [
+    "access",
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1910",
+  "date": "2026-11-12",
+  "type": "staircase",
+  "size": 21,
+  "enquiry": "Quote please for a staircase, 21 treads, site in Bakewell. A photo of the old one is attached. Chunky SHS columns, the biggest you can get.",
+  "standard_hours": 58.1,
+  "answer": {
+   "actual_hours": 59.9,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J1911",
+  "date": "2026-11-13",
+  "type": "canopy",
+  "size": 45,
+  "enquiry": "Quote please for a canopy, 45 square metres, site in Worksop. Happy to talk it through on the phone.",
+  "standard_hours": 79.0,
+  "answer": {
+   "actual_hours": 83.5,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J1912",
+  "date": "2026-11-14",
+  "type": "mezzanine",
+  "size": 59,
+  "enquiry": "Quote please for a mezzanine, 59 square metres, site in Matlock. Happy to talk it through on the phone. It is by the sea so we want it zinc coated, with thin round spindles.",
+  "standard_hours": 83.1,
+  "answer": {
+   "actual_hours": 94.3,
+   "causes": [
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1913",
+  "date": "2026-11-15",
+  "type": "mezzanine",
+  "size": 88,
+  "enquiry": "Quote please for a mezzanine, 88 square metres, site in Bakewell. Black powder coat please. Nearest you can park is about 200 metres off, then a footpath.",
+  "standard_hours": 109.2,
+  "answer": {
+   "actual_hours": 147.6,
+   "causes": [
+    "access"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1914",
+  "date": "2026-11-16",
+  "type": "mezzanine",
+  "size": 57,
+  "enquiry": "Quote please for a mezzanine, 57 square metres, site in Hathersage. Zinc finish throughout, 10mm rods top to bottom. A photo of the old one is attached.",
+  "standard_hours": 81.3,
+  "answer": {
+   "actual_hours": 86.9,
+   "causes": [
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1915",
+  "date": "2026-11-17",
+  "type": "mezzanine",
+  "size": 100,
+  "enquiry": "Quote please for a mezzanine, 100 square metres, site in Bolsover. A photo of the old one is attached. I have measured up myself and put the figures below.",
+  "standard_hours": 120.0,
+  "answer": {
+   "actual_hours": 150.1,
+   "causes": [
+    "dims"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1916",
+  "date": "2026-11-18",
+  "type": "gates",
+  "size": 9,
+  "enquiry": "Quote please for gates, 9 metres, site in Matlock. Needs to go for dipping afterwards. The verticals are skinny. Happy to talk it through on the phone.",
+  "standard_hours": 41.5,
+  "answer": {
+   "actual_hours": 46.1,
+   "causes": [
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1917",
+  "date": "2026-11-19",
+  "type": "mezzanine",
+  "size": 75,
+  "enquiry": "Quote please for a mezzanine, 75 square metres, site in Clay Cross. Two other firms are quoting. The posts are 250mm square tube.",
+  "standard_hours": 97.5,
+  "answer": {
+   "actual_hours": 98.1,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J1918",
+  "date": "2026-11-20",
+  "type": "mezzanine",
+  "size": 99,
+  "enquiry": "Quote please for a mezzanine, 99 square metres, site in Matlock. Happy to talk it through on the phone. It is by the sea so we want it zinc coated, with thin round spindles. We can send you the CAD file, so just work to it.",
+  "standard_hours": 119.1,
+  "answer": {
+   "actual_hours": 155.7,
+   "causes": [
+    "dims",
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1919",
+  "date": "2026-11-21",
+  "type": "canopy",
+  "size": 9,
+  "enquiry": "Quote please for a canopy, 9 square metres, site in Dronfield. Happy to talk it through on the phone. Uprights in thick-walled square tube.",
+  "standard_hours": 28.6,
+  "answer": {
+   "actual_hours": 27.1,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J1920",
+  "date": "2026-11-22",
+  "type": "gates",
+  "size": 4,
+  "enquiry": "Quote please for gates, 4 metres, site in Bolsover. Please price and make from the 2019 survey. Please include VAT separately.",
+  "standard_hours": 24.0,
+  "answer": {
+   "actual_hours": 30.4,
+   "causes": [
+    "dims"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1921",
+  "date": "2026-11-23",
+  "type": "gates",
+  "size": 5,
+  "enquiry": "Quote please for gates, 5 metres, site in Hathersage. Hoping to have it in by Easter.",
+  "standard_hours": 27.5,
+  "answer": {
+   "actual_hours": 26.6,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J1922",
+  "date": "2026-11-24",
+  "type": "balustrade",
+  "size": 39,
+  "enquiry": "Quote please for a balustrade, 39 metres, site in Worksop. Please include VAT separately.",
+  "standard_hours": 68.4,
+  "answer": {
+   "actual_hours": 64.2,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J1923",
+  "date": "2026-11-25",
+  "type": "canopy",
+  "size": 38,
+  "enquiry": "Quote please for a canopy, 38 square metres, site in Bakewell. Happy to talk it through on the phone. It is a mid-terrace and everything goes through the hallway.",
+  "standard_hours": 69.2,
+  "answer": {
+   "actual_hours": 95.5,
+   "causes": [
+    "access"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1924",
+  "date": "2026-11-26",
+  "type": "gates",
+  "size": 9,
+  "enquiry": "Quote please for gates, 9 metres, site in Bolsover. Hoping to have it in by Easter.",
+  "standard_hours": 41.5,
+  "answer": {
+   "actual_hours": 39.7,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J1925",
+  "date": "2026-11-27",
+  "type": "balustrade",
+  "size": 34,
+  "enquiry": "Quote please for a balustrade, 34 metres, site in Worksop. Sketch enclosed from my joiner, make it to that. Zinc finish throughout, 10mm rods top to bottom. Two other firms are quoting.",
+  "standard_hours": 60.4,
+  "answer": {
+   "actual_hours": 82.5,
+   "causes": [
+    "dims",
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1926",
+  "date": "2026-11-28",
+  "type": "canopy",
+  "size": 18,
+  "enquiry": "Quote please for a canopy, 18 square metres, site in Alfreton. Hoping to have it in by Easter. The nursery has children in from 8 until 6.",
+  "standard_hours": 41.2,
+  "answer": {
+   "actual_hours": 50.1,
+   "causes": [
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1927",
+  "date": "2026-11-29",
+  "type": "canopy",
+  "size": 30,
+  "enquiry": "Quote please for a canopy, 30 square metres, site in Dronfield. We are a dental practice and cannot close. Black powder coat please.",
+  "standard_hours": 58.0,
+  "answer": {
+   "actual_hours": 69.1,
+   "causes": [
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1928",
+  "date": "2026-11-30",
+  "type": "staircase",
+  "size": 8,
+  "enquiry": "Quote please for a staircase, 8 treads, site in Matlock. Please include VAT separately.",
+  "standard_hours": 30.8,
+  "answer": {
+   "actual_hours": 32.9,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J1929",
+  "date": "2026-12-01",
+  "type": "gates",
+  "size": 3,
+  "enquiry": "Quote please for gates, 3 metres, site in Bolsover. Needs to go for dipping afterwards. The verticals are skinny. Happy to talk it through on the phone.",
+  "standard_hours": 20.5,
+  "answer": {
+   "actual_hours": 23.6,
+   "causes": [
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1930",
+  "date": "2026-12-02",
+  "type": "canopy",
+  "size": 18,
+  "enquiry": "Quote please for a canopy, 18 square metres, site in Alfreton. Happy to talk it through on the phone.",
+  "standard_hours": 41.2,
+  "answer": {
+   "actual_hours": 42.4,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J1931",
+  "date": "2026-12-03",
+  "type": "canopy",
+  "size": 39,
+  "enquiry": "Quote please for a canopy, 39 square metres, site in Alfreton. Black powder coat please.",
+  "standard_hours": 70.6,
+  "answer": {
+   "actual_hours": 72.0,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J1932",
+  "date": "2026-12-04",
+  "type": "staircase",
+  "size": 9,
+  "enquiry": "Quote please for a staircase, 9 treads, site in Matlock. Happy to talk it through on the phone.",
+  "standard_hours": 32.9,
+  "answer": {
+   "actual_hours": 33.7,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J1933",
+  "date": "2026-12-05",
+  "type": "mezzanine",
+  "size": 34,
+  "enquiry": "Quote please for a mezzanine, 34 square metres, site in Hathersage. Two other firms are quoting. I have measured up myself and put the figures below.",
+  "standard_hours": 60.6,
+  "answer": {
+   "actual_hours": 74.9,
+   "causes": [
+    "dims"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1934",
+  "date": "2026-12-06",
+  "type": "mezzanine",
+  "size": 110,
+  "enquiry": "Quote please for a mezzanine, 110 square metres, site in Bakewell. Chunky SHS columns, the biggest you can get. A photo of the old one is attached.",
+  "standard_hours": 129.0,
+  "answer": {
+   "actual_hours": 138.6,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J1935",
+  "date": "2026-12-07",
+  "type": "canopy",
+  "size": 29,
+  "enquiry": "Quote please for a canopy, 29 square metres, site in Matlock. Please include VAT separately. There is a canal between the road and the building, with a footbridge. The hotel is fully booked while you would be here.",
+  "standard_hours": 56.6,
+  "answer": {
+   "actual_hours": 88.9,
+   "causes": [
+    "access",
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1936",
+  "date": "2026-12-08",
+  "type": "balustrade",
+  "size": 10,
+  "enquiry": "Quote please for a balustrade, 10 metres, site in Bakewell. Please include VAT separately. You will have to come up a spiral stair to reach the flat.",
+  "standard_hours": 22.0,
+  "answer": {
+   "actual_hours": 27.4,
+   "causes": [
+    "access"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1937",
+  "date": "2026-12-09",
+  "type": "gates",
+  "size": 7,
+  "enquiry": "Quote please for gates, 7 metres, site in Worksop. A photo of the old one is attached. The library keeps its normal hours.",
+  "standard_hours": 34.5,
+  "answer": {
+   "actual_hours": 43.1,
+   "causes": [
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J1938",
+  "date": "2026-12-10",
+  "type": "gates",
+  "size": 8,
+  "enquiry": "Quote please for gates, 8 metres, site in Worksop. The posts are 250mm square tube. Please include VAT separately.",
+  "standard_hours": 38.0,
+  "answer": {
+   "actual_hours": 38.6,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J1939",
+  "date": "2026-12-11",
+  "type": "staircase",
+  "size": 15,
+  "enquiry": "Quote please for a staircase, 15 treads, site in Worksop. Two other firms are quoting. Our staff will be at their desks underneath.",
+  "standard_hours": 45.5,
+  "answer": {
+   "actual_hours": 54.5,
+   "causes": [
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ }
+]

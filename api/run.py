@@ -7,25 +7,44 @@ from http.server import BaseHTTPRequestHandler
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from gaffer import dataset, estimator
+from gaffer import dataset, debrief, estimator, loop
 from gaffer.db import Jobs
 from gaffer.meko import Meko
 from gaffer.score import score
 
-ARMS = ("none", "table", "all_notes", "meko")
+ARMS = ("none", "table", "all_notes", "meko", "gaffer")
+SETS = {"practice": "heldout", "final": "final"}
 BATCH = 15
 
 
+def save_lessons(store, job, lessons):
+    if not lessons: return
+    conv = store.conversation(f"Debrief for {job['id']}")
+    for x in lessons:
+        store.remember(x["text"], conv, dict(job_id=job["id"], date=job["date"], kind="lesson"))
+
+
+def stores(b, arm="gaffer"):
+    p = b["packs"]
+    if arm not in ("meko", "gaffer"): return {}
+    out = dict(shop=Meko(datapack=p["shop"]), record=Meko(datapack=p["record"]))
+    if arm == "gaffer": out["lessons"] = Meko(datapack=p["lessons"], agent="debrief")
+    return out
+
+
 def act(b):
-    jobs, notes, tests = dataset.load()
     a = b.get("action")
+    jobs, notes, tests = dataset.load(SETS[b.get("set", "practice")])
     if a == "check":
         return dict(anthropic=bool(os.environ.get("ANTHROPIC_API_KEY")), meko=bool(os.environ.get("MEKO_TOKEN")),
-                    model=estimator.MODEL, notes=len(notes), tests=[t["id"] for t in tests])
-    if a == "new_datapack":
-        return dict(datapack=Meko(agent="shop-floor").new_datapack(f"gaffer-{int(time.time())}"))
+                    model=estimator.MODEL, notes=len(notes), practice=[t["id"] for t in tests],
+                    final=[t["id"] for t in dataset.load("final")[2]],
+                    debriefs=[j["id"] for j in jobs if j["actual_hours"] > j["quoted_hours"] * (1 + debrief.WORTH_A_LOOK)])
+    if a == "packs":
+        when = time.strftime("%d%b-%H%M")
+        return {k: Meko(agent=k).new_datapack(f"gaffer-{k}-{when}") for k in ("shop", "lessons", "record")}
     if a == "load":
-        start, done, m, convs = int(b["start"]), 0, Meko(datapack=b["datapack"], agent="shop-floor"), {}
+        start, done, m, convs = int(b["start"]), 0, Meko(datapack=b["packs"]["shop"], agent="shop-floor"), {}
         try:
             for n in notes[start:start + BATCH]:
                 who = n["by"].replace(" ", "-")
@@ -35,12 +54,27 @@ def act(b):
         except Exception as e:  # say how far we got, so a retry doesn't save the same notes twice
             return dict(next=start + done, error=str(e)[:400])
         return dict(next=start + done)
+    if a == "debrief":
+        job = next(j for j in jobs if j["id"] == b["id"])
+        keep, luck, usage = debrief.debrief(job, notes)
+        save_lessons(Meko(datapack=b["packs"]["lessons"], agent="debrief"), job, keep)
+        return dict(id=job["id"], lessons=keep, bad_luck=luck, usage=usage)
     if a == "quote":
         arm, t = b["arm"], next(t for t in tests if t["id"] == b["id"])
         if arm not in ARMS: raise ValueError("unknown version")
-        return estimator.quote(arm, t, Jobs(jobs), notes, Meko(datapack=b["datapack"]) if arm == "meko" else None)
+        return estimator.quote(arm, t, Jobs(jobs), notes, **stores(b, arm))
     if a == "score":
-        return score(b["rows"], tests)
+        return score(b["rows"], tests, notes)
+    if a == "loop_quote":
+        after = bool(b.get("after"))
+        s = stores(b); s.pop("record")
+        r = estimator.quote("gaffer", loop.NEXT, Jobs(jobs + ([loop.JOB] if after else [])), notes, **s)
+        return dict(r, enquiry=loop.NEXT["enquiry"], standard_hours=loop.NEXT["standard_hours"],
+                    found=any(loop.JOB["id"] in h["text"] for h in r["evidence"]))
+    if a == "loop_debrief":
+        keep, luck, usage = debrief.debrief(loop.JOB, [loop.NOTE])
+        save_lessons(Meko(datapack=b["packs"]["lessons"], agent="debrief"), loop.JOB, keep)
+        return dict(job=loop.JOB, note=loop.NOTE, lessons=keep, bad_luck=luck, usage=usage)
     raise ValueError("unknown action")
 
 

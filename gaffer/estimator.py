@@ -17,16 +17,16 @@ def job_line(j):
     return f"{j['id']} [{j['date']}] size {j['size']:g}, quoted {j['quoted']:g}h, actual {j['actual']:g}h: {j['enquiry']}"
 
 
-def ask(prompt):
+def ask(prompt, system=None):
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", json.dumps(dict(
-        model=MODEL, max_tokens=2000, system=SYSTEM, messages=[dict(role="user", content=prompt)])).encode(),
+        model=MODEL, max_tokens=2000, system=system or SYSTEM, messages=[dict(role="user", content=prompt)])).encode(),
         {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01",
          "content-type": "application/json"})
     with urllib.request.urlopen(req, timeout=180) as r:
         d = json.load(r)
     text = "".join(b.get("text", "") for b in d["content"])
     out = json.loads(re.search(r"\{.*\}", text, re.S).group())
-    out["hours"] = float(out["hours"])
+    if "hours" in out: out["hours"] = float(out["hours"])
     return out, dict(input=d["usage"]["input_tokens"], output=d["usage"]["output_tokens"])
 
 
@@ -44,25 +44,37 @@ def queries(t):
     return (parts[1:] or parts) + [f"what went wrong making or fitting a {t['type']}", "workshop equipment changes"]
 
 
-def quote(arm, t, db, notes=(), meko=None, llm=ask):
-    prompt, hits, conv = base_prompt(t), [], None
+def search_all(t, *stores):
+    """Ask every question of every store. A failed quote can be retried, so errors are left to rise."""
+    seen = {}
+    for store in stores:
+        conv = store.conversation(f"Looking up {t['id']}")
+        for q in queries(t):
+            for h in store.search(q, conv): seen.setdefault(h["text"], dict(h, asked=q, store=store.agent))
+    return list(seen.values())
+
+
+def quote(arm, t, db, notes=(), shop=None, lessons=None, record=None, llm=ask):
+    """shop, lessons and record are three separate Meko datapacks.
+
+    Quotes are recorded apart from the shop's memory. Meko turns saved conversations into memories, so
+    keeping them together lets the estimator read its own old quotes back as if the shop had said them.
+    """
+    prompt, hits = base_prompt(t), []
     if arm != "none":
         rows = db.similar(t["type"], t["size"])
-        if arm == "meko":
-            conv = meko.conversation(f"Quote {t['id']}")
-            seen = {}
-            for q in queries(t):
-                for h in meko.search(q, conv): seen.setdefault(h["text"], h)
-            hits = list(seen.values())
-            rows += [r for r in db.by_ids(re.findall(r"J\d{4}", " ".join(seen))) if r["id"] not in {x["id"] for x in rows}]
+        if arm in ("meko", "gaffer"):
+            hits = search_all(t, *([shop, lessons] if arm == "gaffer" else [shop]))
+            rows += [r for r in db.by_ids(re.findall(r"J\d{4}", " ".join(h["text"] for h in hits))) if r["id"] not in {x["id"] for x in rows}]
         if arm == "all_notes":
             rows = db.by_ids([r[0] for r in db.q("SELECT id FROM jobs")])
         prompt += table(rows)
     if arm == "all_notes": prompt += "\nSHOP NOTES\n" + "\n".join(map(note_line, notes))
-    if arm == "meko": prompt += "\nWHAT THE SHOP REMEMBERS\n" + "\n".join(h["text"] for h in hits)
+    if arm in ("meko", "gaffer"): prompt += "\nWHAT THE SHOP REMEMBERS\n" + "\n".join(h["text"] for h in hits)
     out, usage = llm(prompt)
-    if arm == "meko":
+    if record:
+        conv = record.conversation(f"Quote {t['id']}")
         why = "; ".join(f"{r['why']} (+{r['extra_hours']}h, {', '.join(r['job_ids'])})" for r in out["reasons"]) or "Standard hours, no reason to change."
-        meko.trace(conv, t["enquiry"], f"{out['hours']:g} hours", why, dict(quote_id=t["id"], memory_ids=[h["id"] for h in hits]))
-        meko.file(f"{t['id']}-quote.json", dict(enquiry=t["enquiry"], quote=out, evidence=hits), conv)
+        record.trace(conv, t["enquiry"], f"{out['hours']:g} hours", why, dict(quote_id=t["id"], memory_ids=[h["id"] for h in hits]))
+        record.file(f"{t['id']}-quote.json", dict(enquiry=t["enquiry"], quote=out, evidence=hits), conv)
     return dict(id=t["id"], arm=arm, hours=out["hours"], reasons=out["reasons"], usage=usage, evidence=hits)

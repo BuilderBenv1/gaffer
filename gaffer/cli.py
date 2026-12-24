@@ -45,11 +45,11 @@ def main(a):
         print(f"Now put this in .env: MEKO_DATAPACK_ID={m.datapack}")
     elif a[:1] == ["run"] and len(a) > 1 and a[1] in ARMS:
         arm, todo = a[1], tests[:int(a[a.index("--limit") + 1])] if "--limit" in a else tests
-        db, m = Jobs(jobs), Meko() if arm == "meko" else None
+        db, m = Jobs(jobs), Meko() if arm == "meko" else None  # needs the notes loaded; the full test runs from /lab.html
         OUT.mkdir(exist_ok=True); f = OUT / f"{arm}.json"
         rows = []
         for t in todo:
-            rows.append(quote(arm, t, db, notes, m)); print(t["id"], rows[-1]["hours"])
+            rows.append(quote(arm, t, db, notes, shop=m)); print(t["id"], rows[-1]["hours"])
             f.write_text(json.dumps(dict(model=MODEL, rows=rows), indent=1))
         if len(rows) == len(tests): print(json.dumps(score(rows, tests), indent=1))
     elif a[:1] == ["report"]:

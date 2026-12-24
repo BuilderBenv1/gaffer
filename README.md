@@ -57,25 +57,28 @@ Known limits:
 - One run, on synthetic jobs. The enquiries reuse a small set of phrases, which makes matching easier than real life.
 - Search returned a galvanising note for only 1 of the 7 galvanised jobs, because the notes never say "galvanised".
   The estimator mostly recovered by spotting the pattern in the hours table, so those reasons have weaker evidence.
+- Meko turned the saved quote records into memories of its own, and 37 of the 40 Meko quotes saw at least one. They held
+  earlier test enquiries, never hours or answers. Quote records now go in a separate datapack.
+- Counting only problems backed by a shop note the agent had read: 19 of 28 for Meko, 28 of 28 for pasting everything in.
 - These 40 jobs are now used for development. Any improved version must be scored on new jobs with new wording.
 
-## Run it on Vercel
+## Round two: what changed
 
-1. In the Vercel project settings, add `ANTHROPIC_API_KEY`, `MEKO_TOKEN` and `RUN_PASSWORD` (letters and numbers),
-   then redeploy so they take effect.
-2. Open the site, enter the password, load the notes, try three, then run the full test.
-3. Download the results. They're only kept in your browser until you do.
+- **Debrief agent** (`gaffer/debrief.py`). For each job that ran over, it links the shop note to what the customer had
+  asked for, so "came back like a banana" is filed with "galvanised, thin bars". It must point to a real note, which is
+  copied word for word. Bad luck is set aside.
+- **Three datapacks**: shop notes, lessons, and quote records.
+- **A final test** (`data/final.json`): 40 new enquiries in wording that appears nowhere in the history or the first 40.
+  Scored once, after the practice run, with no changes afterwards.
+- **A stricter score**: how many known problems the quote found *and* backed with a shop note it had read.
 
-## Run it on your computer
+## Run it
 
-Python 3.10 or newer. No packages needed.
+1. In Vercel, set `ANTHROPIC_API_KEY`, `MEKO_TOKEN` and `RUN_PASSWORD` for Production, then deploy.
+2. Open `/lab.html`, enter the password and work down the steps.
+3. Download the results, save them in `results/`, and run `python -m gaffer.story results/<file>.json` to update the site.
 
-1. Copy `.env.example` to `.env`. Add an Anthropic API key and a Meko Cloud key (Settings > API Keys).
-2. Check the set-up: `python -m unittest tests.test_all`
-3. Load the notes into Meko: `python -m gaffer.cli load`, then put the datapack ID it prints in `.env`.
-4. Try three jobs first: `python -m gaffer.cli run meko --limit 3`
-5. Run all four: `python -m gaffer.cli run none`, then `table`, `all_notes` and `meko`.
-6. Compare: `python -m gaffer.cli report`
+Checks: `python -m unittest tests.test_all`. No packages needed.
 
 ## Decision rule, set before any results
 
@@ -86,14 +89,13 @@ Stop or rethink if `table` does as well. Don't change the test data after seeing
 
 | Part | Use |
 |---|---|
-| Memory | One entry per shop note, written by the role that said it (fitter, welder, site lead...) |
-| `context_search` | One search per detail in the enquiry, plus one for workshop changes |
+| Memory | Shop notes, written by the role that said them, and lessons from the debrief agent |
+| `context_search` | One search per detail in the enquiry, plus workshop changes, across notes and lessons |
 | Conversations and traces | One per quote, with the reasons and the memory IDs behind it |
 | Artifacts | The full quote and its evidence, saved as JSON |
+| Separate datapacks | Shop notes, lessons and quote records, so an agent can't mistake its own quotes for shop knowledge |
 
 ## Still to build
 
 - Job hours in Postgres inside Meko Cloud (the code takes a `DATABASE_URL`, but this is untested)
-- Closing the loop: a finished job's debrief goes into memory and changes the next quote
-- The quote screen: hours, each reason, and a click through to the note behind it
-- Results table, demo video under 5 minutes, screenshots, thumbnail
+- Demo video under 5 minutes, screenshots, thumbnail

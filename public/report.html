@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gaffer audit report</title><link rel="stylesheet" href="/style.css">
+<style>.q{border-top:2px solid var(--ink);padding:20px 0}.q ul{margin:0 0 12px}.sum{font-weight:650}main{padding-top:36px}</style></head><body><main class="in">
+<p class="noprint"><a href="/">Back to Gaffer</a></p><h1>Audit report</h1><p id="intro">Loading.</p><p class="noprint"><button onclick="print()">Print or save as PDF</button></p><div id="all"></div></main>
+<script src="/common.js"></script><script>
+story.then(d=>{$("intro").textContent=`Every quote from the test, built from what Gaffer recorded at the time: the enquiry, the decision, the reasons and the shop notes behind them. ${d.quotes.length} quotes, priced by ${d.model}. All jobs are made up.`;
+ $("all").append(...d.quotes.map(q=>{const y=q.found.filter(n=>n.counted),weak=q.reasons.filter(r=>+r.extra>0).flatMap(r=>r.jobs).filter(j=>!j.noted),u=el("ul","",y.map(n=>el("li","",`“${n.text}” ${cap(n.by)}, ${day(n.date)}, job ${n.job}`)));
+  return el("section","q",el("h3","",`${q.id}: ${q.ask}`),el("p","sum",`Standard ${h(q.standard)}h. Gaffer quoted ${h(q.hours)}h. The job took ${h(q.actual)}h, so the quote was ${verdict(q)}.`),q.reasons.length?q.reasons.map(reason):el("p","","No reason found to change the standard hours."),y.length?[el("p","sum","Shop notes behind it"),u]:null,weak.length?el("p","mute",`Hours only, no shop note found: ${weak.map(j=>j.id).join(", ")}.`):null,el("p","mute",`Searched ${q.asked.length} ways and got back ${q.returned} memories.`))}))}).catch(()=>$("intro").textContent="The recorded quotes didn't load. Refresh the page to try again.");
+</script></body></html>

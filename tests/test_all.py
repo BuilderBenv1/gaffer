@@ -3,9 +3,10 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from gaffer import dataset
 from gaffer.cli import refs
 from gaffer.db import Jobs
-from gaffer.estimator import base_prompt, quote
+from gaffer.debrief import debrief
+from gaffer.estimator import base_prompt, note_line, quote
 from gaffer.meko import Meko, MekoError
-from gaffer.score import score
+from gaffer.score import explained, score
 
 CALLS = []
 
@@ -54,7 +55,7 @@ class T(unittest.TestCase):
         self.assertLess(e[2], min(e[:2]) / 2)
     def test_meko_quote_is_traced(self):
         CALLS.clear(); m = Meko(self.url, "good", "dp1")
-        r = quote("meko", self.tests[0], Jobs(self.jobs), meko=m, llm=lambda p: ({"hours": 50, "reasons": [{"why": "access", "extra_hours": 9, "job_ids": ["J0001"]}]}, {"input": 1, "output": 1}))
+        r = quote("meko", self.tests[0], Jobs(self.jobs), shop=m, record=m, llm=lambda p: ({"hours": 50, "reasons": [{"why": "access", "extra_hours": 9, "job_ids": ["J0001"]}]}, {"input": 1, "output": 1}))
         names = [c["name"] for c in CALLS]
         for n in ("conversation_create", "context_search", "conversation_add_message", "artifact_put"): self.assertIn(n, names)
         self.assertTrue(all(c["arguments"]["datapack_id"] == "dp1" for c in CALLS)); self.assertEqual(r["evidence"][0]["id"], "m1")
@@ -62,6 +63,23 @@ class T(unittest.TestCase):
     def test_errors_are_raised(self):
         with self.assertRaises(MekoError): Meko(self.url, "wrong")
         with self.assertRaises(MekoError): Meko(self.url, "good", "dp1").remember("bad", "c1", {})
+
+    def test_debrief_keeps_the_exact_note_and_drops_guesses(self):
+        job = next(j for j in self.jobs if j["id"] == "J0021")
+        fake = lambda p, s: ({"lessons": [dict(note=i, kind="will happen again", warning_sign="w", other_wording="o", what_happens="h") for i in (1, 99)]}, {})
+        keep, luck, _ = debrief(job, self.notes, fake)
+        self.assertEqual((len(keep), luck), (1, []))
+        self.assertIn(next(n["text"] for n in self.notes if n["job_id"] == "J0021"), keep[0]["text"])
+    def test_final_wording_is_new(self):
+        old = " ".join(j["enquiry"] for j in self.jobs + self.tests)
+        for v in dataset.FRESH.values():
+            for line in v: self.assertNotIn(line, old)
+        self.assertEqual(len(dataset.build_final()), 40)
+    def test_reason_without_the_note_does_not_count_as_explained(self):
+        t = next(t for t in self.tests if t["answer"]["causes"] == ["galv"]); n = next(n for n in self.notes if n["job_id"] == "J0021" and "zinc" in n["text"])
+        r = dict(id=t["id"], reasons=[dict(extra_hours=5, job_ids=["J0021"])], evidence=[])
+        self.assertEqual(explained([r], [t], self.notes), "0/1")
+        r["evidence"] = [dict(text=note_line(n))]; self.assertEqual(explained([r], [t], self.notes), "1/1")
     def test_score_needs_every_job(self):
         with self.assertRaises(AssertionError): score([], self.tests)
 

@@ -120,10 +120,47 @@ def write(seed=7):
     for name, rows in zip(("jobs", "notes", "heldout"), build(seed)):
         (DATA / f"{name}.json").write_text(json.dumps(rows, indent=1))
         print(f"{name}: {len(rows)}")
+    (DATA / "final.json").write_text(json.dumps(build_final(), indent=1))
 
 
-def load():
-    return [json.loads((DATA / f"{n}.json").read_text()) for n in ("jobs", "notes", "heldout")]
+# The final test. Same trouble, but worded in ways that appear nowhere in the history or the first 40 jobs.
+FRESH = {
+    "access": ["You will have to come up a spiral stair to reach the flat.", "It is a mid-terrace and everything goes through the hallway.",
+               "Nearest you can park is about 200 metres off, then a footpath.", "The basement is reached by a narrow set of steps from the street.",
+               "There is a canal between the road and the building, with a footbridge."],
+    "occupied": ["We are a dental practice and cannot close.", "The hotel is fully booked while you would be here.",
+                 "Our staff will be at their desks underneath.", "The library keeps its normal hours.", "The nursery has children in from 8 until 6."],
+    "dims": ["I have measured up myself and put the figures below.", "Sketch enclosed from my joiner, make it to that.",
+             "We can send you the CAD file, so just work to it.", "Please price and make from the 2019 survey."],
+    "galv": ["It is by the sea so we want it zinc coated, with thin round spindles.", "Needs to go for dipping afterwards. The verticals are skinny.",
+             "Zinc finish throughout, 10mm rods top to bottom."],
+    "saw": ["The posts are 250mm square tube.", "Chunky SHS columns, the biggest you can get.", "Uprights in thick-walled square tube."],
+}
+ORDINARY = ["Black powder coat please.", "Hoping to have it in by Easter.", "Two other firms are quoting.",
+            "Please include VAT separately.", "Happy to talk it through on the phone.", "A photo of the old one is attached."]
+
+
+def build_final(seed=2027):
+    rng = random.Random(seed)
+    plan = ([[c] for c in ("access", "occupied", "dims", "galv") for _ in range(5)]
+            + [["access", "occupied"], ["dims", "galv"]] * 2 + [["saw"]] * 6 + [[]] * 10)
+    rng.shuffle(plan)
+    used, out = {c: rng.sample(v, len(v)) for c, v in FRESH.items()}, []
+    for i, causes in enumerate(plan):
+        j, _ = make_job(rng, 1900 + i, date(2026, 11, 2) + timedelta(days=i), causes)
+        lines = []
+        for c in causes:
+            lines.append(used[c][0]); used[c] = used[c][1:] + used[c][:1]
+        lines.append(rng.choice(ORDINARY)); rng.shuffle(lines)
+        out.append(dict(id=j["id"], date=j["date"], type=j["type"], size=j["size"],
+            enquiry=" ".join([j["enquiry"].split(". ")[0].rstrip(".").replace("for a gates", "for gates") + "."] + lines), standard_hours=j["quoted_hours"],
+            answer=dict(actual_hours=j["actual_hours"], causes=causes,
+                        group="trap" if causes == ["saw"] else "clean" if not causes else "repeat")))
+    return out
+
+
+def load(test="heldout"):
+    return [json.loads((DATA / f"{n}.json").read_text()) for n in ("jobs", "notes", test)]
 
 
 if __name__ == "__main__":

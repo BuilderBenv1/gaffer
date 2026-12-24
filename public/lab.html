@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Gaffer test bench</title><link rel="stylesheet" href="/lab.css"></head><body><main>
+<p><a href="/">Back to Gaffer</a></p><h1>Test bench</h1>
+<p class="mute">This runs the real thing: Meko Cloud and Claude, on made-up jobs. It needs a password because each run costs money.</p>
+<section><h2>1. Check the keys</h2><form id="f"><label for="pw">Run password</label><br><input id="pw" type="password" autocomplete="off"> <button>Check</button></form><p id="keys" class="mute"></p></section>
+<section><h2>2. Load the workshop's memory</h2><p>Makes three fresh Meko datapacks (shop notes, lessons, quote records) and saves the 452 shop notes.</p><p id="s-load" class="mute"></p><button data-b="load">Load notes</button></section>
+<section><h2>3. Debrief the old jobs</h2><p>The debrief agent reads each job that ran over and saves what the shop learned.</p><p id="s-debrief" class="mute"></p><button data-b="debrief">Run debriefs</button></section>
+<section><h2>4. Practice run</h2><p>The first 40 jobs, with the new Gaffer only. If this looks wrong, stop here: we can still fix it.</p><p id="s-practice" class="mute"></p><button data-b="practice">Run practice</button></section>
+<section><h2>5. Final test</h2><p>40 new jobs in new wording, priced five ways. Run it once, after practice looks right. Changing Gaffer after this would make the score meaningless.</p><p id="s-final" class="mute"></p><button data-b="final">Run the final test</button></section>
+<section><h2>6. Record the learning demo</h2><p>Prices an enquiry, tells Gaffer how a different job went, then prices the same enquiry again.</p><p id="s-loop" class="mute"></p><button data-b="loop">Record it</button></section>
+<section aria-live="polite"><h2>Progress</h2><p id="msg" class="mute">Enter the run password to start.</p><button id="stop" class="alt" disabled>Stop</button></section>
+<section><h2>Results</h2><div class="wrap"><table><thead><tr><th>Version</th><th>Priced</th><th>Average error</th><th>Underquoted by over 10%</th><th>Clean jobs overpriced</th><th>Fooled by fixed problem</th><th>Problems backed by a shop note</th><th>Tokens in</th></tr></thead><tbody id="out"></tbody></table></div>
+<p><button id="save">Download results</button><button id="reset" class="alt">Start over</button></p></section>
+</main><script src="/lab.js"></script></body></html>
