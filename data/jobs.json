@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "J0001",
+  "date": "2025-01-06",
+  "type": "gates",
+  "size": 8,
+  "enquiry": "Quote please for a gates, 8 metres, site in Hathersage. The school will be open throughout.",
+  "quoted_hours": 38.0,
+  "actual_hours": 51.3
+ },
+ {
+  "id": "J0002",
+  "date": "2025-01-10",
+  "type": "balustrade",
+  "size": 9,
+  "enquiry": "Quote please for a balustrade, 9 metres, site in Dronfield. Terraced property, no vehicle access to the back.",
+  "quoted_hours": 20.4,
+  "actual_hours": 27.5
+ },
+ {
+  "id": "J0003",
+  "date": "2025-01-14",
+  "type": "canopy",
+  "size": 27,
+  "enquiry": "Quote please for a canopy, 27 square metres, site in Worksop. Entry to the rear is down a ginnel about 900mm wide.",
+  "quoted_hours": 53.8,
+  "actual_hours": 67.0
+ },
+ {
+  "id": "J0004",
+  "date": "2025-01-18",
+  "type": "gates",
+  "size": 7,
+  "enquiry": "Quote please for a gates, 7 metres, site in Bakewell.",
+  "quoted_hours": 34.5,
+  "actual_hours": 33.7
+ },
+ {
+  "id": "J0005",
+  "date": "2025-01-22",
+  "type": "mezzanine",
+  "size": 82,
+  "enquiry": "Quote please for a mezzanine, 82 square metres, site in Bolsover.",
+  "quoted_hours": 103.8,
+  "actual_hours": 121.3
+ },
+ {
+  "id": "J0006",
+  "date": "2025-01-26",
+  "type": "canopy",
+  "size": 37,
+  "enquiry": "Quote please for a canopy, 37 square metres, site in Bolsover. Main members in heavy box section.",
+  "quoted_hours": 67.8,
+  "actual_hours": 93.2
+ },
+ {
+  "id": "J0007",
+  "date": "2025-01-30",
+  "type": "mezzanine",
+  "size": 27,
+  "enquiry": "Quote please for a mezzanine, 27 square metres, site in Bolsover.",
+  "quoted_hours": 54.3,
+  "actual_hours": 56.2
+ },
+ {
+  "id": "J0008",
+  "date": "2025-02-03",
+  "type": "balustrade",
+  "size": 34,
+  "enquiry": "Quote please for a balustrade, 34 metres, site in Matlock. To be galvanised, 12mm uprights at full height. Third floor, the lift is passenger size only.",
+  "quoted_hours": 60.4,
+  "actual_hours": 89.4
+ },
+ {
+  "id": "J0009",
+  "date": "2025-02-08",
+  "type": "staircase",
+  "size": 15,
+  "enquiry": "Quote please for a staircase, 15 treads, site in Dronfield. Frame in 200 x 200 hollow section.",
+  "quoted_hours": 45.5,
+  "actual_hours": 57.1
+ },
+ {
+  "id": "J0010",
+  "date": "2025-02-12",
+  "type": "gates",
+  "size": 6,
+  "enquiry": "Quote please for a gates, 6 metres, site in Alfreton.",
+  "quoted_hours": 31.0,
+  "actual_hours": 36.4
+ },
+ {
+  "id": "J0011",
+  "date": "2025-02-16",
+  "type": "gates",
+  "size": 4,
+  "enquiry": "Quote please for a gates, 4 metres, site in Bolsover.",
+  "quoted_hours": 24.0,
+  "actual_hours": 25.0
+ },
+ {
+  "id": "J0012",
+  "date": "2025-02-20",
+  "type": "canopy",
+  "size": 9,
+  "enquiry": "Quote please for a canopy, 9 square metres, site in Bolsover.",
+  "quoted_hours": 28.6,
+  "actual_hours": 35.5
+ },
+ {
+  "id": "J0013",
+  "date": "2025-02-24",
+  "type": "gates",
+  "size": 3,
+  "enquiry": "Quote please for a gates, 3 metres, site in Bakewell. Frame in 200 x 200 hollow section.",
+  "quoted_hours": 20.5,
+  "actual_hours": 26.3
+ },
+ {
+  "id": "J0014",
+  "date": "2025-02-28",
+  "type": "canopy",
+  "size": 31,
+  "enquiry": "Quote please for a canopy, 31 square metres, site in Matlock.",
+  "quoted_hours": 59.4,
+  "actual_hours": 78.4
+ },
+ {
+  "id": "J0015",
+  "date": "2025-03-04",
+  "type": "balustrade",
+  "size": 18,
+  "enquiry": "Quote please for a balustrade, 18 metres, site in Worksop.",
+  "quoted_hours": 34.8,
+  "actual_hours": 42.8
+ },
+ {
+  "id": "J0016",
+  "date": "2025-03-08",
+  "type": "gates",
+  "size": 5,
+  "enquiry": "Quote please for a gates, 5 metres, site in Worksop.",
+  "quoted_hours": 27.5,
+  "actual_hours": 25.6
+ },
+ {
+  "id": "J0017",
+  "date": "2025-03-13",
+  "type": "balustrade",
+  "size": 27,
+  "enquiry": "Quote please for a balustrade, 27 metres, site in Bakewell. Hot dip finish, long slender infill bars.",
+  "quoted_hours": 49.2,
+  "actual_hours": 59.0
+ },
+ {
+  "id": "J0018",
+  "date": "2025-03-17",
+  "type": "balustrade",
+  "size": 16,
+  "enquiry": "Quote please for a balustrade, 16 metres, site in Matlock.",
+  "quoted_hours": 31.6,
+  "actual_hours": 42.6
+ },
+ {
+  "id": "J0019",
+  "date": "2025-03-21",
+  "type": "staircase",
+  "size": 8,
+  "enquiry": "Quote please for a staircase, 8 treads, site in Matlock. The school will be open throughout.",
+  "quoted_hours": 30.8,
+  "actual_hours": 39.6
+ },
+ {
+  "id": "J0020",
+  "date": "2025-03-25",
+  "type": "balustrade",
+  "size": 9,
+  "enquiry": "Quote please for a balustrade, 9 metres, site in Bakewell. To be galvanised, 12mm uprights at full height.",
+  "quoted_hours": 20.4,
+  "actual_hours": 22.6
+ },
+ {
+  "id": "J0021",
+  "date": "2025-03-29",
+  "type": "canopy",
+  "size": 15,
+  "enquiry": "Quote please for a canopy, 15 square metres, site in Bolsover. To be galvanised, 12mm uprights at full height.",
+  "quoted_hours": 37.0,
+  "actual_hours": 42.2
+ },
+ {
+  "id": "J0022",
+  "date": "2025-04-02",
+  "type": "canopy",
+  "size": 40,
+  "enquiry": "Quote please for a canopy, 40 square metres, site in Clay Cross. Main members in heavy box section.",
+  "quoted_hours": 72.0,
+  "actual_hours": 88.2
+ },
+ {
+  "id": "J0023",
+  "date": "2025-04-06",
+  "type": "gates",
+  "size": 6,
+  "enquiry": "Quote please for a gates, 6 metres, site in Bolsover. Terraced property, no vehicle access to the back.",
+  "quoted_hours": 31.0,
+  "actual_hours": 39.9
+ },
+ {
+  "id": "J0024",
+  "date": "2025-04-10",
+  "type": "gates",
+  "size": 4,
+  "enquiry": "Quote please for a gates, 4 metres, site in Alfreton. The school will be open throughout.",
+  "quoted_hours": 24.0,
+  "actual_hours": 31.9
+ },
+ {
+  "id": "J0025",
+  "date": "2025-04-15",
+  "type": "staircase",
+  "size": 19,
+  "enquiry": "Quote please for a staircase, 19 treads, site in Bakewell. Builder has sent sizes over so no visit needed.",
+  "quoted_hours": 53.9,
+  "actual_hours": 64.2
+ },
+ {
+  "id": "J0026",
+  "date": "2025-04-19",
+  "type": "mezzanine",
+  "size": 41,
+  "enquiry": "Quote please for a mezzanine, 41 square metres, site in Clay Cross. Ward next door stays in use during the works.",
+  "quoted_hours": 66.9,
+  "actual_hours": 86.6
+ },
+ {
+  "id": "J0027",
+  "date": "2025-04-23",
+  "type": "gates",
+  "size": 3,
+  "enquiry": "Quote please for a gates, 3 metres, site in Clay Cross. The school will be open throughout.",
+  "quoted_hours": 20.5,
+  "actual_hours": 25.8
+ },
+ {
+  "id": "J0028",
+  "date": "2025-04-27",
+  "type": "canopy",
+  "size": 34,
+  "enquiry": "Quote please for a canopy, 34 square metres, site in Clay Cross.",
+  "quoted_hours": 63.6,
+  "actual_hours": 76.9
+ },
+ {
+  "id": "J0029",
+  "date": "2025-05-01",
+  "type": "canopy",
+  "size": 21,
+  "enquiry": "Quote please for a canopy, 21 square metres, site in Clay Cross. Main members in heavy box section.",
+  "quoted_hours": 45.4,
+  "actual_hours": 55.6
+ },
+ {
+  "id": "J0030",
+  "date": "2025-05-05",
+  "type": "staircase",
+  "size": 18,
+  "enquiry": "Quote please for a staircase, 18 treads, site in Alfreton.",
+  "quoted_hours": 51.8,
+  "actual_hours": 54.2
+ },
+ {
+  "id": "J0031",
+  "date": "2025-05-09",
+  "type": "gates",
+  "size": 5,
+  "enquiry": "Quote please for a gates, 5 metres, site in Bolsover. The school will be open throughout.",
+  "quoted_hours": 27.5,
+  "actual_hours": 37.3
+ },
+ {
+  "id": "J0032",
+  "date": "2025-05-13",
+  "type": "mezzanine",
+  "size": 82,
+  "enquiry": "Quote please for a mezzanine, 82 square metres, site in Dronfield.",
+  "quoted_hours": 103.8,
+  "actual_hours": 131.7
+ },
+ {
+  "id": "J0033",
+  "date": "2025-05-18",
+  "type": "gates",
+  "size": 3,
+  "enquiry": "Quote please for a gates, 3 metres, site in Worksop. Please work from the attached architect's drawing.",
+  "quoted_hours": 20.5,
+  "actual_hours": 23.8
+ },
+ {
+  "id": "J0034",
+  "date": "2025-05-22",
+  "type": "staircase",
+  "size": 17,
+  "enquiry": "Quote please for a staircase, 17 treads, site in Alfreton. Main members in heavy box section.",
+  "quoted_hours": 49.7,
+  "actual_hours": 62.1
+ },
+ {
+  "id": "J0035",
+  "date": "2025-05-26",
+  "type": "canopy",
+  "size": 44,
+  "enquiry": "Quote please for a canopy, 44 square metres, site in Worksop.",
+  "quoted_hours": 77.6,
+  "actual_hours": 80.5
+ },
+ {
+  "id": "J0036",
+  "date": "2025-05-30",
+  "type": "staircase",
+  "size": 14,
+  "enquiry": "Quote please for a staircase, 14 treads, site in Dronfield. Builder has sent sizes over so no visit needed.",
+  "quoted_hours": 43.4,
+  "actual_hours": 49.7
+ },
+ {
+  "id": "J0037",
+  "date": "2025-06-03",
+  "type": "mezzanine",
+  "size": 55,
+  "enquiry": "Quote please for a mezzanine, 55 square metres, site in Bakewell. Terraced property, no vehicle access to the back.",
+  "quoted_hours": 79.5,
+  "actual_hours": 104.6
+ },
+ {
+  "id": "J0038",
+  "date": "2025-06-07",
+  "type": "canopy",
+  "size": 44,
+  "enquiry": "Quote please for a canopy, 44 square metres, site in Dronfield. Please work from the attached architect's drawing.",
+  "quoted_hours": 77.6,
+  "actual_hours": 92.1
+ },
+ {
+  "id": "J0039",
+  "date": "2025-06-11",
+  "type": "mezzanine",
+  "size": 84,
+  "enquiry": "Quote please for a mezzanine, 84 square metres, site in Worksop.",
+  "quoted_hours": 105.6,
+  "actual_hours": 98.6
+ },
+ {
+  "id": "J0040",
+  "date": "2025-06-15",
+  "type": "mezzanine",
+  "size": 74,
+  "enquiry": "Quote please for a mezzanine, 74 square metres, site in Worksop. Hot dip finish, long slender infill bars.",
+  "quoted_hours": 96.6,
+  "actual_hours": 115.6
+ },
+ {
+  "id": "J0041",
+  "date": "2025-06-20",
+  "type": "staircase",
+  "size": 19,
+  "enquiry": "Quote please for a staircase, 19 treads, site in Alfreton. Builder has sent sizes over so no visit needed.",
+  "quoted_hours": 53.9,
+  "actual_hours": 63.7
+ },
+ {
+  "id": "J0042",
+  "date": "2025-06-24",
+  "type": "gates",
+  "size": 5,
+  "enquiry": "Quote please for a gates, 5 metres, site in Hathersage. Ward next door stays in use during the works.",
+  "quoted_hours": 27.5,
+  "actual_hours": 35.9
+ },
+ {
+  "id": "J0043",
+  "date": "2025-06-28",
+  "type": "staircase",
+  "size": 22,
+  "enquiry": "Quote please for a staircase, 22 treads, site in Alfreton. The school will be open throughout.",
+  "quoted_hours": 60.2,
+  "actual_hours": 75.7
+ },
+ {
+  "id": "J0044",
+  "date": "2025-07-02",
+  "type": "balustrade",
+  "size": 21,
+  "enquiry": "Quote please for a balustrade, 21 metres, site in Alfreton. Builder has sent sizes over so no visit needed.",
+  "quoted_hours": 39.6,
+  "actual_hours": 46.8
+ },
+ {
+  "id": "J0045",
+  "date": "2025-07-06",
+  "type": "mezzanine",
+  "size": 87,
+  "enquiry": "Quote please for a mezzanine, 87 square metres, site in Matlock.",
+  "quoted_hours": 108.3,
+  "actual_hours": 150.7
+ },
+ {
+  "id": "J0046",
+  "date": "2025-07-10",
+  "type": "gates",
+  "size": 8,
+  "enquiry": "Quote please for a gates, 8 metres, site in Clay Cross. Please work from the attached architect's drawing.",
+  "quoted_hours": 38.0,
+  "actual_hours": 47.6
+ },
+ {
+  "id": "J0047",
+  "date": "2025-07-14",
+  "type": "mezzanine",
+  "size": 82,
+  "enquiry": "Quote please for a mezzanine, 82 square metres, site in Worksop.",
+  "quoted_hours": 103.8,
+  "actual_hours": 118.9
+ },
+ {
+  "id": "J0048",
+  "date": "2025-07-18",
+  "type": "staircase",
+  "size": 19,
+  "enquiry": "Quote please for a staircase, 19 treads, site in Alfreton. Ward next door stays in use during the works.",
+  "quoted_hours": 53.9,
+  "actual_hours": 69.4
+ },
+ {
+  "id": "J0049",
+  "date": "2025-07-23",
+  "type": "balustrade",
+  "size": 38,
+  "enquiry": "Quote please for a balustrade, 38 metres, site in Worksop.",
+  "quoted_hours": 66.8,
+  "actual_hours": 74.6
+ },
+ {
+  "id": "J0050",
+  "date": "2025-07-27",
+  "type": "balustrade",
+  "size": 8,
+  "enquiry": "Quote please for a balustrade, 8 metres, site in Bakewell. Builder has sent sizes over so no visit needed. Terraced property, no vehicle access to the back.",
+  "quoted_hours": 18.8,
+  "actual_hours": 28.6
+ },
+ {
+  "id": "J0051",
+  "date": "2025-07-31",
+  "type": "gates",
+  "size": 3,
+  "enquiry": "Quote please for a gates, 3 metres, site in Worksop. The only way in is through the shop next door.",
+  "quoted_hours": 20.5,
+  "actual_hours": 26.8
+ },
+ {
+  "id": "J0052",
+  "date": "2025-08-04",
+  "type": "gates",
+  "size": 5,
+  "enquiry": "Quote please for a gates, 5 metres, site in Worksop.",
+  "quoted_hours": 27.5,
+  "actual_hours": 35.1
+ },
+ {
+  "id": "J0053",
+  "date": "2025-08-08",
+  "type": "mezzanine",
+  "size": 32,
+  "enquiry": "Quote please for a mezzanine, 32 square metres, site in Bolsover. To be galvanised, 12mm uprights at full height.",
+  "quoted_hours": 58.8,
+  "actual_hours": 72.6
+ },
+ {
+  "id": "J0054",
+  "date": "2025-08-12",
+  "type": "balustrade",
+  "size": 6,
+  "enquiry": "Quote please for a balustrade, 6 metres, site in Bolsover. To be galvanised, 12mm uprights at full height.",
+  "quoted_hours": 15.6,
+  "actual_hours": 18.5
+ },
+ {
+  "id": "J0055",
+  "date": "2025-08-16",
+  "type": "mezzanine",
+  "size": 38,
+  "enquiry": "Quote please for a mezzanine, 38 square metres, site in Matlock.",
+  "quoted_hours": 64.2,
+  "actual_hours": 80.5
+ },
+ {
+  "id": "J0056",
+  "date": "2025-08-20",
+  "type": "canopy",
+  "size": 17,
+  "enquiry": "Quote please for a canopy, 17 square metres, site in Dronfield. Terraced property, no vehicle access to the back.",
+  "quoted_hours": 39.8,
+  "actual_hours": 51.8
+ },
+ {
+  "id": "J0057",
+  "date": "2025-08-25",
+  "type": "staircase",
+  "size": 12,
+  "enquiry": "Quote please for a staircase, 12 treads, site in Hathersage. To be galvanised, 12mm uprights at full height.",
+  "quoted_hours": 39.2,
+  "actual_hours": 45.3
+ },
+ {
+  "id": "J0058",
+  "date": "2025-08-29",
+  "type": "staircase",
+  "size": 16,
+  "enquiry": "Quote please for a staircase, 16 treads, site in Worksop.",
+  "quoted_hours": 47.6,
+  "actual_hours": 46.0
+ },
+ {
+  "id": "J0059",
+  "date": "2025-09-02",
+  "type": "balustrade",
+  "size": 29,
+  "enquiry": "Quote please for a balustrade, 29 metres, site in Hathersage.",
+  "quoted_hours": 52.4,
+  "actual_hours": 50.2
+ },
+ {
+  "id": "J0060",
+  "date": "2025-09-06",
+  "type": "gates",
+  "size": 3,
+  "enquiry": "Quote please for a gates, 3 metres, site in Clay Cross. Entry to the rear is down a ginnel about 900mm wide.",
+  "quoted_hours": 20.5,
+  "actual_hours": 26.8
+ },
+ {
+  "id": "J0061",
+  "date": "2025-09-10",
+  "type": "mezzanine",
+  "size": 65,
+  "enquiry": "Quote please for a mezzanine, 65 square metres, site in Dronfield. Entry to the rear is down a ginnel about 900mm wide.",
+  "quoted_hours": 88.5,
+  "actual_hours": 120.3
+ },
+ {
+  "id": "J0062",
+  "date": "2025-09-14",
+  "type": "gates",
+  "size": 4,
+  "enquiry": "Quote please for a gates, 4 metres, site in Bakewell.",
+  "quoted_hours": 24.0,
+  "actual_hours": 23.6
+ },
+ {
+  "id": "J0063",
+  "date": "2025-09-18",
+  "type": "balustrade",
+  "size": 21,
+  "enquiry": "Quote please for a balustrade, 21 metres, site in Hathersage.",
+  "quoted_hours": 39.6,
+  "actual_hours": 38.9
+ },
+ {
+  "id": "J0064",
+  "date": "2025-09-22",
+  "type": "gates",
+  "size": 7,
+  "enquiry": "Quote please for a gates, 7 metres, site in Matlock. Frame in 200 x 200 hollow section.",
+  "quoted_hours": 34.5,
+  "actual_hours": 44.1
+ },
+ {
+  "id": "J0065",
+  "date": "2025-09-27",
+  "type": "balustrade",
+  "size": 20,
+  "enquiry": "Quote please for a balustrade, 20 metres, site in Worksop.",
+  "quoted_hours": 38.0,
+  "actual_hours": 47.0
+ },
+ {
+  "id": "J0066",
+  "date": "2025-10-01",
+  "type": "balustrade",
+  "size": 15,
+  "enquiry": "Quote please for a balustrade, 15 metres, site in Hathersage. Residents will remain in the building. The only way in is through the shop next door.",
+  "quoted_hours": 30.0,
+  "actual_hours": 49.0
+ },
+ {
+  "id": "J0067",
+  "date": "2025-10-05",
+  "type": "balustrade",
+  "size": 34,
+  "enquiry": "Quote please for a balustrade, 34 metres, site in Worksop. To be galvanised, 12mm uprights at full height.",
+  "quoted_hours": 60.4,
+  "actual_hours": 72.0
+ },
+ {
+  "id": "J0068",
+  "date": "2025-10-09",
+  "type": "gates",
+  "size": 7,
+  "enquiry": "Quote please for a gates, 7 metres, site in Clay Cross.",
+  "quoted_hours": 34.5,
+  "actual_hours": 43.9
+ },
+ {
+  "id": "J0069",
+  "date": "2025-10-13",
+  "type": "staircase",
+  "size": 17,
+  "enquiry": "Quote please for a staircase, 17 treads, site in Dronfield.",
+  "quoted_hours": 49.7,
+  "actual_hours": 49.2
+ },
+ {
+  "id": "J0070",
+  "date": "2025-10-17",
+  "type": "canopy",
+  "size": 38,
+  "enquiry": "Quote please for a canopy, 38 square metres, site in Alfreton. Hot dip finish, long slender infill bars.",
+  "quoted_hours": 69.2,
+  "actual_hours": 74.5
+ },
+ {
+  "id": "J0071",
+  "date": "2025-10-21",
+  "type": "gates",
+  "size": 5,
+  "enquiry": "Quote please for a gates, 5 metres, site in Clay Cross. Main members in heavy box section.",
+  "quoted_hours": 27.5,
+  "actual_hours": 33.4
+ },
+ {
+  "id": "J0072",
+  "date": "2025-10-25",
+  "type": "staircase",
+  "size": 21,
+  "enquiry": "Quote please for a staircase, 21 treads, site in Hathersage. The school will be open throughout. To be galvanised, 12mm uprights at full height.",
+  "quoted_hours": 58.1,
+  "actual_hours": 80.6
+ },
+ {
+  "id": "J0073",
+  "date": "2025-10-30",
+  "type": "canopy",
+  "size": 18,
+  "enquiry": "Quote please for a canopy, 18 square metres, site in Worksop. Ward next door stays in use during the works.",
+  "quoted_hours": 41.2,
+  "actual_hours": 52.8
+ },
+ {
+  "id": "J0074",
+  "date": "2025-11-03",
+  "type": "balustrade",
+  "size": 31,
+  "enquiry": "Quote please for a balustrade, 31 metres, site in Bakewell. Main members in heavy box section.",
+  "quoted_hours": 55.6,
+  "actual_hours": 68.3
+ },
+ {
+  "id": "J0075",
+  "date": "2025-11-07",
+  "type": "balustrade",
+  "size": 18,
+  "enquiry": "Quote please for a balustrade, 18 metres, site in Bolsover. Entry to the rear is down a ginnel about 900mm wide. To be galvanised, 12mm uprights at full height.",
+  "quoted_hours": 34.8,
+  "actual_hours": 54.8
+ },
+ {
+  "id": "J0076",
+  "date": "2025-11-11",
+  "type": "staircase",
+  "size": 8,
+  "enquiry": "Quote please for a staircase, 8 treads, site in Bakewell.",
+  "quoted_hours": 30.8,
+  "actual_hours": 39.9
+ },
+ {
+  "id": "J0077",
+  "date": "2025-11-15",
+  "type": "mezzanine",
+  "size": 36,
+  "enquiry": "Quote please for a mezzanine, 36 square metres, site in Dronfield. Hot dip finish, long slender infill bars.",
+  "quoted_hours": 62.4,
+  "actual_hours": 74.8
+ },
+ {
+  "id": "J0078",
+  "date": "2025-11-19",
+  "type": "mezzanine",
+  "size": 46,
+  "enquiry": "Quote please for a mezzanine, 46 square metres, site in Bolsover. Hot dip finish, long slender infill bars.",
+  "quoted_hours": 71.4,
+  "actual_hours": 80.5
+ },
+ {
+  "id": "J0079",
+  "date": "2025-11-23",
+  "type": "balustrade",
+  "size": 22,
+  "enquiry": "Quote please for a balustrade, 22 metres, site in Hathersage.",
+  "quoted_hours": 41.2,
+  "actual_hours": 48.4
+ },
+ {
+  "id": "J0080",
+  "date": "2025-11-27",
+  "type": "gates",
+  "size": 4,
+  "enquiry": "Quote please for a gates, 4 metres, site in Bolsover. Frame in 200 x 200 hollow section.",
+  "quoted_hours": 24.0,
+  "actual_hours": 29.2
+ },
+ {
+  "id": "J0081",
+  "date": "2025-12-02",
+  "type": "mezzanine",
+  "size": 35,
+  "enquiry": "Quote please for a mezzanine, 35 square metres, site in Dronfield.",
+  "quoted_hours": 61.5,
+  "actual_hours": 72.1
+ },
+ {
+  "id": "J0082",
+  "date": "2025-12-06",
+  "type": "gates",
+  "size": 7,
+  "enquiry": "Quote please for a gates, 7 metres, site in Dronfield. To be galvanised, 12mm uprights at full height.",
+  "quoted_hours": 34.5,
+  "actual_hours": 41.1
+ },
+ {
+  "id": "J0083",
+  "date": "2025-12-10",
+  "type": "mezzanine",
+  "size": 38,
+  "enquiry": "Quote please for a mezzanine, 38 square metres, site in Clay Cross. Builder has sent sizes over so no visit needed.",
+  "quoted_hours": 64.2,
+  "actual_hours": 74.5
+ },
+ {
+  "id": "J0084",
+  "date": "2025-12-14",
+  "type": "mezzanine",
+  "size": 76,
+  "enquiry": "Quote please for a mezzanine, 76 square metres, site in Dronfield. Residents will remain in the building.",
+  "quoted_hours": 98.4,
+  "actual_hours": 123.1
+ },
+ {
+  "id": "J0085",
+  "date": "2025-12-18",
+  "type": "staircase",
+  "size": 8,
+  "enquiry": "Quote please for a staircase, 8 treads, site in Matlock. The only way in is through the shop next door.",
+  "quoted_hours": 30.8,
+  "actual_hours": 39.0
+ },
+ {
+  "id": "J0086",
+  "date": "2025-12-22",
+  "type": "canopy",
+  "size": 19,
+  "enquiry": "Quote please for a canopy, 19 square metres, site in Bolsover. To be galvanised, 12mm uprights at full height.",
+  "quoted_hours": 42.6,
+  "actual_hours": 49.9
+ },
+ {
+  "id": "J0087",
+  "date": "2025-12-26",
+  "type": "mezzanine",
+  "size": 54,
+  "enquiry": "Quote please for a mezzanine, 54 square metres, site in Dronfield. Third floor, the lift is passenger size only.",
+  "quoted_hours": 78.6,
+  "actual_hours": 102.4
+ },
+ {
+  "id": "J0088",
+  "date": "2025-12-30",
+  "type": "staircase",
+  "size": 10,
+  "enquiry": "Quote please for a staircase, 10 treads, site in Clay Cross.",
+  "quoted_hours": 35.0,
+  "actual_hours": 34.4
+ },
+ {
+  "id": "J0089",
+  "date": "2026-01-04",
+  "type": "mezzanine",
+  "size": 49,
+  "enquiry": "Quote please for a mezzanine, 49 square metres, site in Worksop.",
+  "quoted_hours": 74.1,
+  "actual_hours": 76.0
+ },
+ {
+  "id": "J0090",
+  "date": "2026-01-08",
+  "type": "mezzanine",
+  "size": 52,
+  "enquiry": "Quote please for a mezzanine, 52 square metres, site in Bolsover. Ward next door stays in use during the works. Dimensions are as per the tender pack.",
+  "quoted_hours": 76.8,
+  "actual_hours": 110.9
+ },
+ {
+  "id": "J0091",
+  "date": "2026-01-12",
+  "type": "staircase",
+  "size": 9,
+  "enquiry": "Quote please for a staircase, 9 treads, site in Bolsover. Main members in heavy box section.",
+  "quoted_hours": 32.9,
+  "actual_hours": 42.5
+ },
+ {
+  "id": "J0092",
+  "date": "2026-01-16",
+  "type": "balustrade",
+  "size": 24,
+  "enquiry": "Quote please for a balustrade, 24 metres, site in Hathersage. Third floor, the lift is passenger size only.",
+  "quoted_hours": 44.4,
+  "actual_hours": 55.5
+ },
+ {
+  "id": "J0093",
+  "date": "2026-01-20",
+  "type": "canopy",
+  "size": 40,
+  "enquiry": "Quote please for a canopy, 40 square metres, site in Dronfield.",
+  "quoted_hours": 72.0,
+  "actual_hours": 69.7
+ },
+ {
+  "id": "J0094",
+  "date": "2026-01-24",
+  "type": "canopy",
+  "size": 44,
+  "enquiry": "Quote please for a canopy, 44 square metres, site in Worksop.",
+  "quoted_hours": 77.6,
+  "actual_hours": 78.0
+ },
+ {
+  "id": "J0095",
+  "date": "2026-01-28",
+  "type": "staircase",
+  "size": 8,
+  "enquiry": "Quote please for a staircase, 8 treads, site in Matlock.",
+  "quoted_hours": 30.8,
+  "actual_hours": 30.5
+ },
+ {
+  "id": "J0096",
+  "date": "2026-02-01",
+  "type": "balustrade",
+  "size": 37,
+  "enquiry": "Quote please for a balustrade, 37 metres, site in Matlock.",
+  "quoted_hours": 65.2,
+  "actual_hours": 66.2
+ },
+ {
+  "id": "J0097",
+  "date": "2026-02-06",
+  "type": "canopy",
+  "size": 14,
+  "enquiry": "Quote please for a canopy, 14 square metres, site in Alfreton.",
+  "quoted_hours": 35.6,
+  "actual_hours": 34.7
+ },
+ {
+  "id": "J0098",
+  "date": "2026-02-10",
+  "type": "canopy",
+  "size": 40,
+  "enquiry": "Quote please for a canopy, 40 square metres, site in Alfreton. Hot dip finish, long slender infill bars.",
+  "quoted_hours": 72.0,
+  "actual_hours": 82.7
+ },
+ {
+  "id": "J0099",
+  "date": "2026-02-14",
+  "type": "canopy",
+  "size": 22,
+  "enquiry": "Quote please for a canopy, 22 square metres, site in Worksop.",
+  "quoted_hours": 46.8,
+  "actual_hours": 57.9
+ },
+ {
+  "id": "J0100",
+  "date": "2026-02-18",
+  "type": "mezzanine",
+  "size": 38,
+  "enquiry": "Quote please for a mezzanine, 38 square metres, site in Matlock.",
+  "quoted_hours": 64.2,
+  "actual_hours": 66.2
+ },
+ {
+  "id": "J0101",
+  "date": "2026-02-22",
+  "type": "staircase",
+  "size": 12,
+  "enquiry": "Quote please for a staircase, 12 treads, site in Dronfield. Entry to the rear is down a ginnel about 900mm wide.",
+  "quoted_hours": 39.2,
+  "actual_hours": 52.3
+ },
+ {
+  "id": "J0102",
+  "date": "2026-02-26",
+  "type": "staircase",
+  "size": 19,
+  "enquiry": "Quote please for a staircase, 19 treads, site in Alfreton. Hot dip finish, long slender infill bars.",
+  "quoted_hours": 53.9,
+  "actual_hours": 66.0
+ },
+ {
+  "id": "J0103",
+  "date": "2026-03-02",
+  "type": "gates",
+  "size": 4,
+  "enquiry": "Quote please for a gates, 4 metres, site in Clay Cross. The only way in is through the shop next door.",
+  "quoted_hours": 24.0,
+  "actual_hours": 32.1
+ },
+ {
+  "id": "J0104",
+  "date": "2026-03-06",
+  "type": "staircase",
+  "size": 12,
+  "enquiry": "Quote please for a staircase, 12 treads, site in Worksop. Hot dip finish, long slender infill bars. The only way in is through the shop next door.",
+  "quoted_hours": 39.2,
+  "actual_hours": 55.2
+ },
+ {
+  "id": "J0105",
+  "date": "2026-03-11",
+  "type": "balustrade",
+  "size": 31,
+  "enquiry": "Quote please for a balustrade, 31 metres, site in Hathersage.",
+  "quoted_hours": 55.6,
+  "actual_hours": 50.5
+ },
+ {
+  "id": "J0106",
+  "date": "2026-03-15",
+  "type": "mezzanine",
+  "size": 99,
+  "enquiry": "Quote please for a mezzanine, 99 square metres, site in Worksop. To be galvanised, 12mm uprights at full height. Please work from the attached architect's drawing.",
+  "quoted_hours": 119.1,
+  "actual_hours": 165.4
+ },
+ {
+  "id": "J0107",
+  "date": "2026-03-19",
+  "type": "balustrade",
+  "size": 15,
+  "enquiry": "Quote please for a balustrade, 15 metres, site in Bakewell. Frame in 200 x 200 hollow section.",
+  "quoted_hours": 30.0,
+  "actual_hours": 35.9
+ },
+ {
+  "id": "J0108",
+  "date": "2026-03-23",
+  "type": "balustrade",
+  "size": 36,
+  "enquiry": "Quote please for a balustrade, 36 metres, site in Dronfield.",
+  "quoted_hours": 63.6,
+  "actual_hours": 66.5
+ },
+ {
+  "id": "J0109",
+  "date": "2026-03-27",
+  "type": "mezzanine",
+  "size": 44,
+  "enquiry": "Quote please for a mezzanine, 44 square metres, site in Hathersage. Entry to the rear is down a ginnel about 900mm wide. Please work from the attached architect's drawing.",
+  "quoted_hours": 69.6,
+  "actual_hours": 114.8
+ },
+ {
+  "id": "J0110",
+  "date": "2026-03-31",
+  "type": "canopy",
+  "size": 17,
+  "enquiry": "Quote please for a canopy, 17 square metres, site in Matlock. The only way in is through the shop next door.",
+  "quoted_hours": 39.8,
+  "actual_hours": 50.7
+ },
+ {
+  "id": "J0111",
+  "date": "2026-04-04",
+  "type": "canopy",
+  "size": 13,
+  "enquiry": "Quote please for a canopy, 13 square metres, site in Bolsover.",
+  "quoted_hours": 34.2,
+  "actual_hours": 43.7
+ },
+ {
+  "id": "J0112",
+  "date": "2026-04-08",
+  "type": "balustrade",
+  "size": 37,
+  "enquiry": "Quote please for a balustrade, 37 metres, site in Matlock.",
+  "quoted_hours": 65.2,
+  "actual_hours": 62.4
+ },
+ {
+  "id": "J0113",
+  "date": "2026-04-13",
+  "type": "staircase",
+  "size": 10,
+  "enquiry": "Quote please for a staircase, 10 treads, site in Dronfield. Hot dip finish, long slender infill bars.",
+  "quoted_hours": 35.0,
+  "actual_hours": 39.8
+ },
+ {
+  "id": "J0114",
+  "date": "2026-04-17",
+  "type": "mezzanine",
+  "size": 85,
+  "enquiry": "Quote please for a mezzanine, 85 square metres, site in Worksop. Dimensions are as per the tender pack.",
+  "quoted_hours": 106.5,
+  "actual_hours": 124.3
+ },
+ {
+  "id": "J0115",
+  "date": "2026-04-21",
+  "type": "gates",
+  "size": 5,
+  "enquiry": "Quote please for a gates, 5 metres, site in Hathersage.",
+  "quoted_hours": 27.5,
+  "actual_hours": 26.6
+ },
+ {
+  "id": "J0116",
+  "date": "2026-04-25",
+  "type": "mezzanine",
+  "size": 41,
+  "enquiry": "Quote please for a mezzanine, 41 square metres, site in Bolsover. Dimensions are as per the tender pack.",
+  "quoted_hours": 66.9,
+  "actual_hours": 81.6
+ },
+ {
+  "id": "J0117",
+  "date": "2026-04-29",
+  "type": "balustrade",
+  "size": 36,
+  "enquiry": "Quote please for a balustrade, 36 metres, site in Matlock. Terraced property, no vehicle access to the back.",
+  "quoted_hours": 63.6,
+  "actual_hours": 80.1
+ },
+ {
+  "id": "J0118",
+  "date": "2026-05-03",
+  "type": "staircase",
+  "size": 13,
+  "enquiry": "Quote please for a staircase, 13 treads, site in Matlock.",
+  "quoted_hours": 41.3,
+  "actual_hours": 39.8
+ },
+ {
+  "id": "J0119",
+  "date": "2026-05-07",
+  "type": "gates",
+  "size": 7,
+  "enquiry": "Quote please for a gates, 7 metres, site in Bakewell. Entry to the rear is down a ginnel about 900mm wide.",
+  "quoted_hours": 34.5,
+  "actual_hours": 42.9
+ },
+ {
+  "id": "J0120",
+  "date": "2026-05-11",
+  "type": "canopy",
+  "size": 14,
+  "enquiry": "Quote please for a canopy, 14 square metres, site in Bolsover.",
+  "quoted_hours": 35.6,
+  "actual_hours": 33.0
+ },
+ {
+  "id": "J0121",
+  "date": "2026-05-16",
+  "type": "staircase",
+  "size": 21,
+  "enquiry": "Quote please for a staircase, 21 treads, site in Bakewell. Main members in heavy box section.",
+  "quoted_hours": 58.1,
+  "actual_hours": 77.0
+ },
+ {
+  "id": "J0122",
+  "date": "2026-05-20",
+  "type": "staircase",
+  "size": 12,
+  "enquiry": "Quote please for a staircase, 12 treads, site in Bakewell. Ward next door stays in use during the works.",
+  "quoted_hours": 39.2,
+  "actual_hours": 51.5
+ },
+ {
+  "id": "J0123",
+  "date": "2026-05-24",
+  "type": "gates",
+  "size": 7,
+  "enquiry": "Quote please for a gates, 7 metres, site in Bakewell.",
+  "quoted_hours": 34.5,
+  "actual_hours": 35.7
+ },
+ {
+  "id": "J0124",
+  "date": "2026-05-28",
+  "type": "gates",
+  "size": 6,
+  "enquiry": "Quote please for a gates, 6 metres, site in Bakewell. Frame in 200 x 200 hollow section.",
+  "quoted_hours": 31.0,
+  "actual_hours": 39.0
+ },
+ {
+  "id": "J0125",
+  "date": "2026-06-01",
+  "type": "mezzanine",
+  "size": 99,
+  "enquiry": "Quote please for a mezzanine, 99 square metres, site in Alfreton. Frame in 200 x 200 hollow section.",
+  "quoted_hours": 119.1,
+  "actual_hours": 110.1
+ },
+ {
+  "id": "J0126",
+  "date": "2026-06-05",
+  "type": "canopy",
+  "size": 10,
+  "enquiry": "Quote please for a canopy, 10 square metres, site in Matlock. Residents will remain in the building.",
+  "quoted_hours": 30.0,
+  "actual_hours": 39.2
+ },
+ {
+  "id": "J0127",
+  "date": "2026-06-09",
+  "type": "gates",
+  "size": 6,
+  "enquiry": "Quote please for a gates, 6 metres, site in Alfreton. Entry to the rear is down a ginnel about 900mm wide.",
+  "quoted_hours": 31.0,
+  "actual_hours": 40.0
+ },
+ {
+  "id": "J0128",
+  "date": "2026-06-13",
+  "type": "canopy",
+  "size": 28,
+  "enquiry": "Quote please for a canopy, 28 square metres, site in Bakewell.",
+  "quoted_hours": 55.2,
+  "actual_hours": 50.3
+ },
+ {
+  "id": "J0129",
+  "date": "2026-06-18",
+  "type": "gates",
+  "size": 9,
+  "enquiry": "Quote please for a gates, 9 metres, site in Bakewell. Please work from the attached architect's drawing.",
+  "quoted_hours": 41.5,
+  "actual_hours": 49.5
+ },
+ {
+  "id": "J0130",
+  "date": "2026-06-22",
+  "type": "staircase",
+  "size": 8,
+  "enquiry": "Quote please for a staircase, 8 treads, site in Bakewell. The only way in is through the shop next door.",
+  "quoted_hours": 30.8,
+  "actual_hours": 40.6
+ },
+ {
+  "id": "J0131",
+  "date": "2026-06-26",
+  "type": "gates",
+  "size": 3,
+  "enquiry": "Quote please for a gates, 3 metres, site in Bakewell. Residents will remain in the building.",
+  "quoted_hours": 20.5,
+  "actual_hours": 26.1
+ },
+ {
+  "id": "J0132",
+  "date": "2026-06-30",
+  "type": "canopy",
+  "size": 33,
+  "enquiry": "Quote please for a canopy, 33 square metres, site in Matlock.",
+  "quoted_hours": 62.2,
+  "actual_hours": 79.8
+ },
+ {
+  "id": "J0133",
+  "date": "2026-07-04",
+  "type": "staircase",
+  "size": 22,
+  "enquiry": "Quote please for a staircase, 22 treads, site in Dronfield.",
+  "quoted_hours": 60.2,
+  "actual_hours": 59.7
+ },
+ {
+  "id": "J0134",
+  "date": "2026-07-08",
+  "type": "balustrade",
+  "size": 25,
+  "enquiry": "Quote please for a balustrade, 25 metres, site in Bolsover. Terraced property, no vehicle access to the back.",
+  "quoted_hours": 46.0,
+  "actual_hours": 60.5
+ },
+ {
+  "id": "J0135",
+  "date": "2026-07-12",
+  "type": "balustrade",
+  "size": 6,
+  "enquiry": "Quote please for a balustrade, 6 metres, site in Matlock. The school will be open throughout.",
+  "quoted_hours": 15.6,
+  "actual_hours": 18.0
+ },
+ {
+  "id": "J0136",
+  "date": "2026-07-16",
+  "type": "gates",
+  "size": 9,
+  "enquiry": "Quote please for a gates, 9 metres, site in Dronfield.",
+  "quoted_hours": 41.5,
+  "actual_hours": 42.2
+ },
+ {
+  "id": "J0137",
+  "date": "2026-07-21",
+  "type": "staircase",
+  "size": 10,
+  "enquiry": "Quote please for a staircase, 10 treads, site in Bakewell. Restaurant trades seven days, 11 till late.",
+  "quoted_hours": 35.0,
+  "actual_hours": 43.6
+ },
+ {
+  "id": "J0138",
+  "date": "2026-07-25",
+  "type": "mezzanine",
+  "size": 46,
+  "enquiry": "Quote please for a mezzanine, 46 square metres, site in Bakewell. Builder has sent sizes over so no visit needed.",
+  "quoted_hours": 71.4,
+  "actual_hours": 82.8
+ },
+ {
+  "id": "J0139",
+  "date": "2026-07-29",
+  "type": "staircase",
+  "size": 18,
+  "enquiry": "Quote please for a staircase, 18 treads, site in Worksop.",
+  "quoted_hours": 51.8,
+  "actual_hours": 54.2
+ },
+ {
+  "id": "J0140",
+  "date": "2026-08-02",
+  "type": "balustrade",
+  "size": 12,
+  "enquiry": "Quote please for a balustrade, 12 metres, site in Alfreton.",
+  "quoted_hours": 25.2,
+  "actual_hours": 24.3
+ },
+ {
+  "id": "J0141",
+  "date": "2026-08-06",
+  "type": "staircase",
+  "size": 15,
+  "enquiry": "Quote please for a staircase, 15 treads, site in Matlock.",
+  "quoted_hours": 45.5,
+  "actual_hours": 46.1
+ },
+ {
+  "id": "J0142",
+  "date": "2026-08-10",
+  "type": "mezzanine",
+  "size": 98,
+  "enquiry": "Quote please for a mezzanine, 98 square metres, site in Matlock. Hot dip finish, long slender infill bars. The only way in is through the shop next door.",
+  "quoted_hours": 118.2,
+  "actual_hours": 171.2
+ },
+ {
+  "id": "J0143",
+  "date": "2026-08-14",
+  "type": "staircase",
+  "size": 16,
+  "enquiry": "Quote please for a staircase, 16 treads, site in Bolsover. To be galvanised, 12mm uprights at full height.",
+  "quoted_hours": 47.6,
+  "actual_hours": 56.9
+ },
+ {
+  "id": "J0144",
+  "date": "2026-08-18",
+  "type": "staircase",
+  "size": 10,
+  "enquiry": "Quote please for a staircase, 10 treads, site in Hathersage. Dimensions are as per the tender pack.",
+  "quoted_hours": 35.0,
+  "actual_hours": 41.3
+ },
+ {
+  "id": "J0145",
+  "date": "2026-08-23",
+  "type": "gates",
+  "size": 6,
+  "enquiry": "Quote please for a gates, 6 metres, site in Dronfield. The only way in is through the shop next door.",
+  "quoted_hours": 31.0,
+  "actual_hours": 38.9
+ },
+ {
+  "id": "J0146",
+  "date": "2026-08-27",
+  "type": "staircase",
+  "size": 9,
+  "enquiry": "Quote please for a staircase, 9 treads, site in Clay Cross. The only way in is through the shop next door.",
+  "quoted_hours": 32.9,
+  "actual_hours": 43.2
+ },
+ {
+  "id": "J0147",
+  "date": "2026-08-31",
+  "type": "balustrade",
+  "size": 8,
+  "enquiry": "Quote please for a balustrade, 8 metres, site in Bolsover. Third floor, the lift is passenger size only.",
+  "quoted_hours": 18.8,
+  "actual_hours": 24.7
+ },
+ {
+  "id": "J0148",
+  "date": "2026-09-04",
+  "type": "gates",
+  "size": 4,
+  "enquiry": "Quote please for a gates, 4 metres, site in Alfreton. Hot dip finish, long slender infill bars.",
+  "quoted_hours": 24.0,
+  "actual_hours": 29.6
+ },
+ {
+  "id": "J0149",
+  "date": "2026-09-08",
+  "type": "canopy",
+  "size": 28,
+  "enquiry": "Quote please for a canopy, 28 square metres, site in Dronfield.",
+  "quoted_hours": 55.2,
+  "actual_hours": 56.9
+ },
+ {
+  "id": "J0150",
+  "date": "2026-09-12",
+  "type": "staircase",
+  "size": 13,
+  "enquiry": "Quote please for a staircase, 13 treads, site in Matlock. Main members in heavy box section.",
+  "quoted_hours": 41.3,
+  "actual_hours": 38.4
+ },
+ {
+  "id": "J0151",
+  "date": "2026-09-16",
+  "type": "balustrade",
+  "size": 14,
+  "enquiry": "Quote please for a balustrade, 14 metres, site in Dronfield. Terraced property, no vehicle access to the back.",
+  "quoted_hours": 28.4,
+  "actual_hours": 36.2
+ },
+ {
+  "id": "J0152",
+  "date": "2026-09-20",
+  "type": "mezzanine",
+  "size": 40,
+  "enquiry": "Quote please for a mezzanine, 40 square metres, site in Alfreton. Main members in heavy box section.",
+  "quoted_hours": 66.0,
+  "actual_hours": 67.3
+ },
+ {
+  "id": "J0153",
+  "date": "2026-09-25",
+  "type": "balustrade",
+  "size": 13,
+  "enquiry": "Quote please for a balustrade, 13 metres, site in Clay Cross. Dimensions are as per the tender pack.",
+  "quoted_hours": 26.8,
+  "actual_hours": 35.8
+ },
+ {
+  "id": "J0154",
+  "date": "2026-09-29",
+  "type": "gates",
+  "size": 7,
+  "enquiry": "Quote please for a gates, 7 metres, site in Clay Cross.",
+  "quoted_hours": 34.5,
+  "actual_hours": 35.8
+ },
+ {
+  "id": "J0155",
+  "date": "2026-10-03",
+  "type": "balustrade",
+  "size": 29,
+  "enquiry": "Quote please for a balustrade, 29 metres, site in Bakewell. Frame in 200 x 200 hollow section.",
+  "quoted_hours": 52.4,
+  "actual_hours": 49.8
+ },
+ {
+  "id": "J0156",
+  "date": "2026-10-07",
+  "type": "canopy",
+  "size": 33,
+  "enquiry": "Quote please for a canopy, 33 square metres, site in Dronfield.",
+  "quoted_hours": 62.2,
+  "actual_hours": 75.6
+ },
+ {
+  "id": "J0157",
+  "date": "2026-10-11",
+  "type": "balustrade",
+  "size": 24,
+  "enquiry": "Quote please for a balustrade, 24 metres, site in Bolsover.",
+  "quoted_hours": 44.4,
+  "actual_hours": 44.7
+ },
+ {
+  "id": "J0158",
+  "date": "2026-10-15",
+  "type": "gates",
+  "size": 5,
+  "enquiry": "Quote please for a gates, 5 metres, site in Hathersage.",
+  "quoted_hours": 27.5,
+  "actual_hours": 35.3
+ },
+ {
+  "id": "J0159",
+  "date": "2026-10-19",
+  "type": "balustrade",
+  "size": 32,
+  "enquiry": "Quote please for a balustrade, 32 metres, site in Bolsover.",
+  "quoted_hours": 57.2,
+  "actual_hours": 57.3
+ },
+ {
+  "id": "J0160",
+  "date": "2026-10-23",
+  "type": "canopy",
+  "size": 15,
+  "enquiry": "Quote please for a canopy, 15 square metres, site in Alfreton.",
+  "quoted_hours": 37.0,
+  "actual_hours": 36.9
+ }
+]

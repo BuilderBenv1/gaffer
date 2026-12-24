@@ -1,0 +1,2714 @@
+[
+ {
+  "job_id": "J0001",
+  "date": "2025-01-06",
+  "by": "fitter",
+  "text": "Only let us drill between 6 and 8 in the morning, so half days all week."
+ },
+ {
+  "job_id": "J0001",
+  "date": "2025-01-06",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0001",
+  "date": "2025-01-06",
+  "by": "fitter",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0001",
+  "date": "2025-01-06",
+  "by": "site lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0002",
+  "date": "2025-01-10",
+  "by": "workshop lead",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0002",
+  "date": "2025-01-10",
+  "by": "site lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0003",
+  "date": "2025-01-14",
+  "by": "welder",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0003",
+  "date": "2025-01-14",
+  "by": "site lead",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0003",
+  "date": "2025-01-14",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0004",
+  "date": "2025-01-18",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0004",
+  "date": "2025-01-18",
+  "by": "fitter",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0005",
+  "date": "2025-01-22",
+  "by": "fitter",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0005",
+  "date": "2025-01-22",
+  "by": "workshop lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0005",
+  "date": "2025-01-22",
+  "by": "workshop lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0005",
+  "date": "2025-01-22",
+  "by": "workshop lead",
+  "text": "Van died on the M1, lost a day and a half waiting on recovery."
+ },
+ {
+  "job_id": "J0006",
+  "date": "2025-01-26",
+  "by": "site lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0006",
+  "date": "2025-01-26",
+  "by": "workshop lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0006",
+  "date": "2025-01-26",
+  "by": "site lead",
+  "text": "Old saw wandering on the big box, every cut needed dressing by hand."
+ },
+ {
+  "job_id": "J0007",
+  "date": "2025-01-30",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0007",
+  "date": "2025-01-30",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0008",
+  "date": "2025-02-03",
+  "by": "fitter",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0008",
+  "date": "2025-02-03",
+  "by": "welder",
+  "text": "Thin stuff moved in the zinc bath, had to press it all flat again."
+ },
+ {
+  "job_id": "J0008",
+  "date": "2025-02-03",
+  "by": "welder",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0008",
+  "date": "2025-02-03",
+  "by": "welder",
+  "text": "Had to cut it into short lengths to get it through and splice it on site."
+ },
+ {
+  "job_id": "J0009",
+  "date": "2025-02-08",
+  "by": "welder",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0009",
+  "date": "2025-02-08",
+  "by": "fitter",
+  "text": "Saw won't hold square on heavy section, grinding ends all day."
+ },
+ {
+  "job_id": "J0010",
+  "date": "2025-02-12",
+  "by": "welder",
+  "text": "Wrong steel turned up from the stockholder, stood idle until Thursday."
+ },
+ {
+  "job_id": "J0010",
+  "date": "2025-02-12",
+  "by": "fitter",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0011",
+  "date": "2025-02-16",
+  "by": "welder",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0012",
+  "date": "2025-02-20",
+  "by": "workshop lead",
+  "text": "Wrong steel turned up from the stockholder, stood idle until Thursday."
+ },
+ {
+  "job_id": "J0012",
+  "date": "2025-02-20",
+  "by": "workshop lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0013",
+  "date": "2025-02-24",
+  "by": "workshop lead",
+  "text": "Old saw wandering on the big box, every cut needed dressing by hand."
+ },
+ {
+  "job_id": "J0013",
+  "date": "2025-02-24",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0013",
+  "date": "2025-02-24",
+  "by": "welder",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0014",
+  "date": "2025-02-28",
+  "by": "workshop lead",
+  "text": "Two off with flu that week, everything dragged."
+ },
+ {
+  "job_id": "J0014",
+  "date": "2025-02-28",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0014",
+  "date": "2025-02-28",
+  "by": "workshop lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0014",
+  "date": "2025-02-28",
+  "by": "welder",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0015",
+  "date": "2025-03-04",
+  "by": "fitter",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0015",
+  "date": "2025-03-04",
+  "by": "fitter",
+  "text": "Wrong steel turned up from the stockholder, stood idle until Thursday."
+ },
+ {
+  "job_id": "J0016",
+  "date": "2025-03-08",
+  "by": "workshop lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0016",
+  "date": "2025-03-08",
+  "by": "fitter",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0016",
+  "date": "2025-03-08",
+  "by": "welder",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0017",
+  "date": "2025-03-13",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0017",
+  "date": "2025-03-13",
+  "by": "workshop lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0017",
+  "date": "2025-03-13",
+  "by": "fitter",
+  "text": "Thin stuff moved in the zinc bath, had to press it all flat again."
+ },
+ {
+  "job_id": "J0017",
+  "date": "2025-03-13",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0018",
+  "date": "2025-03-17",
+  "by": "site lead",
+  "text": "Two off with flu that week, everything dragged."
+ },
+ {
+  "job_id": "J0018",
+  "date": "2025-03-17",
+  "by": "workshop lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0019",
+  "date": "2025-03-21",
+  "by": "workshop lead",
+  "text": "Only let us drill between 6 and 8 in the morning, so half days all week."
+ },
+ {
+  "job_id": "J0019",
+  "date": "2025-03-21",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0019",
+  "date": "2025-03-21",
+  "by": "workshop lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0020",
+  "date": "2025-03-25",
+  "by": "site lead",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0020",
+  "date": "2025-03-25",
+  "by": "welder",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0020",
+  "date": "2025-03-25",
+  "by": "fitter",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0020",
+  "date": "2025-03-25",
+  "by": "welder",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0021",
+  "date": "2025-03-29",
+  "by": "fitter",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0021",
+  "date": "2025-03-29",
+  "by": "fitter",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0021",
+  "date": "2025-03-29",
+  "by": "site lead",
+  "text": "Thin stuff moved in the zinc bath, had to press it all flat again."
+ },
+ {
+  "job_id": "J0021",
+  "date": "2025-03-29",
+  "by": "workshop lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0022",
+  "date": "2025-04-02",
+  "by": "workshop lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0022",
+  "date": "2025-04-02",
+  "by": "welder",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0022",
+  "date": "2025-04-02",
+  "by": "site lead",
+  "text": "Saw won't hold square on heavy section, grinding ends all day."
+ },
+ {
+  "job_id": "J0023",
+  "date": "2025-04-06",
+  "by": "workshop lead",
+  "text": "Couldn't get the hiab anywhere near, carried every section round by hand."
+ },
+ {
+  "job_id": "J0023",
+  "date": "2025-04-06",
+  "by": "welder",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0024",
+  "date": "2025-04-10",
+  "by": "site lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0024",
+  "date": "2025-04-10",
+  "by": "workshop lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0024",
+  "date": "2025-04-10",
+  "by": "site lead",
+  "text": "Only let us drill between 6 and 8 in the morning, so half days all week."
+ },
+ {
+  "job_id": "J0025",
+  "date": "2025-04-15",
+  "by": "fitter",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0025",
+  "date": "2025-04-15",
+  "by": "fitter",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0025",
+  "date": "2025-04-15",
+  "by": "workshop lead",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0025",
+  "date": "2025-04-15",
+  "by": "workshop lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0026",
+  "date": "2025-04-19",
+  "by": "workshop lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0026",
+  "date": "2025-04-19",
+  "by": "fitter",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0026",
+  "date": "2025-04-19",
+  "by": "workshop lead",
+  "text": "Fitters stood about waiting for people to clear out before they could start."
+ },
+ {
+  "job_id": "J0027",
+  "date": "2025-04-23",
+  "by": "workshop lead",
+  "text": "Only let us drill between 6 and 8 in the morning, so half days all week."
+ },
+ {
+  "job_id": "J0027",
+  "date": "2025-04-23",
+  "by": "fitter",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0028",
+  "date": "2025-04-27",
+  "by": "fitter",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0028",
+  "date": "2025-04-27",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0028",
+  "date": "2025-04-27",
+  "by": "welder",
+  "text": "Van died on the M1, lost a day and a half waiting on recovery."
+ },
+ {
+  "job_id": "J0028",
+  "date": "2025-04-27",
+  "by": "workshop lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0029",
+  "date": "2025-05-01",
+  "by": "welder",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0029",
+  "date": "2025-05-01",
+  "by": "site lead",
+  "text": "Old saw wandering on the big box, every cut needed dressing by hand."
+ },
+ {
+  "job_id": "J0029",
+  "date": "2025-05-01",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0030",
+  "date": "2025-05-05",
+  "by": "welder",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0030",
+  "date": "2025-05-05",
+  "by": "welder",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0030",
+  "date": "2025-05-05",
+  "by": "workshop lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0031",
+  "date": "2025-05-09",
+  "by": "workshop lead",
+  "text": "Only let us drill between 6 and 8 in the morning, so half days all week."
+ },
+ {
+  "job_id": "J0031",
+  "date": "2025-05-09",
+  "by": "welder",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0031",
+  "date": "2025-05-09",
+  "by": "workshop lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0031",
+  "date": "2025-05-09",
+  "by": "fitter",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0032",
+  "date": "2025-05-13",
+  "by": "workshop lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0032",
+  "date": "2025-05-13",
+  "by": "welder",
+  "text": "Two off with flu that week, everything dragged."
+ },
+ {
+  "job_id": "J0032",
+  "date": "2025-05-13",
+  "by": "workshop lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0033",
+  "date": "2025-05-18",
+  "by": "site lead",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0033",
+  "date": "2025-05-18",
+  "by": "fitter",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0033",
+  "date": "2025-05-18",
+  "by": "workshop lead",
+  "text": "Nothing fitted. Openings were 40mm out from what we were given, remade two panels."
+ },
+ {
+  "job_id": "J0033",
+  "date": "2025-05-18",
+  "by": "workshop lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0034",
+  "date": "2025-05-22",
+  "by": "fitter",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0034",
+  "date": "2025-05-22",
+  "by": "site lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0034",
+  "date": "2025-05-22",
+  "by": "welder",
+  "text": "Saw won't hold square on heavy section, grinding ends all day."
+ },
+ {
+  "job_id": "J0035",
+  "date": "2025-05-26",
+  "by": "fitter",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0036",
+  "date": "2025-05-30",
+  "by": "fitter",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0036",
+  "date": "2025-05-30",
+  "by": "fitter",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0036",
+  "date": "2025-05-30",
+  "by": "fitter",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0036",
+  "date": "2025-05-30",
+  "by": "site lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0037",
+  "date": "2025-06-03",
+  "by": "welder",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0037",
+  "date": "2025-06-03",
+  "by": "fitter",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0037",
+  "date": "2025-06-03",
+  "by": "welder",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0038",
+  "date": "2025-06-07",
+  "by": "welder",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0038",
+  "date": "2025-06-07",
+  "by": "site lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0038",
+  "date": "2025-06-07",
+  "by": "workshop lead",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0039",
+  "date": "2025-06-11",
+  "by": "workshop lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0039",
+  "date": "2025-06-11",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0040",
+  "date": "2025-06-15",
+  "by": "workshop lead",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0040",
+  "date": "2025-06-15",
+  "by": "workshop lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0041",
+  "date": "2025-06-20",
+  "by": "site lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0041",
+  "date": "2025-06-20",
+  "by": "site lead",
+  "text": "Nothing fitted. Openings were 40mm out from what we were given, remade two panels."
+ },
+ {
+  "job_id": "J0042",
+  "date": "2025-06-24",
+  "by": "workshop lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0042",
+  "date": "2025-06-24",
+  "by": "site lead",
+  "text": "Only let us drill between 6 and 8 in the morning, so half days all week."
+ },
+ {
+  "job_id": "J0043",
+  "date": "2025-06-28",
+  "by": "fitter",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0043",
+  "date": "2025-06-28",
+  "by": "workshop lead",
+  "text": "Kept getting stopped for noise, then sheeting down and clearing up every night."
+ },
+ {
+  "job_id": "J0043",
+  "date": "2025-06-28",
+  "by": "fitter",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0044",
+  "date": "2025-07-02",
+  "by": "welder",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0044",
+  "date": "2025-07-02",
+  "by": "fitter",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0044",
+  "date": "2025-07-02",
+  "by": "fitter",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0044",
+  "date": "2025-07-02",
+  "by": "site lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0045",
+  "date": "2025-07-06",
+  "by": "workshop lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0045",
+  "date": "2025-07-06",
+  "by": "workshop lead",
+  "text": "Two off with flu that week, everything dragged."
+ },
+ {
+  "job_id": "J0046",
+  "date": "2025-07-10",
+  "by": "fitter",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0046",
+  "date": "2025-07-10",
+  "by": "welder",
+  "text": "Nothing fitted. Openings were 40mm out from what we were given, remade two panels."
+ },
+ {
+  "job_id": "J0046",
+  "date": "2025-07-10",
+  "by": "site lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0047",
+  "date": "2025-07-14",
+  "by": "workshop lead",
+  "text": "Wrong steel turned up from the stockholder, stood idle until Thursday."
+ },
+ {
+  "job_id": "J0047",
+  "date": "2025-07-14",
+  "by": "welder",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0048",
+  "date": "2025-07-18",
+  "by": "fitter",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0048",
+  "date": "2025-07-18",
+  "by": "site lead",
+  "text": "Kept getting stopped for noise, then sheeting down and clearing up every night."
+ },
+ {
+  "job_id": "J0048",
+  "date": "2025-07-18",
+  "by": "workshop lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0049",
+  "date": "2025-07-23",
+  "by": "site lead",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0049",
+  "date": "2025-07-23",
+  "by": "site lead",
+  "text": "Van died on the M1, lost a day and a half waiting on recovery."
+ },
+ {
+  "job_id": "J0050",
+  "date": "2025-07-27",
+  "by": "welder",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0050",
+  "date": "2025-07-27",
+  "by": "fitter",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0050",
+  "date": "2025-07-27",
+  "by": "welder",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0051",
+  "date": "2025-07-31",
+  "by": "fitter",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0051",
+  "date": "2025-07-31",
+  "by": "fitter",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0051",
+  "date": "2025-07-31",
+  "by": "fitter",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0051",
+  "date": "2025-07-31",
+  "by": "workshop lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0052",
+  "date": "2025-08-04",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0052",
+  "date": "2025-08-04",
+  "by": "site lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0052",
+  "date": "2025-08-04",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0052",
+  "date": "2025-08-04",
+  "by": "welder",
+  "text": "Two off with flu that week, everything dragged."
+ },
+ {
+  "job_id": "J0053",
+  "date": "2025-08-08",
+  "by": "fitter",
+  "text": "Thin stuff moved in the zinc bath, had to press it all flat again."
+ },
+ {
+  "job_id": "J0053",
+  "date": "2025-08-08",
+  "by": "workshop lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0053",
+  "date": "2025-08-08",
+  "by": "site lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0054",
+  "date": "2025-08-12",
+  "by": "welder",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0054",
+  "date": "2025-08-12",
+  "by": "welder",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0055",
+  "date": "2025-08-16",
+  "by": "welder",
+  "text": "Wrong steel turned up from the stockholder, stood idle until Thursday."
+ },
+ {
+  "job_id": "J0055",
+  "date": "2025-08-16",
+  "by": "site lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0056",
+  "date": "2025-08-20",
+  "by": "fitter",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0056",
+  "date": "2025-08-20",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0056",
+  "date": "2025-08-20",
+  "by": "workshop lead",
+  "text": "Had to cut it into short lengths to get it through and splice it on site."
+ },
+ {
+  "job_id": "J0056",
+  "date": "2025-08-20",
+  "by": "welder",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0057",
+  "date": "2025-08-25",
+  "by": "fitter",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0057",
+  "date": "2025-08-25",
+  "by": "workshop lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0057",
+  "date": "2025-08-25",
+  "by": "site lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0058",
+  "date": "2025-08-29",
+  "by": "fitter",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0058",
+  "date": "2025-08-29",
+  "by": "fitter",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0059",
+  "date": "2025-09-02",
+  "by": "welder",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0059",
+  "date": "2025-09-02",
+  "by": "site lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0060",
+  "date": "2025-09-06",
+  "by": "workshop lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0060",
+  "date": "2025-09-06",
+  "by": "workshop lead",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0061",
+  "date": "2025-09-10",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0061",
+  "date": "2025-09-10",
+  "by": "workshop lead",
+  "text": "Had to cut it into short lengths to get it through and splice it on site."
+ },
+ {
+  "job_id": "J0062",
+  "date": "2025-09-14",
+  "by": "workshop lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0063",
+  "date": "2025-09-18",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0063",
+  "date": "2025-09-18",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0063",
+  "date": "2025-09-18",
+  "by": "fitter",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0064",
+  "date": "2025-09-22",
+  "by": "welder",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0064",
+  "date": "2025-09-22",
+  "by": "fitter",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0064",
+  "date": "2025-09-22",
+  "by": "site lead",
+  "text": "Saw won't hold square on heavy section, grinding ends all day."
+ },
+ {
+  "job_id": "J0065",
+  "date": "2025-09-27",
+  "by": "workshop lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0065",
+  "date": "2025-09-27",
+  "by": "workshop lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0065",
+  "date": "2025-09-27",
+  "by": "workshop lead",
+  "text": "Wrong steel turned up from the stockholder, stood idle until Thursday."
+ },
+ {
+  "job_id": "J0065",
+  "date": "2025-09-27",
+  "by": "welder",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0066",
+  "date": "2025-10-01",
+  "by": "fitter",
+  "text": "Kept getting stopped for noise, then sheeting down and clearing up every night."
+ },
+ {
+  "job_id": "J0066",
+  "date": "2025-10-01",
+  "by": "site lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0066",
+  "date": "2025-10-01",
+  "by": "fitter",
+  "text": "Couldn't get the hiab anywhere near, carried every section round by hand."
+ },
+ {
+  "job_id": "J0067",
+  "date": "2025-10-05",
+  "by": "fitter",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0067",
+  "date": "2025-10-05",
+  "by": "workshop lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0068",
+  "date": "2025-10-09",
+  "by": "workshop lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0068",
+  "date": "2025-10-09",
+  "by": "welder",
+  "text": "Two off with flu that week, everything dragged."
+ },
+ {
+  "job_id": "J0068",
+  "date": "2025-10-09",
+  "by": "fitter",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0068",
+  "date": "2025-10-09",
+  "by": "welder",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0069",
+  "date": "2025-10-13",
+  "by": "workshop lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0069",
+  "date": "2025-10-13",
+  "by": "fitter",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0070",
+  "date": "2025-10-17",
+  "by": "welder",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0070",
+  "date": "2025-10-17",
+  "by": "site lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0071",
+  "date": "2025-10-21",
+  "by": "site lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0071",
+  "date": "2025-10-21",
+  "by": "site lead",
+  "text": "Saw won't hold square on heavy section, grinding ends all day."
+ },
+ {
+  "job_id": "J0071",
+  "date": "2025-10-21",
+  "by": "welder",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0071",
+  "date": "2025-10-21",
+  "by": "fitter",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0072",
+  "date": "2025-10-25",
+  "by": "fitter",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0072",
+  "date": "2025-10-25",
+  "by": "workshop lead",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0072",
+  "date": "2025-10-25",
+  "by": "welder",
+  "text": "Only let us drill between 6 and 8 in the morning, so half days all week."
+ },
+ {
+  "job_id": "J0072",
+  "date": "2025-10-25",
+  "by": "welder",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0073",
+  "date": "2025-10-30",
+  "by": "site lead",
+  "text": "Kept getting stopped for noise, then sheeting down and clearing up every night."
+ },
+ {
+  "job_id": "J0073",
+  "date": "2025-10-30",
+  "by": "fitter",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0073",
+  "date": "2025-10-30",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0074",
+  "date": "2025-11-03",
+  "by": "site lead",
+  "text": "Old saw wandering on the big box, every cut needed dressing by hand."
+ },
+ {
+  "job_id": "J0074",
+  "date": "2025-11-03",
+  "by": "welder",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0075",
+  "date": "2025-11-07",
+  "by": "site lead",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0075",
+  "date": "2025-11-07",
+  "by": "site lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0075",
+  "date": "2025-11-07",
+  "by": "workshop lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0075",
+  "date": "2025-11-07",
+  "by": "site lead",
+  "text": "Thin stuff moved in the zinc bath, had to press it all flat again."
+ },
+ {
+  "job_id": "J0076",
+  "date": "2025-11-11",
+  "by": "site lead",
+  "text": "Two off with flu that week, everything dragged."
+ },
+ {
+  "job_id": "J0076",
+  "date": "2025-11-11",
+  "by": "fitter",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0076",
+  "date": "2025-11-11",
+  "by": "fitter",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0077",
+  "date": "2025-11-15",
+  "by": "welder",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0077",
+  "date": "2025-11-15",
+  "by": "fitter",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0077",
+  "date": "2025-11-15",
+  "by": "fitter",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0077",
+  "date": "2025-11-15",
+  "by": "fitter",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0078",
+  "date": "2025-11-19",
+  "by": "site lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0078",
+  "date": "2025-11-19",
+  "by": "welder",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0078",
+  "date": "2025-11-19",
+  "by": "workshop lead",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0079",
+  "date": "2025-11-23",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0079",
+  "date": "2025-11-23",
+  "by": "workshop lead",
+  "text": "Van died on the M1, lost a day and a half waiting on recovery."
+ },
+ {
+  "job_id": "J0080",
+  "date": "2025-11-27",
+  "by": "workshop lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0080",
+  "date": "2025-11-27",
+  "by": "workshop lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0080",
+  "date": "2025-11-27",
+  "by": "site lead",
+  "text": "Old saw wandering on the big box, every cut needed dressing by hand."
+ },
+ {
+  "job_id": "J0080",
+  "date": "2025-11-27",
+  "by": "workshop lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0081",
+  "date": "2025-12-02",
+  "by": "fitter",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0081",
+  "date": "2025-12-02",
+  "by": "fitter",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0081",
+  "date": "2025-12-02",
+  "by": "welder",
+  "text": "Wrong steel turned up from the stockholder, stood idle until Thursday."
+ },
+ {
+  "job_id": "J0082",
+  "date": "2025-12-06",
+  "by": "fitter",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0082",
+  "date": "2025-12-06",
+  "by": "fitter",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0083",
+  "date": "2025-12-10",
+  "by": "welder",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0083",
+  "date": "2025-12-10",
+  "by": "welder",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0083",
+  "date": "2025-12-10",
+  "by": "site lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0083",
+  "date": "2025-12-10",
+  "by": "fitter",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0084",
+  "date": "2025-12-14",
+  "by": "site lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0084",
+  "date": "2025-12-14",
+  "by": "welder",
+  "text": "Kept getting stopped for noise, then sheeting down and clearing up every night."
+ },
+ {
+  "job_id": "J0085",
+  "date": "2025-12-18",
+  "by": "welder",
+  "text": "Couldn't get the hiab anywhere near, carried every section round by hand."
+ },
+ {
+  "job_id": "J0085",
+  "date": "2025-12-18",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0086",
+  "date": "2025-12-22",
+  "by": "site lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0086",
+  "date": "2025-12-22",
+  "by": "fitter",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0086",
+  "date": "2025-12-22",
+  "by": "site lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0087",
+  "date": "2025-12-26",
+  "by": "workshop lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0087",
+  "date": "2025-12-26",
+  "by": "welder",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0087",
+  "date": "2025-12-26",
+  "by": "fitter",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0088",
+  "date": "2025-12-30",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0089",
+  "date": "2026-01-04",
+  "by": "fitter",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0089",
+  "date": "2026-01-04",
+  "by": "fitter",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0090",
+  "date": "2026-01-08",
+  "by": "fitter",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0090",
+  "date": "2026-01-08",
+  "by": "fitter",
+  "text": "Nothing fitted. Openings were 40mm out from what we were given, remade two panels."
+ },
+ {
+  "job_id": "J0090",
+  "date": "2026-01-08",
+  "by": "fitter",
+  "text": "Only let us drill between 6 and 8 in the morning, so half days all week."
+ },
+ {
+  "job_id": "J0090",
+  "date": "2026-01-08",
+  "by": "welder",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0090",
+  "date": "2026-01-08",
+  "by": "fitter",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0091",
+  "date": "2026-01-12",
+  "by": "fitter",
+  "text": "Old saw wandering on the big box, every cut needed dressing by hand."
+ },
+ {
+  "job_id": "J0091",
+  "date": "2026-01-12",
+  "by": "fitter",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0091",
+  "date": "2026-01-12",
+  "by": "workshop lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0091",
+  "date": "2026-01-12",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0092",
+  "date": "2026-01-16",
+  "by": "fitter",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0092",
+  "date": "2026-01-16",
+  "by": "workshop lead",
+  "text": "Had to cut it into short lengths to get it through and splice it on site."
+ },
+ {
+  "job_id": "J0092",
+  "date": "2026-01-16",
+  "by": "workshop lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0093",
+  "date": "2026-01-20",
+  "by": "workshop lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0093",
+  "date": "2026-01-20",
+  "by": "site lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0094",
+  "date": "2026-01-24",
+  "by": "fitter",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0094",
+  "date": "2026-01-24",
+  "by": "welder",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0094",
+  "date": "2026-01-24",
+  "by": "workshop lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0095",
+  "date": "2026-01-28",
+  "by": "welder",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0095",
+  "date": "2026-01-28",
+  "by": "workshop lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0096",
+  "date": "2026-02-01",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0097",
+  "date": "2026-02-06",
+  "by": "workshop lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0097",
+  "date": "2026-02-06",
+  "by": "welder",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0098",
+  "date": "2026-02-10",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0098",
+  "date": "2026-02-10",
+  "by": "site lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0098",
+  "date": "2026-02-10",
+  "by": "workshop lead",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0098",
+  "date": "2026-02-10",
+  "by": "welder",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0099",
+  "date": "2026-02-14",
+  "by": "workshop lead",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0099",
+  "date": "2026-02-14",
+  "by": "welder",
+  "text": "Van died on the M1, lost a day and a half waiting on recovery."
+ },
+ {
+  "job_id": "J0099",
+  "date": "2026-02-14",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0099",
+  "date": "2026-02-14",
+  "by": "workshop lead",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0100",
+  "date": "2026-02-18",
+  "by": "workshop lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0100",
+  "date": "2026-02-18",
+  "by": "workshop lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0100",
+  "date": "2026-02-18",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0101",
+  "date": "2026-02-22",
+  "by": "site lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0101",
+  "date": "2026-02-22",
+  "by": "fitter",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0101",
+  "date": "2026-02-22",
+  "by": "welder",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0102",
+  "date": "2026-02-26",
+  "by": "fitter",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0102",
+  "date": "2026-02-26",
+  "by": "site lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0102",
+  "date": "2026-02-26",
+  "by": "site lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0102",
+  "date": "2026-02-26",
+  "by": "workshop lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0103",
+  "date": "2026-03-02",
+  "by": "welder",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0103",
+  "date": "2026-03-02",
+  "by": "workshop lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0103",
+  "date": "2026-03-02",
+  "by": "fitter",
+  "text": "Couldn't get the hiab anywhere near, carried every section round by hand."
+ },
+ {
+  "job_id": "J0104",
+  "date": "2026-03-06",
+  "by": "workshop lead",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0104",
+  "date": "2026-03-06",
+  "by": "workshop lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0104",
+  "date": "2026-03-06",
+  "by": "site lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0104",
+  "date": "2026-03-06",
+  "by": "site lead",
+  "text": "Thin stuff moved in the zinc bath, had to press it all flat again."
+ },
+ {
+  "job_id": "J0104",
+  "date": "2026-03-06",
+  "by": "welder",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0105",
+  "date": "2026-03-11",
+  "by": "fitter",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0105",
+  "date": "2026-03-11",
+  "by": "fitter",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0105",
+  "date": "2026-03-11",
+  "by": "fitter",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0106",
+  "date": "2026-03-15",
+  "by": "welder",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0106",
+  "date": "2026-03-15",
+  "by": "fitter",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0106",
+  "date": "2026-03-15",
+  "by": "welder",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0106",
+  "date": "2026-03-15",
+  "by": "site lead",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0107",
+  "date": "2026-03-19",
+  "by": "workshop lead",
+  "text": "Saw won't hold square on heavy section, grinding ends all day."
+ },
+ {
+  "job_id": "J0107",
+  "date": "2026-03-19",
+  "by": "site lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0107",
+  "date": "2026-03-19",
+  "by": "workshop lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0108",
+  "date": "2026-03-23",
+  "by": "workshop lead",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0108",
+  "date": "2026-03-23",
+  "by": "site lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0108",
+  "date": "2026-03-23",
+  "by": "site lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0109",
+  "date": "2026-03-27",
+  "by": "welder",
+  "text": "Had to cut it into short lengths to get it through and splice it on site."
+ },
+ {
+  "job_id": "J0109",
+  "date": "2026-03-27",
+  "by": "fitter",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0109",
+  "date": "2026-03-27",
+  "by": "workshop lead",
+  "text": "Nothing fitted. Openings were 40mm out from what we were given, remade two panels."
+ },
+ {
+  "job_id": "J0110",
+  "date": "2026-03-31",
+  "by": "fitter",
+  "text": "Couldn't get the hiab anywhere near, carried every section round by hand."
+ },
+ {
+  "job_id": "J0110",
+  "date": "2026-03-31",
+  "by": "workshop lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0110",
+  "date": "2026-03-31",
+  "by": "welder",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0111",
+  "date": "2026-04-04",
+  "by": "fitter",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0111",
+  "date": "2026-04-04",
+  "by": "site lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0111",
+  "date": "2026-04-04",
+  "by": "site lead",
+  "text": "Dave was off with his back so the lad did the welding, took far longer."
+ },
+ {
+  "job_id": "J0111",
+  "date": "2026-04-04",
+  "by": "welder",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0112",
+  "date": "2026-04-08",
+  "by": "site lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0112",
+  "date": "2026-04-08",
+  "by": "workshop lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0112",
+  "date": "2026-04-08",
+  "by": "site lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0113",
+  "date": "2026-04-13",
+  "by": "welder",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0113",
+  "date": "2026-04-13",
+  "by": "site lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0113",
+  "date": "2026-04-13",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0113",
+  "date": "2026-04-13",
+  "by": "workshop lead",
+  "text": "Thin stuff moved in the zinc bath, had to press it all flat again."
+ },
+ {
+  "job_id": "J0114",
+  "date": "2026-04-17",
+  "by": "workshop lead",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0114",
+  "date": "2026-04-17",
+  "by": "workshop lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0114",
+  "date": "2026-04-17",
+  "by": "workshop lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0115",
+  "date": "2026-04-21",
+  "by": "fitter",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0116",
+  "date": "2026-04-25",
+  "by": "site lead",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0116",
+  "date": "2026-04-25",
+  "by": "workshop lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0117",
+  "date": "2026-04-29",
+  "by": "fitter",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0117",
+  "date": "2026-04-29",
+  "by": "welder",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0117",
+  "date": "2026-04-29",
+  "by": "fitter",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0117",
+  "date": "2026-04-29",
+  "by": "site lead",
+  "text": "Couldn't get the hiab anywhere near, carried every section round by hand."
+ },
+ {
+  "job_id": "J0118",
+  "date": "2026-05-03",
+  "by": "welder",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0118",
+  "date": "2026-05-03",
+  "by": "site lead",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0119",
+  "date": "2026-05-07",
+  "by": "fitter",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0119",
+  "date": "2026-05-07",
+  "by": "site lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0119",
+  "date": "2026-05-07",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0119",
+  "date": "2026-05-07",
+  "by": "site lead",
+  "text": "Had to cut it into short lengths to get it through and splice it on site."
+ },
+ {
+  "job_id": "J0120",
+  "date": "2026-05-11",
+  "by": "site lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0120",
+  "date": "2026-05-11",
+  "by": "fitter",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0120",
+  "date": "2026-05-11",
+  "by": "fitter",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0121",
+  "date": "2026-05-16",
+  "by": "welder",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0121",
+  "date": "2026-05-16",
+  "by": "fitter",
+  "text": "Old saw wandering on the big box, every cut needed dressing by hand."
+ },
+ {
+  "job_id": "J0122",
+  "date": "2026-05-20",
+  "by": "site lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0122",
+  "date": "2026-05-20",
+  "by": "workshop lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0122",
+  "date": "2026-05-20",
+  "by": "workshop lead",
+  "text": "Only let us drill between 6 and 8 in the morning, so half days all week."
+ },
+ {
+  "job_id": "J0122",
+  "date": "2026-05-20",
+  "by": "welder",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0123",
+  "date": "2026-05-24",
+  "by": "workshop lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0123",
+  "date": "2026-05-24",
+  "by": "welder",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0124",
+  "date": "2026-05-28",
+  "by": "workshop lead",
+  "text": "Saw won't hold square on heavy section, grinding ends all day."
+ },
+ {
+  "job_id": "J0124",
+  "date": "2026-05-28",
+  "by": "fitter",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0124",
+  "date": "2026-05-28",
+  "by": "welder",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0125",
+  "date": "2026-06-01",
+  "by": "fitter",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0125",
+  "date": "2026-06-01",
+  "by": "workshop lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0125",
+  "date": "2026-06-01",
+  "by": "workshop lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": null,
+  "date": "2026-06-01",
+  "by": "workshop lead",
+  "text": "New bandsaw commissioned today. Cuts the heavy box dead square, no more dressing ends."
+ },
+ {
+  "job_id": "J0126",
+  "date": "2026-06-05",
+  "by": "site lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0126",
+  "date": "2026-06-05",
+  "by": "site lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0126",
+  "date": "2026-06-05",
+  "by": "welder",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0126",
+  "date": "2026-06-05",
+  "by": "welder",
+  "text": "Fitters stood about waiting for people to clear out before they could start."
+ },
+ {
+  "job_id": "J0127",
+  "date": "2026-06-09",
+  "by": "welder",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0127",
+  "date": "2026-06-09",
+  "by": "site lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0127",
+  "date": "2026-06-09",
+  "by": "workshop lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0128",
+  "date": "2026-06-13",
+  "by": "fitter",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0128",
+  "date": "2026-06-13",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0128",
+  "date": "2026-06-13",
+  "by": "workshop lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0129",
+  "date": "2026-06-18",
+  "by": "workshop lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0129",
+  "date": "2026-06-18",
+  "by": "fitter",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0129",
+  "date": "2026-06-18",
+  "by": "workshop lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0130",
+  "date": "2026-06-22",
+  "by": "welder",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0130",
+  "date": "2026-06-22",
+  "by": "workshop lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0130",
+  "date": "2026-06-22",
+  "by": "fitter",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0130",
+  "date": "2026-06-22",
+  "by": "workshop lead",
+  "text": "Had to cut it into short lengths to get it through and splice it on site."
+ },
+ {
+  "job_id": "J0131",
+  "date": "2026-06-26",
+  "by": "fitter",
+  "text": "Fitters stood about waiting for people to clear out before they could start."
+ },
+ {
+  "job_id": "J0131",
+  "date": "2026-06-26",
+  "by": "workshop lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0131",
+  "date": "2026-06-26",
+  "by": "workshop lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0132",
+  "date": "2026-06-30",
+  "by": "welder",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0132",
+  "date": "2026-06-30",
+  "by": "fitter",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0132",
+  "date": "2026-06-30",
+  "by": "workshop lead",
+  "text": "Dave was off with his back so the lad did the welding, took far longer."
+ },
+ {
+  "job_id": "J0133",
+  "date": "2026-07-04",
+  "by": "fitter",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0133",
+  "date": "2026-07-04",
+  "by": "welder",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0134",
+  "date": "2026-07-08",
+  "by": "workshop lead",
+  "text": "Had to cut it into short lengths to get it through and splice it on site."
+ },
+ {
+  "job_id": "J0134",
+  "date": "2026-07-08",
+  "by": "site lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0134",
+  "date": "2026-07-08",
+  "by": "site lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0135",
+  "date": "2026-07-12",
+  "by": "welder",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0135",
+  "date": "2026-07-12",
+  "by": "site lead",
+  "text": "Fitters stood about waiting for people to clear out before they could start."
+ },
+ {
+  "job_id": "J0136",
+  "date": "2026-07-16",
+  "by": "site lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0136",
+  "date": "2026-07-16",
+  "by": "fitter",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0136",
+  "date": "2026-07-16",
+  "by": "workshop lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0137",
+  "date": "2026-07-21",
+  "by": "welder",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0137",
+  "date": "2026-07-21",
+  "by": "welder",
+  "text": "Kept getting stopped for noise, then sheeting down and clearing up every night."
+ },
+ {
+  "job_id": "J0138",
+  "date": "2026-07-25",
+  "by": "fitter",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0138",
+  "date": "2026-07-25",
+  "by": "welder",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0139",
+  "date": "2026-07-29",
+  "by": "workshop lead",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0139",
+  "date": "2026-07-29",
+  "by": "site lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0139",
+  "date": "2026-07-29",
+  "by": "workshop lead",
+  "text": "Galv collected by the usual lot."
+ },
+ {
+  "job_id": "J0140",
+  "date": "2026-08-02",
+  "by": "workshop lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0140",
+  "date": "2026-08-02",
+  "by": "welder",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0141",
+  "date": "2026-08-06",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0141",
+  "date": "2026-08-06",
+  "by": "workshop lead",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0142",
+  "date": "2026-08-10",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0142",
+  "date": "2026-08-10",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0142",
+  "date": "2026-08-10",
+  "by": "welder",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0142",
+  "date": "2026-08-10",
+  "by": "workshop lead",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0142",
+  "date": "2026-08-10",
+  "by": "welder",
+  "text": "Couldn't get the hiab anywhere near, carried every section round by hand."
+ },
+ {
+  "job_id": "J0143",
+  "date": "2026-08-14",
+  "by": "workshop lead",
+  "text": "Thin stuff moved in the zinc bath, had to press it all flat again."
+ },
+ {
+  "job_id": "J0143",
+  "date": "2026-08-14",
+  "by": "welder",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0144",
+  "date": "2026-08-18",
+  "by": "welder",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0144",
+  "date": "2026-08-18",
+  "by": "workshop lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0144",
+  "date": "2026-08-18",
+  "by": "site lead",
+  "text": "We never went and measured it ourselves and paid for it. Rework on every bracket."
+ },
+ {
+  "job_id": "J0144",
+  "date": "2026-08-18",
+  "by": "fitter",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0145",
+  "date": "2026-08-23",
+  "by": "welder",
+  "text": "Couldn't get the hiab anywhere near, carried every section round by hand."
+ },
+ {
+  "job_id": "J0145",
+  "date": "2026-08-23",
+  "by": "fitter",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0146",
+  "date": "2026-08-27",
+  "by": "welder",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0146",
+  "date": "2026-08-27",
+  "by": "site lead",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0147",
+  "date": "2026-08-31",
+  "by": "welder",
+  "text": "Had to cut it into short lengths to get it through and splice it on site."
+ },
+ {
+  "job_id": "J0147",
+  "date": "2026-08-31",
+  "by": "welder",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0148",
+  "date": "2026-09-04",
+  "by": "workshop lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0148",
+  "date": "2026-09-04",
+  "by": "site lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0148",
+  "date": "2026-09-04",
+  "by": "welder",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0148",
+  "date": "2026-09-04",
+  "by": "workshop lead",
+  "text": "Came back from the dippers like a banana, two days straightening."
+ },
+ {
+  "job_id": "J0149",
+  "date": "2026-09-08",
+  "by": "welder",
+  "text": "RAMS sent over."
+ },
+ {
+  "job_id": "J0149",
+  "date": "2026-09-08",
+  "by": "site lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0150",
+  "date": "2026-09-12",
+  "by": "site lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0151",
+  "date": "2026-09-16",
+  "by": "workshop lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0151",
+  "date": "2026-09-16",
+  "by": "fitter",
+  "text": "Four of us manhandling steel up the stairwell all day. Never again at that price."
+ },
+ {
+  "job_id": "J0152",
+  "date": "2026-09-20",
+  "by": "workshop lead",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0153",
+  "date": "2026-09-25",
+  "by": "fitter",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0153",
+  "date": "2026-09-25",
+  "by": "welder",
+  "text": "Nothing fitted. Openings were 40mm out from what we were given, remade two panels."
+ },
+ {
+  "job_id": "J0154",
+  "date": "2026-09-29",
+  "by": "site lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0154",
+  "date": "2026-09-29",
+  "by": "welder",
+  "text": "Customer happy, signed off."
+ },
+ {
+  "job_id": "J0155",
+  "date": "2026-10-03",
+  "by": "welder",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0155",
+  "date": "2026-10-03",
+  "by": "welder",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0156",
+  "date": "2026-10-07",
+  "by": "site lead",
+  "text": "Drawings approved."
+ },
+ {
+  "job_id": "J0156",
+  "date": "2026-10-07",
+  "by": "workshop lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0156",
+  "date": "2026-10-07",
+  "by": "workshop lead",
+  "text": "Wrong steel turned up from the stockholder, stood idle until Thursday."
+ },
+ {
+  "job_id": "J0157",
+  "date": "2026-10-11",
+  "by": "site lead",
+  "text": "Photos sent to the office."
+ },
+ {
+  "job_id": "J0157",
+  "date": "2026-10-11",
+  "by": "workshop lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0157",
+  "date": "2026-10-11",
+  "by": "fitter",
+  "text": "Primer running low, ordered more."
+ },
+ {
+  "job_id": "J0158",
+  "date": "2026-10-15",
+  "by": "site lead",
+  "text": "Two off with flu that week, everything dragged."
+ },
+ {
+  "job_id": "J0158",
+  "date": "2026-10-15",
+  "by": "workshop lead",
+  "text": "Load strapped and ready for the morning."
+ },
+ {
+  "job_id": "J0159",
+  "date": "2026-10-19",
+  "by": "site lead",
+  "text": "Snag list clear."
+ },
+ {
+  "job_id": "J0159",
+  "date": "2026-10-19",
+  "by": "workshop lead",
+  "text": "Went together nicely."
+ },
+ {
+  "job_id": "J0160",
+  "date": "2026-10-23",
+  "by": "workshop lead",
+  "text": "Powder coat colour confirmed as RAL 7016."
+ },
+ {
+  "job_id": "J0160",
+  "date": "2026-10-23",
+  "by": "workshop lead",
+  "text": "Galv collected by the usual lot."
+ }
+]
