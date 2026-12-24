@@ -12,7 +12,7 @@ class MekoError(RuntimeError):
 
 class Meko:
     def __init__(self, url=None, token=None, datapack=None, agent="estimator"):
-        self.url = url or os.environ.get("MEKO_URL", "https://mcp.mekodata.ai/mcp")
+        self.url = url or os.environ.get("MEKO_URL") or "https://mcp.mekodata.ai/mcp"
         self.token = token or os.environ.get("MEKO_TOKEN", "")
         self.datapack, self.agent = datapack or os.environ.get("MEKO_DATAPACK_ID", ""), agent
         self.session, self.ids = None, itertools.count(1)

@@ -42,7 +42,14 @@ Four versions of the estimator get the same model and instructions. Only the con
 
 Not run yet.
 
-## Run it
+## Run it on Vercel
+
+1. In the Vercel project settings, add `ANTHROPIC_API_KEY`, `MEKO_TOKEN` and `RUN_PASSWORD` (letters and numbers),
+   then redeploy so they take effect.
+2. Open the site, enter the password, load the notes, try three, then run the full test.
+3. Download the results. They're only kept in your browser until you do.
+
+## Run it on your computer
 
 Python 3.10 or newer. No packages needed.
 

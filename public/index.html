@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Gaffer: live test</title>
+<style>
+:root{--ink:#1d2329;--mute:#5d6770;--line:#cfd5d9;--bg:#eef0f1;--card:#fff;--go:#a8380f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:32px 20px 64px}h1{font-size:30px;margin:0}h2{font-size:18px;margin:0 0 6px}
+p{margin:4px 0 12px;max-width:65ch}.mute{color:var(--mute)}section{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:20px;margin-top:16px}
+input{font:inherit;padding:9px 11px;border:1px solid #87919a;border-radius:4px;width:240px;max-width:100%}
+button{font:inherit;font-weight:600;padding:9px 16px;border:1px solid var(--go);border-radius:4px;background:var(--go);color:#fff;cursor:pointer;margin:0 6px 6px 0}
+button.alt{background:#fff;color:var(--go)}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #2f6fb0;outline-offset:2px}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+#msg{white-space:pre-wrap;overflow-wrap:anywhere}.bad{color:#a11212}
+</style></head><body><main>
+<h1>Gaffer: live test</h1>
+<p class="mute">Does remembering why old jobs overran make better quotes? All jobs and notes here are made up.</p>
+<section><h2>1. Check the keys</h2>
+<form id="f"><label for="pw">Run password</label><br><input id="pw" type="password" autocomplete="off"> <button>Check</button></form><p id="keys" class="mute"></p></section>
+<section><h2>2. Load the shop notes into Meko</h2><p id="loaded" class="mute">Not loaded.</p>
+<button id="load" disabled>Load notes</button><button id="fresh" class="alt" disabled>Start again with a new datapack</button></section>
+<section><h2>3. Price the jobs</h2><p>Try three first. The full run prices 40 jobs four ways, and picks up where it left off if it stops.</p>
+<button id="three" class="alt" disabled>Try three with Meko</button><button id="all" disabled>Run the full test</button><button id="stop" class="alt" disabled>Stop</button></section>
+<section aria-live="polite"><h2>Progress</h2><p id="msg" class="mute">Enter the run password to start.</p></section>
+<section><h2>Results</h2><div class="wrap"><table><thead><tr><th>Version</th><th>Priced</th><th>Average error</th><th>Underquoted by over 10%</th><th>Clean jobs overpriced</th><th>Fooled by fixed problem</th><th>Tokens in, per quote</th></tr></thead><tbody id="out"></tbody></table></div>
+<p style="margin-top:14px"><button id="save" class="alt">Download results</button><button id="clear" class="alt">Clear quotes</button></p></section>
+</main><script>
+const $=i=>document.getElementById(i),ARMS={none:"Enquiry only",table:"Hours table",all_notes:"Every note pasted in",meko:"Meko"};
+let info=null,busy=false,halt=false,st={datapack:"",next:0,rows:{none:{},table:{},all_notes:{},meko:{}},scores:{},model:""};
+try{const s=JSON.parse(localStorage.gaffer||"null");if(s&&s.rows)st=s}catch{}
+const keep=()=>{try{localStorage.gaffer=JSON.stringify(st)}catch{}};
+const say=(t,bad)=>{$("msg").textContent=t;$("msg").className=bad?"bad":"mute"};
+async function api(b){const r=await fetch("/api/run",{method:"POST",headers:{"Content-Type":"application/json","X-Run-Password":$("pw").value.replace(/[^\x21-\x7e]/g,"")},body:JSON.stringify(b)});
+ let d;try{d=await r.json()}catch{throw Error("Server error "+r.status+". Try again.")}if(!r.ok)throw Error(d.error);return d}
+function draw(){const full=info&&st.datapack&&st.next>=info.notes;
+ $("loaded").textContent=!st.datapack?"Not loaded.":info?`${st.next} of ${info.notes} notes in datapack ${st.datapack}.`:`Datapack ${st.datapack}.`;
+ $("load").disabled=busy||!info||!info.meko||full;$("fresh").disabled=busy||!st.datapack||!info;
+ $("three").disabled=busy||!full||!info.anthropic;$("all").disabled=busy||!full||!info.anthropic;$("stop").disabled=!busy;$("clear").disabled=busy;
+ $("out").replaceChildren(...Object.entries(ARMS).map(([k,n])=>{const s=st.scores[k],tr=document.createElement("tr");
+  [n,Object.keys(st.rows[k]).length+" of 40",s?s.avg_error_pct+"%":"-",s?s.loss_makers.replace("/"," of "):"-",s?s.overpriced_clean.replace("/"," of "):"-",s?s.fell_for_fixed_problem.replace("/"," of "):"-",s?s.tokens_in.toLocaleString("en-GB"):"-"].forEach(v=>{const c=document.createElement("td");c.textContent=v;tr.append(c)});return tr}))}
+async function job(f){busy=true;halt=false;draw();try{await f()}catch(e){say(e.message,true)}busy=false;keep();draw()}
+$("f").onsubmit=e=>{e.preventDefault();job(async()=>{info=await api({action:"check"});
+ if(st.model&&st.model!==info.model&&Object.values(st.rows).some(r=>Object.keys(r).length))say(`Saved quotes used ${st.model}, but Vercel is now set to ${info.model}. Clear quotes before running more.`,true);else{st.model=info.model;say("Ready.")}
+ $("keys").textContent=`Anthropic key: ${info.anthropic?"found":"missing"}. Meko key: ${info.meko?"found":"missing"}. Model: ${info.model}.`})};
+$("load").onclick=()=>job(async()=>{if(!st.datapack){st.datapack=(await api({action:"new_datapack"})).datapack;st.next=0;keep()}
+ while(st.next<info.notes&&!halt){const d=await api({action:"load",datapack:st.datapack,start:st.next});st.next=d.next;keep();draw();say(`Loading notes: ${st.next} of ${info.notes}`);if(d.error)throw Error(`Stopped at note ${st.next}. ${d.error}`)}
+ say(halt?"Stopped.":"Notes loaded. Meko may need a minute to index them before you price anything.")});
+$("fresh").onclick=()=>{if(st.rows.meko&&Object.keys(st.rows.meko).length)st.rows.meko={};delete st.scores.meko;st.datapack="";st.next=0;keep();draw();say("Cleared. Press Load notes.")};
+async function price(arm,ids){const todo=ids.filter(i=>!st.rows[arm][i]);let n=ids.length-todo.length,err=null;
+ await Promise.all([0,1,2].map(async()=>{while(todo.length&&!halt&&!err){const id=todo.shift();try{st.rows[arm][id]=await api({action:"quote",arm,id,datapack:st.datapack});keep();say(`${ARMS[arm]}: ${++n} of ${ids.length}`);draw()}catch(e){err=e}}}));
+ if(err)throw err;const rows=info.tests.map(i=>st.rows[arm][i]).filter(Boolean);
+ if(rows.length===info.tests.length)st.scores[arm]=await api({action:"score",rows:rows.map(({id,hours,usage})=>({id,hours,usage}))})}
+const ok=()=>{if(st.model!==info.model)throw Error("The model has changed since the saved quotes. Clear quotes first.")};
+$("three").onclick=()=>job(async()=>{ok();const ids=info.tests.slice(0,3);await price("meko",ids);if(!halt)say(ids.map(i=>{const r=st.rows.meko[i];return`${i}: ${r.hours} hours, ${r.evidence.length} notes found\n`+(r.reasons.map(x=>`   +${x.extra_hours}h ${x.why} (${(x.job_ids||[]).join(", ")})`).join("\n")||"   Standard hours")}).join("\n"))});
+$("all").onclick=()=>job(async()=>{ok();for(const a of Object.keys(ARMS)){if(halt)break;await price(a,info.tests)}say(halt?"Stopped. Press Run to carry on.":"Finished. Download the results and send them over.")});
+$("stop").onclick=()=>{halt=true;say("Stopping after the current jobs.")};
+$("clear").onclick=()=>{st.rows={none:{},table:{},all_notes:{},meko:{}};st.scores={};st.model=info?info.model:"";keep();draw();say("Quotes cleared.")};
+$("save").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(st,null,1)],{type:"application/json"}));a.download="gaffer-results.json";a.click();URL.revokeObjectURL(a.href)};
+draw();
+</script></body></html>

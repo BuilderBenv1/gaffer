@@ -1,7 +1,7 @@
 """One estimator, four levels of context. Only the context changes between arms, never the instructions."""
 import json, os, re, urllib.request
 
-MODEL = os.environ.get("MODEL", "claude-sonnet-5-6")
+MODEL = os.environ.get("MODEL") or "claude-sonnet-5-6"
 SYSTEM = """You estimate labour hours for a small steel fabrication firm. Start from the standard hours given.
 Change them only for a reason the evidence supports, and only if it applies to THIS job.
 Bad luck on an old job is not a reason. A problem the workshop has since fixed is not a reason.
