@@ -80,6 +80,7 @@ class Meko:
                        limit=limit).get("results") or {})
         mem = r.get("memory") or []
         if isinstance(mem, dict): mem = mem.get("results") or []
+        mem = mem[:limit]
         kb = r.get("knowledge_base") or []
         if isinstance(kb, dict): kb = kb.get("results") or []
         return ([dict(id=m.get("id"), text=m.get("memory") or m.get("text") or "", score=m.get("score")) for m in mem]

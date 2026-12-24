@@ -121,6 +121,7 @@ def write(seed=7):
         (DATA / f"{name}.json").write_text(json.dumps(rows, indent=1))
         print(f"{name}: {len(rows)}")
     (DATA / "final.json").write_text(json.dumps(build_final(), indent=1))
+    (DATA / "hard.json").write_text(json.dumps(build_hard(), indent=1))
 
 
 # The final test. Same trouble, but worded in ways that appear nowhere in the history or the first 40 jobs.
@@ -140,18 +141,42 @@ ORDINARY = ["Black powder coat please.", "Hoping to have it in by Easter.", "Two
             "Please include VAT separately.", "Happy to talk it through on the phone.", "A photo of the old one is attached."]
 
 
-def build_final(seed=2027):
+# The hard test. No word here (four letters or more, compared by its first four) appears in the shop notes or the
+# old enquiries. tests/test_all.py checks that. An estimator has to understand it, not match it.
+HARD = {
+    "access": ["We are on an island and the ferry only takes folk on foot.", "Rooftop garden, and a ladder is how you get up there.",
+               "The cottage is up a cliff path.", "Our courtyard is enclosed, so you come in via the kitchen.",
+               "Bollards block the lane."],
+    "occupied": ["The theatre has matinees and evening shows.", "Exams are on in the hall that fortnight.",
+                 "We run a call centre and the phones are always live.", "It is a hospice, so calm matters to us.",
+                 "Guests will be asleep upstairs."],
+    "dims": ["My brother-in-law ran a tape over it and jotted some numbers.", "Go by what the previous contractor reckoned.",
+             "The estate agent's plan has all the numbers on it.", "I paced it out, roughly nine strides."],
+    "galv": ["Salt air here, so rust is our enemy, and I want dainty spindles.", "Same silvery look as motorway barriers, with pencil rods.",
+             "It has to outlast the weather for decades. Delicate stems, please."],
+    "saw": ["Columns in 300 SHS.", "Big chunky RHS beams.", "Legs from the largest tube going."],
+}
+PLAIN = ["We are in no rush.", "Paint should match the gutters.", "Invoice goes to our accountant.", "Ring me after five.",
+         "My neighbour suggested you.", "Budget is flexible."]
+
+
+def build_hard():
+    return build_final(4099, HARD, PLAIN, 2900)
+
+
+def build_final(seed=2027, wording=None, ordinary=None, first=1900):
+    wording, ordinary = wording or FRESH, ordinary or ORDINARY
     rng = random.Random(seed)
     plan = ([[c] for c in ("access", "occupied", "dims", "galv") for _ in range(5)]
             + [["access", "occupied"], ["dims", "galv"]] * 2 + [["saw"]] * 6 + [[]] * 10)
     rng.shuffle(plan)
-    used, out = {c: rng.sample(v, len(v)) for c, v in FRESH.items()}, []
+    used, out = {c: rng.sample(v, len(v)) for c, v in wording.items()}, []
     for i, causes in enumerate(plan):
-        j, _ = make_job(rng, 1900 + i, date(2026, 11, 2) + timedelta(days=i), causes)
+        j, _ = make_job(rng, first + i, date(2026, 11, 2) + timedelta(days=i), causes)
         lines = []
         for c in causes:
             lines.append(used[c][0]); used[c] = used[c][1:] + used[c][:1]
-        lines.append(rng.choice(ORDINARY)); rng.shuffle(lines)
+        lines.append(rng.choice(ordinary)); rng.shuffle(lines)
         out.append(dict(id=j["id"], date=j["date"], type=j["type"], size=j["size"],
             enquiry=" ".join([j["enquiry"].split(". ")[0].rstrip(".").replace("for a gates", "for gates") + "."] + lines), standard_hours=j["quoted_hours"],
             answer=dict(actual_hours=j["actual_hours"], causes=causes,

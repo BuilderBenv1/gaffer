@@ -54,6 +54,16 @@ def search_all(t, *stores):
     return list(seen.values())
 
 
+def search_lean(t, shop, lessons):
+    """Lessons first. Each already holds the shop's own note, so the raw notes are only asked what has changed since."""
+    conv, seen = lessons.conversation(f"Looking up {t['id']}"), {}
+    for q in queries(t)[:-2]:  # the details of this enquiry, without the general questions
+        for h in lessons.search(q, conv, 5): seen.setdefault(h["text"], dict(h, asked=q, store=lessons.agent))
+    conv = shop.conversation(f"Looking up {t['id']}")
+    for h in shop.search(queries(t)[-1], conv, 4): seen.setdefault(h["text"], dict(h, asked=queries(t)[-1], store=shop.agent))
+    return list(seen.values())
+
+
 def quote(arm, t, db, notes=(), shop=None, lessons=None, record=None, llm=ask):
     """shop, lessons and record are three separate Meko datapacks.
 
@@ -63,14 +73,19 @@ def quote(arm, t, db, notes=(), shop=None, lessons=None, record=None, llm=ask):
     prompt, hits = base_prompt(t), []
     if arm != "none":
         rows = db.similar(t["type"], t["size"])
+        if arm == "lean":
+            hits = search_lean(t, shop, lessons)
         if arm in ("meko", "gaffer"):
             hits = search_all(t, *([shop, lessons] if arm == "gaffer" else [shop]))
+        if hits:  # leave out jobs this estimator has no record of, such as the learning demo's
+            known = {r[0] for r in db.q("SELECT id FROM jobs")}
+            hits = [h for h in hits if set(re.findall(r"J\d{4}", h["text"])) <= known]
             rows += [r for r in db.by_ids(re.findall(r"J\d{4}", " ".join(h["text"] for h in hits))) if r["id"] not in {x["id"] for x in rows}]
         if arm == "all_notes":
             rows = db.by_ids([r[0] for r in db.q("SELECT id FROM jobs")])
         prompt += table(rows)
     if arm == "all_notes": prompt += "\nSHOP NOTES\n" + "\n".join(map(note_line, notes))
-    if arm in ("meko", "gaffer"): prompt += "\nWHAT THE SHOP REMEMBERS\n" + "\n".join(h["text"] for h in hits)
+    if arm in ("meko", "gaffer", "lean"): prompt += "\nWHAT THE SHOP REMEMBERS\n" + "\n".join(h["text"] for h in hits)
     out, usage = llm(prompt)
     if record:
         conv = record.conversation(f"Quote {t['id']}")

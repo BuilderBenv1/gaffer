@@ -12,8 +12,8 @@ from gaffer.db import Jobs
 from gaffer.meko import Meko
 from gaffer.score import score
 
-ARMS = ("none", "table", "all_notes", "meko", "gaffer")
-SETS = {"practice": "heldout", "final": "final"}
+ARMS = ("none", "table", "all_notes", "meko", "gaffer", "lean")
+SETS = {"practice": "heldout", "final": "final", "hard": "hard"}
 BATCH = 15
 
 
@@ -38,9 +38,9 @@ def last_saved(shop, notes, start):
 
 def stores(b, arm="gaffer"):
     p = b["packs"]
-    if arm not in ("meko", "gaffer"): return {}
+    if arm not in ("meko", "gaffer", "lean"): return {}
     out = dict(shop=Meko(datapack=p["shop"]), record=Meko(datapack=p["record"]))
-    if arm == "gaffer": out["lessons"] = Meko(datapack=p["lessons"], agent="debrief")
+    if arm != "meko": out["lessons"] = Meko(datapack=p["lessons"], agent="debrief")
     return out
 
 
@@ -50,7 +50,7 @@ def act(b):
     if a == "check":
         return dict(anthropic=bool(os.environ.get("ANTHROPIC_API_KEY")), meko=bool(os.environ.get("MEKO_TOKEN")),
                     model=estimator.MODEL, notes=len(notes), practice=[t["id"] for t in tests],
-                    final=[t["id"] for t in dataset.load("final")[2]],
+                    hard=[t["id"] for t in dataset.load("hard")[2]],
                     debriefs=[j["id"] for j in jobs if j["actual_hours"] > j["quoted_hours"] * (1 + debrief.WORTH_A_LOOK)])
     if a == "packs":
         when = time.strftime("%d%b-%H%M")

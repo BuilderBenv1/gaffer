@@ -97,6 +97,19 @@ What it doesn't show:
   keeping quote records out of the shop's memory.
 - One run, on synthetic jobs.
 
+## Round three: slimmer Gaffer, harder test
+
+Fixed on 24 December 2026, before running it:
+
+- **Slimmer Gaffer** (`search_lean`). It searches the lessons for each detail in the enquiry, and asks the raw notes only
+  what the workshop has changed since. Each lesson already holds the fitter's exact note.
+- **Harder test** (`data/hard.json`). 40 new enquiries that share no words with the shop notes or old enquiries, apart
+  from the opening line. A test checks every word of four letters or more by its first four letters.
+- **Gate**: the slimmer version runs on the 40 practice jobs first. The hard test only starts if its average error is 5%
+  or less, it badly underquotes 2 or fewer, and it backs at least 26 of 28 problems.
+- **Which version we enter**: slimmer Gaffer, if its average error on the hard test is no more than 0.5 points worse than
+  shop notes alone and it backs at least as many problems. Otherwise the debriefs go, and we enter shop notes alone.
+
 ## Run it
 
 1. In Vercel, set `ANTHROPIC_API_KEY`, `MEKO_TOKEN` and `RUN_PASSWORD` for Production, then deploy.
