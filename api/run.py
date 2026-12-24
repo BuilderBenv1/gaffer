@@ -29,8 +29,8 @@ def last_saved(shop, notes, start):
     try:
         conv = shop.conversation("Checking what is loaded")
         got = {m.get("data") or m.get("memory") for m in shop.call("memory_get_all", conversation_id=conv, agent_id=shop.agent)["memories"]}
-        done = [i + 1 for i in range(start, min(start + 2 * BATCH, len(notes))) if estimator.note_line(notes[i]) in got]
-        return max(done, default=start)
+        while start < len(notes) and estimator.note_line(notes[start]) in got: start += 1  # stop at the first gap
+        return start
     except Exception:
         traceback.print_exc()
         return start  # worst case a few notes are saved twice, and search drops repeats
