@@ -33,6 +33,7 @@ header .bar{--b:#fff}header .bar .std{background:#cfd7de}header .cap{font-size:1
 .notes li{padding:11px 0;border-top:1px solid var(--rule)}.notes b{font-weight:600;display:block}.notes small,.small{font-size:15px;color:var(--mute)}
 .notes li.yes{border-top:4px solid var(--add)}.notes li.no{color:var(--mute)}.qs{margin:0 0 18px;padding-left:20px}.reason{border-left:6px solid var(--add);padding:2px 0 2px 16px;margin:0 0 16px}.reason.zero{border-color:var(--rule)}.reason p{margin:4px 0 0}
 .ctrl{display:flex;gap:10px;margin-top:22px;align-items:center;flex-wrap:wrap}.ctrl span{margin-left:auto}
+.learn{list-style:none;padding:0;margin:24px 0 0}.learn li{border-top:2px solid var(--ink);padding:20px 0 26px}.learn .ask{margin:8px 0 14px}.learn .bar{padding-top:6px}.learn .bar .ticks{top:60px}
 .how{list-style:none;padding:0;margin:24px 0 0}.how li{display:grid;grid-template-columns:1.1fr 2fr 1.1fr;gap:8px 32px;padding:20px 0;border-top:2px solid var(--ink)}.how p{margin:0}
 .wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th{text-align:left;font-weight:600;vertical-align:bottom;font-size:15px}td,th{padding:11px 16px 11px 0;border-bottom:1px solid var(--rule)}
 .err{display:flex;align-items:center;gap:10px;min-width:190px}.err i{height:20px;background:#8b99a6;display:block}tr.us .err i{background:var(--add)}tr.us td{font-weight:650}
