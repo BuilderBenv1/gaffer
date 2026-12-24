@@ -38,9 +38,26 @@ Four versions of the estimator get the same model and instructions. Only the con
 | Standard x average overrun per job type | 12.1% | 9 of 40 | 10 of 10 |
 | Perfect knowledge of the causes | 3.2% | 0 of 40 | 0 of 10 |
 
-### Results
+### Results, round one
 
-Not run yet.
+Run on 24 December 2026 against Meko Cloud with claude-sonnet-5-6. Raw quotes: `results/round-1.json`.
+
+| Version | Average error | Underquoted by over 10% | Clean jobs overpriced by over 10% | Overpriced for a fixed problem | Tokens in, per quote |
+|---|---|---|---|---|---|
+| Enquiry only | 15.0% | 24 of 40 | 0 of 10 | 0 of 6 | 248 |
+| Hours table | 11.5% | 13 of 40 | 1 of 10 | 2 of 6 | 808 |
+| Every note pasted in | 3.3% | 0 of 40 | 0 of 10 | 0 of 6 | 25,786 |
+| **Meko** | **4.7%** | **2 of 40** | **0 of 10** | **0 of 6** | **3,059** |
+
+Meko's lead over the hours table is 6.8 points (95% bootstrap interval 3.9 to 9.9). It trails pasting everything
+in by 1.4 points (0.4 to 2.5), on 88% fewer input tokens.
+
+Known limits:
+
+- One run, on synthetic jobs. The enquiries reuse a small set of phrases, which makes matching easier than real life.
+- Search returned a galvanising note for only 1 of the 7 galvanised jobs, because the notes never say "galvanised".
+  The estimator mostly recovered by spotting the pattern in the hours table, so those reasons have weaker evidence.
+- These 40 jobs are now used for development. Any improved version must be scored on new jobs with new wording.
 
 ## Run it on Vercel
 
