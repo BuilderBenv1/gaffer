@@ -1,4 +1,5 @@
 import json, threading, unittest
+from unittest import mock
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from gaffer import dataset
 from gaffer.cli import refs
@@ -60,9 +61,20 @@ class T(unittest.TestCase):
         for n in ("conversation_create", "context_search", "conversation_add_message", "artifact_put"): self.assertIn(n, names)
         self.assertTrue(all(c["arguments"]["datapack_id"] == "dp1" for c in CALLS)); self.assertEqual(r["evidence"][0]["id"], "m1")
     def test_new_datapack(self): self.assertEqual(Meko(self.url, "good").new_datapack("gaffer-1"), "dp1")
+    def test_waits_for_a_new_conversation_but_not_forever(self):
+        m, tries = Meko(self.url, "good", "dp1"), []
+        def once(tool, **k):
+            tries.append(tool)
+            if len(tries) < 3: raise MekoError('x: {"error": "not_found"}')
+            return {"ok": 1}
+        m.call_once = once
+        with mock.patch("gaffer.meko.time.sleep"):
+            self.assertEqual(m.call("conversation_add_message", conversation_id="c"), {"ok": 1}); self.assertEqual(len(tries), 3)
+            m.call_once = lambda *a, **k: (_ for _ in ()).throw(MekoError("x: not_found"))
+            with self.assertRaises(MekoError): m.call("conversation_add_message", conversation_id="c")
     def test_errors_are_raised(self):
         with self.assertRaises(MekoError): Meko(self.url, "wrong")
-        with self.assertRaises(MekoError): Meko(self.url, "good", "dp1").remember("bad", "c1", {})
+        with mock.patch("gaffer.meko.time.sleep"), self.assertRaises(MekoError): Meko(self.url, "good", "dp1").remember("bad", "c1", {})
 
     def test_debrief_keeps_the_exact_note_and_drops_guesses(self):
         job = next(j for j in self.jobs if j["id"] == "J0021")

@@ -3,7 +3,7 @@
 MEKO_URL    default https://mcp.mekodata.ai/mcp  (local: http://127.0.0.1:7777/mcp)
 MEKO_TOKEN  Cloud API key, or the output of `meko token`
 """
-import base64, itertools, json, os, urllib.error, urllib.request
+import base64, itertools, json, os, time, urllib.error, urllib.request
 
 
 class MekoError(RuntimeError):
@@ -43,6 +43,14 @@ class Meko:
         return msg.get("result", {})
 
     def call(self, tool, **args):
+        """Meko Cloud can take a few seconds to find a conversation it has just made, so give it time."""
+        for pause in (1, 2, 4, 8, 0):
+            try: return self.call_once(tool, **args)
+            except MekoError as e:
+                if not pause or "not_found" not in str(e) or not args.get("conversation_id"): raise
+                time.sleep(pause)
+
+    def call_once(self, tool, **args):
         if self.datapack and tool != "datapack_create": args.setdefault("datapack_id", self.datapack)
         res = self.rpc("tools/call", {"name": tool, "arguments": {k: v for k, v in args.items() if v is not None}})
         text = "".join(c.get("text", "") for c in res.get("content", []))
