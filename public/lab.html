@@ -4,6 +4,7 @@
 <p><a href="/">Back to Gaffer</a></p><h1>Test bench</h1>
 <p class="mute">This runs the real thing: Meko Cloud and Claude, on made-up jobs. It needs a password because each run costs money.</p>
 <section><h2>1. Check the keys</h2><form id="f"><label for="pw">Run password</label><br><input id="pw" type="password" autocomplete="off"> <button>Check</button></form><p id="keys" class="mute"></p></section>
+<section><h2>Do it all for me</h2><p>Runs steps 2, 3 and 4 in one go, then stops. The screen stays on by itself. On a phone, plug it in, keep this page open and don't switch apps. If you do, come back here and it carries on.</p><button id="auto" disabled>Run steps 2 to 4</button> <span id="awake" class="mute"></span></section>
 <section><h2>2. Load the workshop's memory</h2><p>Makes three fresh Meko datapacks (shop notes, lessons, quote records) and saves the 452 shop notes.</p><p id="s-load" class="mute"></p><button data-b="load">Load notes</button></section>
 <section><h2>3. Debrief the old jobs</h2><p>The debrief agent reads each job that ran over and saves what the shop learned.</p><p id="s-debrief" class="mute"></p><button data-b="debrief">Run debriefs</button></section>
 <section><h2>4. Practice run</h2><p>The first 40 jobs, with the new Gaffer only. If this looks wrong, stop here: we can still fix it.</p><p id="s-practice" class="mute"></p><button data-b="practice">Run practice</button></section>

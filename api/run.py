@@ -24,6 +24,18 @@ def save_lessons(store, job, lessons):
         store.remember(x["text"], conv, dict(job_id=job["id"], date=job["date"], kind="lesson"))
 
 
+def last_saved(shop, notes, start):
+    """After a dropped connection the last batch may have been saved without the browser hearing. Find where we got to."""
+    try:
+        conv = shop.conversation("Checking what is loaded")
+        got = {m.get("data") or m.get("memory") for m in shop.call("memory_get_all", conversation_id=conv, agent_id=shop.agent)["memories"]}
+        done = [i + 1 for i in range(start, min(start + 2 * BATCH, len(notes))) if estimator.note_line(notes[i]) in got]
+        return max(done, default=start)
+    except Exception:
+        traceback.print_exc()
+        return start  # worst case a few notes are saved twice, and search drops repeats
+
+
 def stores(b, arm="gaffer"):
     p = b["packs"]
     if arm not in ("meko", "gaffer"): return {}
@@ -45,6 +57,7 @@ def act(b):
         return {k: Meko(agent=k).new_datapack(f"gaffer-{k}-{when}") for k in ("shop", "lessons", "record")}
     if a == "load":
         start, done, m, convs = int(b["start"]), 0, Meko(datapack=b["packs"]["shop"], agent="shop-floor"), {}
+        if b.get("resumed"): start = last_saved(m, notes, start)
         try:
             for n in notes[start:start + BATCH]:
                 who = n["by"].replace(" ", "-")
