@@ -23,6 +23,8 @@ class FakeMeko(BaseHTTPRequestHandler):
                 "context_search": {"results": {"memory": [{"id": "m1", "memory": "J0001 carried by hand", "score": .9}],
                                    "knowledge_base": None, "conversation": None}},
                 "memory_add": {"error": "not_found", "detail": "x"} if p["arguments"].get("text") == "bad" else {"results": []}}.get(n, {"ok": 1})
+            if n != "conversation_create" and not p["arguments"].get("conversation_id"):
+                out = {"error": "conversation_id_required"}  # as Meko Cloud does
             res = {"content": [{"type": "text", "text": json.dumps(out)}]}
         body = json.dumps({"jsonrpc": "2.0", "id": b["id"], "result": res}).encode()
         sse = b["method"] == "tools/call"
@@ -56,6 +58,7 @@ class T(unittest.TestCase):
         names = [c["name"] for c in CALLS]
         for n in ("conversation_create", "context_search", "conversation_add_message", "artifact_put"): self.assertIn(n, names)
         self.assertTrue(all(c["arguments"]["datapack_id"] == "dp1" for c in CALLS)); self.assertEqual(r["evidence"][0]["id"], "m1")
+    def test_new_datapack(self): self.assertEqual(Meko(self.url, "good").new_datapack("gaffer-1"), "dp1")
     def test_errors_are_raised(self):
         with self.assertRaises(MekoError): Meko(self.url, "wrong")
         with self.assertRaises(MekoError): Meko(self.url, "good", "dp1").remember("bad", "c1", {})

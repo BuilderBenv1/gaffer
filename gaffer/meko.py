@@ -53,7 +53,11 @@ class Meko:
         return out
 
     def new_datapack(self, name):
-        self.datapack = self.call("datapack_create", name=name)["datapack_id"]
+        # Meko Cloud wants a conversation on every call, so start one in the default datapack
+        self.datapack = ""
+        out = self.call("datapack_create", name=name, conversation_id=self.conversation(f"Set up {name}"))
+        self.datapack = out.get("datapack_id") or out.get("id")
+        if not self.datapack: raise MekoError(f"datapack_create gave no ID: {str(out)[:300]}")
         return self.datapack
 
     def conversation(self, title, agent=None):
