@@ -10,7 +10,7 @@ if _env.exists():  # must happen before the imports below read their settings
             if _v.strip(): os.environ.setdefault(_k.strip(), _v.strip().strip('"'))
 
 from . import dataset
-from .db import Jobs, same_answers
+from .db import Jobs, same_answers, tidy
 from .estimator import MODEL, note_line, quote
 from .meko import Meko
 from .score import score
@@ -35,8 +35,15 @@ def main(a):
         for k, r in refs(jobs, tests).items(): print(k, json.dumps(score(r, tests)), sep="\n  ")
     elif a[:1] == ["postgres"]:
         url = os.environ.get("DATABASE_URL")
-        if not url: sys.exit("Put the Postgres address in .env as DATABASE_URL first.")
-        print(f"160 jobs in Postgres. {same_answers(url)} lookups checked, all the same as SQLite.")
+        if not url:  # asked for here, used once and never saved
+            from getpass import getpass
+            address = input("Paste the connection address, then press Enter: ")
+            user = input("Database username: ").strip()
+            url = tidy(address, getpass("Database password (nothing shows as you type or paste): ").strip(), user)
+        print("Loading 900 jobs and checking them. This can take a few minutes.")
+        r = same_answers(url)
+        OUT.mkdir(exist_ok=True); (OUT / "postgres.json").write_text(json.dumps(dict(r, date=time.strftime("%Y-%m-%d")), indent=1))
+        print(f"\nPASSED. {r['jobs']} jobs loaded, {r['lookups']} lookups checked, all the same as SQLite.\n{r['server']}")
     elif a[:1] == ["load"]:
         m = Meko(agent="shop-floor")
         print("datapack", m.new_datapack(f"gaffer-{int(time.time())}"))

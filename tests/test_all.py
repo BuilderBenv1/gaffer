@@ -98,6 +98,10 @@ class T(unittest.TestCase):
         r = dict(id=t["id"], reasons=[dict(extra_hours=5, job_ids=["J0021"])], evidence=[])
         self.assertEqual(explained([r], [t], self.notes), "0/1")
         r["evidence"] = [dict(text=note_line(n))]; self.assertEqual(explained([r], [t], self.notes), "1/1")
+    def test_tidies_a_pasted_address(self):
+        from gaffer.db import tidy
+        self.assertEqual(tidy("postgresql://<user>:<password>@h.x.com:5433/yugabyte?ssl=true&sslmode=verify-full&sslrootcert=<path>", "p@ss/1", "admin"),
+                         "postgresql://admin:p%40ss%2F1@h.x.com:5433/yugabyte?sslmode=require&connect_timeout=20")
     def test_score_needs_every_job(self):
         with self.assertRaises(AssertionError): score([], self.tests)
 

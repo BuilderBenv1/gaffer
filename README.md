@@ -205,10 +205,10 @@ Stop or rethink if `table` does as well. Don't change the test data after seeing
 
 ## Still to build
 
-- Job hours in Meko's own Postgres (AMP). The code is ready: set `DATABASE_URL`, install `psycopg[binary]` and run
-  `python -m gaffer.cli postgres`, which loads the 160 jobs and checks 120 lookups against SQLite. That passes on plain
-  Postgres 16. It hasn't run on AMP, and the recorded tests used SQLite. AMP only accepts connections from listed
-  addresses, so it suits a computer or server with a fixed one, not Vercel's changing ones.
+- Job hours in YugabyteDB AMP. `python -m gaffer.cli postgres` asks for the connection details, loads all 900 jobs and checks
+  160 lookups against SQLite. The password is used once and never saved. It passes on plain Postgres 16 and hasn't run on
+  AMP yet. The recorded tests used SQLite. The amp tools aren't offered on Meko Cloud at the moment, so this uses a separate
+  free AMP cluster. It only accepts listed addresses, so the check runs from a computer, not from Vercel.
 - Demo video under 5 minutes, screenshots, thumbnail
 
 ## Licence

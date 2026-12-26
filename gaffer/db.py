@@ -1,7 +1,7 @@
 """Job hours. Uses Postgres when DATABASE_URL is set (needs psycopg), else SQLite in memory."""
 import os, sqlite3
 
-TESTS = ("heldout", "final", "hard")
+TESTS = ("heldout", "final", "hard", "desk")
 
 SCHEMA = """CREATE TABLE IF NOT EXISTS jobs (
  id TEXT PRIMARY KEY, job_date TEXT NOT NULL, type TEXT NOT NULL, size DOUBLE PRECISION NOT NULL,
@@ -17,15 +17,14 @@ class Jobs:
         else:
             self.c, self.p = sqlite3.connect(":memory:"), "?"
         self.c.execute(SCHEMA)
-        for r in rows:
-            self.add(r)
+        if rows: self.add(*rows)
 
     def q(self, sql, args=()):
         return self.c.execute(sql.replace("?", self.p), args).fetchall()
 
-    def add(self, r):
-        self.c.execute("INSERT INTO jobs VALUES (?,?,?,?,?,?,?) ON CONFLICT (id) DO NOTHING".replace("?", self.p),
-            (r["id"], r["date"], r["type"], r["size"], r["enquiry"], r["quoted_hours"], r["actual_hours"]))
+    def add(self, *rows):
+        self.c.cursor().executemany("INSERT INTO jobs VALUES (?,?,?,?,?,?,?) ON CONFLICT (id) DO NOTHING".replace("?", self.p),
+            [(r["id"], r["date"], r["type"], r["size"], r["enquiry"], r["quoted_hours"], r["actual_hours"]) for r in rows])
 
     def similar(self, kind, size, limit=8):
         """The nearest past jobs of the same type, by size."""
@@ -47,9 +46,9 @@ class Jobs:
 
 
 def same_answers(url):
-    """Load the job hours into Postgres and check every lookup the tests make matches SQLite. Returns lookups checked."""
+    """Load all ten years of job hours into Postgres and check every lookup the tests make matches SQLite."""
     from . import dataset
-    jobs = dataset.load()[0]
+    jobs = dataset.build_decade()[0]
     pg, lite = Jobs(jobs, url), Jobs(jobs, "")
     n = pg.q("SELECT COUNT(*) FROM jobs")[0][0]
     if n != len(jobs): raise RuntimeError(f"Postgres holds {n} jobs, expected {len(jobs)}. Use an empty database.")
@@ -60,4 +59,17 @@ def same_answers(url):
             checked += 1
     ids = [j["id"] for j in jobs]
     if pg.by_ids(ids) != lite.by_ids(ids): raise RuntimeError("job records differ")
-    return checked
+    return dict(jobs=n, lookups=checked, server=pg.q("SELECT version()")[0][0])
+
+
+def tidy(address, password="", user=""):
+    """Turn the address a provider shows into one psycopg accepts. Placeholders like <password> are filled in or dropped."""
+    from urllib.parse import parse_qsl, quote, unquote, urlsplit
+    if "://" not in address: address = "postgresql://" + address
+    u = urlsplit(address.strip().strip("'\""))
+    held = lambda v: "" if not v or "<" in unquote(v) or "[" in unquote(v) else unquote(v)
+    user, password = user or held(u.username), password or held(u.password)
+    q = dict(parse_qsl(u.query)); cert = q.get("sslrootcert", "")
+    local = u.hostname in ("localhost", "127.0.0.1")
+    ssl = f"sslmode=verify-full&sslrootcert={quote(cert)}" if cert and os.path.isfile(cert) else "sslmode=prefer" if local else "sslmode=require"
+    return f"postgresql://{quote(user, safe='')}:{quote(password, safe='')}@{u.hostname}:{u.port or 5433}/{u.path.lstrip('/') or 'yugabyte'}?{ssl}&connect_timeout=20"
