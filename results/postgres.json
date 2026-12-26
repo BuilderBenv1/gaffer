@@ -1,0 +1,7 @@
+{
+ "jobs": 900,
+ "lookups": 160,
+ "server": "PostgreSQL 19.0 () on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+ "date": "2026-12-26",
+ "cluster": "YugabyteDB AMP, free tier, 1 vCPU and 8 GiB"
+}

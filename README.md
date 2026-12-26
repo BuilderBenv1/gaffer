@@ -203,12 +203,17 @@ Stop or rethink if `table` does as well. Don't change the test data after seeing
 | `track_token_usage` | Tokens for each agent's step, on the quote's own trace (round four) |
 | Separate datapacks | Shop notes, lessons and quote records, so an agent can't mistake its own quotes for shop knowledge |
 
+## Job hours on YugabyteDB AMP
+
+On 26 December 2026 we loaded all 900 jobs into a free AMP cluster and ran the 160 lookups that the tests make. Every answer
+matched SQLite (`results/postgres.json`). To repeat it, run `python -m gaffer.cli postgres`. It asks for the connection
+details, and uses the password once without saving it.
+
+The recorded quotes used SQLite, not AMP. The live site does too, because the cluster only accepts listed addresses and
+Vercel's keep changing. The cluster is separate from Meko: the amp tools weren't offered on Meko Cloud at the time.
+
 ## Still to build
 
-- Job hours in YugabyteDB AMP. `python -m gaffer.cli postgres` asks for the connection details, loads all 900 jobs and checks
-  160 lookups against SQLite. The password is used once and never saved. It passes on plain Postgres 16 and hasn't run on
-  AMP yet. The recorded tests used SQLite. The amp tools aren't offered on Meko Cloud at the moment, so this uses a separate
-  free AMP cluster. It only accepts listed addresses, so the check runs from a computer, not from Vercel.
 - Demo video under 5 minutes, screenshots, thumbnail
 
 ## Licence
