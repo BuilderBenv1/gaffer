@@ -76,15 +76,10 @@ class Meko:
                          metadata=json.dumps(metadata))
 
     def search(self, query, conv, limit=10):
-        r = (self.call("context_search", query=query, conversation_id=conv, agent_id=self.agent,
-                       limit=limit).get("results") or {})
-        mem = r.get("memory") or []
-        if isinstance(mem, dict): mem = mem.get("results") or []
-        mem = mem[:limit]
-        kb = r.get("knowledge_base") or []
-        if isinstance(kb, dict): kb = kb.get("results") or []
-        return ([dict(id=m.get("id"), text=m.get("memory") or m.get("text") or "", score=m.get("score")) for m in mem]
-                + [dict(id=k.get("id"), text=k.get("chunk_text") or "", score=k.get("rerank_score")) for k in kb])
+        """Notes and lessons are all memories, so this asks memory only, not documents or past conversations."""
+        found = self.call("memory_search", query=query, conversation_id=conv, agent_id=self.agent, limit=limit).get("results")
+        if not isinstance(found, list): raise MekoError(f"memory_search gave no results list: {str(found)[:200]}")
+        return [dict(id=m.get("id"), text=m.get("memory") or m.get("text") or "", score=m.get("score")) for m in found[:limit]]
 
     def trace(self, conv, question, answer, reasoning, metadata):
         return self.call("conversation_add_message", conversation_id=conv, agent_id=self.agent, input=question,

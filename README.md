@@ -110,6 +110,11 @@ Fixed on 24 December 2026, before running it:
 - **Which version we enter**: slimmer Gaffer, if its average error on the hard test is no more than 0.5 points worse than
   shop notes alone and it backs at least as many problems. Otherwise the debriefs go, and we enter shop notes alone.
 
+**Change on 26 December 2026.** The run stopped partway when the free allowance of 1,000 `context_search` calls ran out.
+Gaffer now uses `memory_search`, which looks through memories only. That is all Gaffer used from the other call. Practice
+and both Meko versions restart from zero on the new search, and the rules above stay as they were. The quotes made before
+the change are kept in the results file under `setAside`. Rounds one and two used `context_search`.
+
 ## Run it
 
 1. In Vercel, set `ANTHROPIC_API_KEY`, `MEKO_TOKEN` and `RUN_PASSWORD` for Production, then deploy.
@@ -128,7 +133,7 @@ Stop or rethink if `table` does as well. Don't change the test data after seeing
 | Part | Use |
 |---|---|
 | Memory | Shop notes, written by the role that said them, and lessons from the debrief agent |
-| `context_search` | One search per detail in the enquiry, plus workshop changes, across notes and lessons |
+| `memory_search` | One search per detail in the enquiry, plus workshop changes, across notes and lessons |
 | Conversations and traces | One per quote, with the reasons and the memory IDs behind it |
 | Artifacts | The full quote and its evidence, saved as JSON |
 | Separate datapacks | Shop notes, lessons and quote records, so an agent can't mistake its own quotes for shop knowledge |

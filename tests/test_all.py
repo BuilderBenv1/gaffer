@@ -22,8 +22,7 @@ class FakeMeko(BaseHTTPRequestHandler):
         if b["method"] == "tools/call":
             p = b["params"]; CALLS.append(p); n = p["name"]
             out = {"datapack_create": {"datapack_id": "dp1"}, "conversation_create": {"id": "c1"},
-                "context_search": {"results": {"memory": [{"id": "m1", "memory": "J0001 carried by hand", "score": .9}],
-                                   "knowledge_base": None, "conversation": None}},
+                "memory_search": {"results": [{"id": "m1", "memory": "J0001 carried by hand", "score": .9}]},
                 "memory_add": {"error": "not_found", "detail": "x"} if p["arguments"].get("text") == "bad" else {"results": []}}.get(n, {"ok": 1})
             if n != "conversation_create" and not p["arguments"].get("conversation_id"):
                 out = {"error": "conversation_id_required"}  # as Meko Cloud does
@@ -58,7 +57,7 @@ class T(unittest.TestCase):
         CALLS.clear(); m = Meko(self.url, "good", "dp1")
         r = quote("meko", self.tests[0], Jobs(self.jobs), shop=m, record=m, llm=lambda p: ({"hours": 50, "reasons": [{"why": "access", "extra_hours": 9, "job_ids": ["J0001"]}]}, {"input": 1, "output": 1}))
         names = [c["name"] for c in CALLS]
-        for n in ("conversation_create", "context_search", "conversation_add_message", "artifact_put"): self.assertIn(n, names)
+        for n in ("conversation_create", "memory_search", "conversation_add_message", "artifact_put"): self.assertIn(n, names)
         self.assertTrue(all(c["arguments"]["datapack_id"] == "dp1" for c in CALLS)); self.assertEqual(r["evidence"][0]["id"], "m1")
     def test_new_datapack(self): self.assertEqual(Meko(self.url, "good").new_datapack("gaffer-1"), "dp1")
     def test_waits_for_a_new_conversation_but_not_forever(self):

@@ -1,9 +1,11 @@
-const $=i=>document.getElementById(i),ARMS={table:"Hours table",all_notes:"Every note pasted in",meko:"Meko, shop notes only",lean:"Slimmer Gaffer"},HARD=Object.keys(ARMS);
+const size=o=>Object.keys(o||{}).length,$=i=>document.getElementById(i),ARMS={table:"Hours table",all_notes:"Every note pasted in",meko:"Meko, shop notes only",lean:"Slimmer Gaffer"},HARD=Object.keys(ARMS);
 const blank=()=>({v:3,packs:null,next:0,debriefs:{},rows:{practice:{lean:{}},hard:Object.fromEntries(HARD.map(a=>[a,{}]))},scores:{practice:{},hard:{}},loop:null,model:""});
 let info=null,busy=false,halt=false,shaky=true,lock=null,auto=false,st=blank();
 try{const s=JSON.parse(localStorage.gaffer3||"null"),old=JSON.parse(localStorage.gaffer2||"null");
  if(s&&s.v===3)st=s;else if(old&&old.v===2&&old.packs){Object.assign(st,{packs:old.packs,next:old.next,debriefs:old.debriefs,loop:old.loop,model:old.model})}}catch{}
-const say=(t,bad)=>{$("msg").textContent=t;$("msg").className=bad?"bad":"mute"},size=o=>Object.keys(o).length,wait=ms=>new Promise(r=>setTimeout(r,ms));
+// The search changed on 26 December, so quotes made with the old one are set aside, not mixed in.
+if(!st.search){st.search="memory_search";const p=st.rows.practice.lean,m=st.rows.hard.meko,l=st.rows.hard.lean;if(size(p)+size(m)+size(l)){st.setAside={practice_lean:p,hard_meko:m,hard_lean:l,scores:st.scores};st.rows.practice.lean={};st.rows.hard.meko={};st.rows.hard.lean={};const{table,all_notes}=st.scores.hard;st.scores={practice:{},hard:{...(table&&{table}),...(all_notes&&{all_notes})}}}}
+const say=(t,bad)=>{$("msg").textContent=t;$("msg").className=bad?"bad":"mute"},wait=ms=>new Promise(r=>setTimeout(r,ms));
 let warned=false;
 const keep=()=>{const put=()=>{localStorage.gaffer3=JSON.stringify(st)};try{put();return}catch{}try{localStorage.removeItem("gaffer2");localStorage.removeItem("gaffer");put()}catch{warned=true}};
 async function api(b){const r=await fetch("/api/run",{method:"POST",headers:{"Content-Type":"application/json","X-Run-Password":$("pw").value.replace(/[^\x21-\x7e]/g,"")},body:JSON.stringify({packs:st.packs,...b}),signal:AbortSignal.timeout(150000)});
@@ -26,7 +28,7 @@ async function awake(){if(!auto||lock||document.hidden)return;try{lock=await nav
 document.addEventListener("visibilitychange",awake);
 const mark=()=>JSON.stringify([st.next,size(st.debriefs),size(st.rows.practice.lean),HARD.map(a=>size(st.rows.hard[a])),st.scores]);
 $("auto").onclick=()=>job(async()=>{auto=true;awake();let fails=0;say("Running.");
- for(const s of stages)while(!s[1]()&&!halt){const m=mark();try{await s[3]();if(!s[1]()&&!halt)throw Error("Still going")}catch(e){if(e.fatal)throw e;shaky=true;fails=m===mark()?fails+1:1;if(fails>8)throw Error("Stopped after several tries. "+e.message);say(`Interrupted, carrying on in a few seconds. (${e.message})`);await wait(12000);say("Running.")}}
+ for(const s of stages)while(!s[1]()&&!halt){const m=mark();try{await s[3]();if(!s[1]()&&!halt)throw Error("Still going")}catch(e){if(e.fatal)throw e;if(/free_tier_limit/.test(e.message))throw Error("Meko says the free allowance has run out. "+e.message);shaky=true;fails=m===mark()?fails+1:1;if(fails>8)throw Error("Stopped after several tries. "+e.message);say(`Interrupted, carrying on in a few seconds. (${e.message})`);await wait(12000);say("Running.")}}
  say(halt?"Stopped. Press Run it to carry on.":(passed()?"All done.":"Practice didn't pass, so the hard test hasn't been run.")+" Press Download results and send the file to Claude."+(warned?" This browser is out of space, so download before you close the page.":""))});
 $("loop").onclick=()=>job(async()=>{say("Pricing the enquiry.");const before=await api({action:"loop_quote"});say("Telling Gaffer how the other job went.");const learned=await api({action:"loop_debrief"});if(!learned.lessons.length)throw Error("The debrief found no lesson, so there is nothing to show.");
  let after;for(let i=0;i<5;i++){say("Waiting for Meko to index the lesson.");await wait(6000);after=await api({action:"loop_quote",after:true});if(after.found)break}st.loop={before,learned,after};say("Recorded.")});
