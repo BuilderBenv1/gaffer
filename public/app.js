@@ -45,4 +45,5 @@ story.then(d=>{D=d;const good=x=>Math.abs(gap(x))<=10,by=(f,s)=>d.quotes.filter(
   el("li","",el("h3","","First, it doesn't know"),el("p","ask",`“${said}”`),pic(L.before),el("p","",whys(L.before))),
   el("li","",el("h3","","Then a different job overruns"),el("p","",`A ${j.type} in another town, on a listed building. Quoted ${h(j.quoted_hours)} hours, took ${h(j.actual_hours)}. The ${L.learned.note.by} explains:`),el("p","ask",`“${L.learned.note.text}”`),el("p","","The debrief agent saves the warning sign to look for next time: “"+l.warning_sign.replace(/\.$/,"")+"”.")),
   el("li","",el("h3","",`Now it adds ${h(L.after.hours-std)} hours`),pic(L.after),el("p","",whys(L.after)))))}
+ if(d.decisions)fetch("/data/decisions.json").then(r=>r.json()).then(t=>{const x=t.decisions.find(x=>x.id===t.stopped.id);$("fask").textContent=x.enquiry;$("ftrail").append(trail(x,true));$("fend").textContent=`Gaffer quoted ${h(x.hours)} hours. The job took ${h(x.actual)}, so it was ${verdict(x)}.`;$("follow").hidden=false}).catch(e=>console.error(e));
 }).catch(e=>{console.error(e);$("stage").textContent="The recorded quotes didn't load. Refresh the page to try again."});

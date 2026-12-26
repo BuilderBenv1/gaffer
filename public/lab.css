@@ -7,3 +7,4 @@ button{font:inherit;font-weight:600;padding:9px 16px;border:1px solid var(--go);
 button.alt{background:#fff;color:var(--go)}button:disabled{opacity:.4;cursor:default}:focus-visible{outline:3px solid #d08a00;outline-offset:2px}
 .wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
 #msg{white-space:pre-wrap;overflow-wrap:anywhere}.bad{color:#a11212}
+.lesson{border-top:1px solid var(--line);padding:14px 0}.lesson h3{font-size:16px;margin:0 0 4px}.lesson label{display:inline-block;margin-right:20px;padding:8px 0}input[type=radio]{width:auto}

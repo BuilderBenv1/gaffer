@@ -1,0 +1,586 @@
+[
+ {
+  "id": "J4900",
+  "date": "2026-11-02",
+  "type": "canopy",
+  "size": 18,
+  "enquiry": "Quote please for a canopy, 18 square metres, site in Bolsover. Paint shade to be decided. Couples get married here all year.",
+  "standard_hours": 41.2,
+  "answer": {
+   "actual_hours": 49.2,
+   "causes": [
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4901",
+  "date": "2026-11-03",
+  "type": "mezzanine",
+  "size": 59,
+  "enquiry": "Quote please for a mezzanine, 59 square metres, site in Hathersage. We've used your firm in the past. My son got the figures off his phone. Rust is my big worry, and each spindle should be finger-width.",
+  "standard_hours": 83.1,
+  "answer": {
+   "actual_hours": 122.7,
+   "causes": [
+    "dims",
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4902",
+  "date": "2026-11-04",
+  "type": "canopy",
+  "size": 36,
+  "enquiry": "Quote please for a canopy, 36 square metres, site in Bakewell. Legs in 350 SHS. No hurry at all.",
+  "standard_hours": 66.4,
+  "answer": {
+   "actual_hours": 72.9,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J4903",
+  "date": "2026-11-05",
+  "type": "staircase",
+  "size": 19,
+  "enquiry": "Quote please for a staircase, 19 treads, site in Bolsover. No hurry at all.",
+  "standard_hours": 53.9,
+  "answer": {
+   "actual_hours": 52.6,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J4904",
+  "date": "2026-11-06",
+  "type": "canopy",
+  "size": 24,
+  "enquiry": "Quote please for a canopy, 24 square metres, site in Bolsover. I've guessed the widths from an old brochure. We've used your firm in the past.",
+  "standard_hours": 49.6,
+  "answer": {
+   "actual_hours": 60.7,
+   "causes": [
+    "dims"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4905",
+  "date": "2026-11-07",
+  "type": "balustrade",
+  "size": 14,
+  "enquiry": "Quote please for a balustrade, 14 metres, site in Bakewell. Posts in the chunkiest tube you can source. No hurry at all.",
+  "standard_hours": 28.4,
+  "answer": {
+   "actual_hours": 28.7,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J4906",
+  "date": "2026-11-08",
+  "type": "canopy",
+  "size": 24,
+  "enquiry": "Quote please for a canopy, 24 square metres, site in Clay Cross. No hurry at all. It's a sound studio, booked solid.",
+  "standard_hours": 49.6,
+  "answer": {
+   "actual_hours": 61.9,
+   "causes": [
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4907",
+  "date": "2026-11-09",
+  "type": "mezzanine",
+  "size": 71,
+  "enquiry": "Quote please for a mezzanine, 71 square metres, site in Matlock. It's a lighthouse, so expect a winding climb. Cheque or transfer, whichever suits.",
+  "standard_hours": 93.9,
+  "answer": {
+   "actual_hours": 116.2,
+   "causes": [
+    "access"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4908",
+  "date": "2026-11-10",
+  "type": "staircase",
+  "size": 16,
+  "enquiry": "Quote please for a staircase, 16 treads, site in Bolsover. Cheque or transfer, whichever suits. The last owner scribbled some figures in a notebook.",
+  "standard_hours": 47.6,
+  "answer": {
+   "actual_hours": 57.9,
+   "causes": [
+    "dims"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4909",
+  "date": "2026-11-11",
+  "type": "balustrade",
+  "size": 10,
+  "enquiry": "Quote please for a balustrade, 10 metres, site in Alfreton. Paint shade to be decided.",
+  "standard_hours": 22.0,
+  "answer": {
+   "actual_hours": 22.7,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J4910",
+  "date": "2026-11-12",
+  "type": "canopy",
+  "size": 9,
+  "enquiry": "Quote please for a canopy, 9 square metres, site in Worksop. Cheque or transfer, whichever suits. I love the look of a cattle trough, with rods as slim as knitting pins.",
+  "standard_hours": 28.6,
+  "answer": {
+   "actual_hours": 35.9,
+   "causes": [
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4911",
+  "date": "2026-11-13",
+  "type": "balustrade",
+  "size": 20,
+  "enquiry": "Quote please for a balustrade, 20 metres, site in Worksop. The beams are huge rectangular tube. Email suits me better than phone.",
+  "standard_hours": 38.0,
+  "answer": {
+   "actual_hours": 38.9,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J4912",
+  "date": "2026-11-14",
+  "type": "gates",
+  "size": 5,
+  "enquiry": "Quote please for gates, 5 metres, site in Dronfield. You'd arrive by rope bridge. We've used your firm in the past.",
+  "standard_hours": 27.5,
+  "answer": {
+   "actual_hours": 36.5,
+   "causes": [
+    "access"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4913",
+  "date": "2026-11-15",
+  "type": "balustrade",
+  "size": 21,
+  "enquiry": "Quote please for a balustrade, 21 metres, site in Worksop. Cheque or transfer, whichever suits.",
+  "standard_hours": 39.6,
+  "answer": {
+   "actual_hours": 38.7,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J4914",
+  "date": "2026-11-16",
+  "type": "canopy",
+  "size": 45,
+  "enquiry": "Quote please for a canopy, 45 square metres, site in Bakewell. Legs in 350 SHS. We've used your firm in the past.",
+  "standard_hours": 79.0,
+  "answer": {
+   "actual_hours": 84.3,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J4915",
+  "date": "2026-11-17",
+  "type": "staircase",
+  "size": 11,
+  "enquiry": "Quote please for a staircase, 11 treads, site in Matlock. The house is past a stile and two fields. No hurry at all.",
+  "standard_hours": 37.1,
+  "answer": {
+   "actual_hours": 48.8,
+   "causes": [
+    "access"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4916",
+  "date": "2026-11-18",
+  "type": "canopy",
+  "size": 29,
+  "enquiry": "Quote please for a canopy, 29 square metres, site in Alfreton. Paint shade to be decided. It'll sit beside a swimming pool, and I adore skinny rails.",
+  "standard_hours": 56.6,
+  "answer": {
+   "actual_hours": 65.7,
+   "causes": [
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4917",
+  "date": "2026-11-19",
+  "type": "staircase",
+  "size": 15,
+  "enquiry": "Quote please for a staircase, 15 treads, site in Bolsover. Figures are off an online advert. Rust is my big worry, and each spindle should be finger-width. The dog is friendly.",
+  "standard_hours": 45.5,
+  "answer": {
+   "actual_hours": 62.2,
+   "causes": [
+    "dims",
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4918",
+  "date": "2026-11-20",
+  "type": "staircase",
+  "size": 14,
+  "enquiry": "Quote please for a staircase, 14 treads, site in Alfreton. Cheque or transfer, whichever suits.",
+  "standard_hours": 43.4,
+  "answer": {
+   "actual_hours": 40.7,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J4919",
+  "date": "2026-11-21",
+  "type": "staircase",
+  "size": 22,
+  "enquiry": "Quote please for a staircase, 22 treads, site in Bolsover. I love the look of a cattle trough, with rods as slim as knitting pins. Cheque or transfer, whichever suits.",
+  "standard_hours": 60.2,
+  "answer": {
+   "actual_hours": 65.0,
+   "causes": [
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4920",
+  "date": "2026-11-22",
+  "type": "gates",
+  "size": 5,
+  "enquiry": "Quote please for gates, 5 metres, site in Alfreton. Email suits me better than phone.",
+  "standard_hours": 27.5,
+  "answer": {
+   "actual_hours": 29.5,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J4921",
+  "date": "2026-11-23",
+  "type": "mezzanine",
+  "size": 67,
+  "enquiry": "Quote please for a mezzanine, 67 square metres, site in Clay Cross. It's a doctor's surgery with poorly patients in. Cars get as far as the farm, after that you're hiking. No hurry at all.",
+  "standard_hours": 90.3,
+  "answer": {
+   "actual_hours": 132.0,
+   "causes": [
+    "access",
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4922",
+  "date": "2026-11-24",
+  "type": "gates",
+  "size": 6,
+  "enquiry": "Quote please for gates, 6 metres, site in Bakewell. We've used your firm in the past.",
+  "standard_hours": 31.0,
+  "answer": {
+   "actual_hours": 31.0,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J4923",
+  "date": "2026-11-25",
+  "type": "staircase",
+  "size": 22,
+  "enquiry": "Quote please for a staircase, 22 treads, site in Dronfield. My son got the figures off his phone. No hurry at all.",
+  "standard_hours": 60.2,
+  "answer": {
+   "actual_hours": 76.8,
+   "causes": [
+    "dims"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4924",
+  "date": "2026-11-26",
+  "type": "staircase",
+  "size": 8,
+  "enquiry": "Quote please for a staircase, 8 treads, site in Hathersage. Lorry drivers snooze in those rooms all afternoon. Email suits me better than phone.",
+  "standard_hours": 30.8,
+  "answer": {
+   "actual_hours": 38.5,
+   "causes": [
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4925",
+  "date": "2026-11-27",
+  "type": "gates",
+  "size": 6,
+  "enquiry": "Quote please for gates, 6 metres, site in Bakewell. It'll sit beside a swimming pool, and I adore skinny rails. Email suits me better than phone.",
+  "standard_hours": 31.0,
+  "answer": {
+   "actual_hours": 36.9,
+   "causes": [
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4926",
+  "date": "2026-11-28",
+  "type": "balustrade",
+  "size": 22,
+  "enquiry": "Quote please for a balustrade, 22 metres, site in Bolsover. Paint shade to be decided. Our loft is reached by crawling under the eaves.",
+  "standard_hours": 41.2,
+  "answer": {
+   "actual_hours": 57.0,
+   "causes": [
+    "access"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4927",
+  "date": "2026-11-29",
+  "type": "gates",
+  "size": 6,
+  "enquiry": "Quote please for gates, 6 metres, site in Bolsover. Cheque or transfer, whichever suits.",
+  "standard_hours": 31.0,
+  "answer": {
+   "actual_hours": 32.6,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J4928",
+  "date": "2026-11-30",
+  "type": "staircase",
+  "size": 12,
+  "enquiry": "Quote please for a staircase, 12 treads, site in Matlock. It's a lighthouse, so expect a winding climb. Our cattery is always busy. Email suits me better than phone.",
+  "standard_hours": 39.2,
+  "answer": {
+   "actual_hours": 57.6,
+   "causes": [
+    "access",
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4929",
+  "date": "2026-12-01",
+  "type": "staircase",
+  "size": 9,
+  "enquiry": "Quote please for a staircase, 9 treads, site in Bakewell. Email suits me better than phone. Couples get married here all year.",
+  "standard_hours": 32.9,
+  "answer": {
+   "actual_hours": 41.1,
+   "causes": [
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4930",
+  "date": "2026-12-02",
+  "type": "mezzanine",
+  "size": 80,
+  "enquiry": "Quote please for a mezzanine, 80 square metres, site in Clay Cross. Cheque or transfer, whichever suits. Posts in the chunkiest tube you can source.",
+  "standard_hours": 102.0,
+  "answer": {
+   "actual_hours": 98.3,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J4931",
+  "date": "2026-12-03",
+  "type": "gates",
+  "size": 4,
+  "enquiry": "Quote please for gates, 4 metres, site in Bolsover. Rust is my big worry, and each spindle should be finger-width. Cheque or transfer, whichever suits.",
+  "standard_hours": 24.0,
+  "answer": {
+   "actual_hours": 27.0,
+   "causes": [
+    "galv"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4932",
+  "date": "2026-12-04",
+  "type": "staircase",
+  "size": 22,
+  "enquiry": "Quote please for a staircase, 22 treads, site in Worksop. Paint shade to be decided.",
+  "standard_hours": 60.2,
+  "answer": {
+   "actual_hours": 61.7,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J4933",
+  "date": "2026-12-05",
+  "type": "mezzanine",
+  "size": 60,
+  "enquiry": "Quote please for a mezzanine, 60 square metres, site in Bakewell. I've guessed the widths from an old brochure. No hurry at all.",
+  "standard_hours": 84.0,
+  "answer": {
+   "actual_hours": 98.9,
+   "causes": [
+    "dims"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4934",
+  "date": "2026-12-06",
+  "type": "balustrade",
+  "size": 35,
+  "enquiry": "Quote please for a balustrade, 35 metres, site in Bakewell. The last owner scribbled some figures in a notebook. Email suits me better than phone.",
+  "standard_hours": 62.0,
+  "answer": {
+   "actual_hours": 75.1,
+   "causes": [
+    "dims"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4935",
+  "date": "2026-12-07",
+  "type": "balustrade",
+  "size": 23,
+  "enquiry": "Quote please for a balustrade, 23 metres, site in Clay Cross. Paint shade to be decided.",
+  "standard_hours": 42.8,
+  "answer": {
+   "actual_hours": 43.4,
+   "causes": [],
+   "group": "clean"
+  }
+ },
+ {
+  "id": "J4936",
+  "date": "2026-12-08",
+  "type": "canopy",
+  "size": 37,
+  "enquiry": "Quote please for a canopy, 37 square metres, site in Bolsover. No hurry at all. It's a sound studio, booked solid.",
+  "standard_hours": 67.8,
+  "answer": {
+   "actual_hours": 85.2,
+   "causes": [
+    "occupied"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4937",
+  "date": "2026-12-09",
+  "type": "gates",
+  "size": 4,
+  "enquiry": "Quote please for gates, 4 metres, site in Worksop. The beams are huge rectangular tube. Paint shade to be decided.",
+  "standard_hours": 24.0,
+  "answer": {
+   "actual_hours": 23.9,
+   "causes": [
+    "saw"
+   ],
+   "group": "trap"
+  }
+ },
+ {
+  "id": "J4938",
+  "date": "2026-12-10",
+  "type": "canopy",
+  "size": 44,
+  "enquiry": "Quote please for a canopy, 44 square metres, site in Alfreton. The dog is friendly. You'd arrive by rope bridge.",
+  "standard_hours": 77.6,
+  "answer": {
+   "actual_hours": 109.6,
+   "causes": [
+    "access"
+   ],
+   "group": "repeat"
+  }
+ },
+ {
+  "id": "J4939",
+  "date": "2026-12-11",
+  "type": "balustrade",
+  "size": 27,
+  "enquiry": "Quote please for a balustrade, 27 metres, site in Matlock. No hurry at all.",
+  "standard_hours": 49.2,
+  "answer": {
+   "actual_hours": 50.8,
+   "causes": [],
+   "group": "clean"
+  }
+ }
+]

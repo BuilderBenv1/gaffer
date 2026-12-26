@@ -122,6 +122,7 @@ def write(seed=7):
         print(f"{name}: {len(rows)}")
     (DATA / "final.json").write_text(json.dumps(build_final(), indent=1))
     (DATA / "hard.json").write_text(json.dumps(build_hard(), indent=1))
+    (DATA / "desk.json").write_text(json.dumps(build_desk(), indent=1))
 
 
 # The final test. Same trouble, but worded in ways that appear nowhere in the history or the first 40 jobs.
@@ -158,6 +159,40 @@ HARD = {
 }
 PLAIN = ["We are in no rush.", "Paint should match the gutters.", "Invoice goes to our accountant.", "Ring me after five.",
          "My neighbour suggested you.", "Budget is flexible."]
+
+
+# Round four. New wording again, under the same no-shared-words check, for the checker agent and the ten-year history.
+DESK = {
+    "access": ["It's a lighthouse, so expect a winding climb.", "Cars get as far as the farm, after that you're hiking.",
+               "The house is past a stile and two fields.", "Our loft is reached by crawling under the eaves.",
+               "You'd arrive by rope bridge."],
+    "occupied": ["It's a doctor's surgery with poorly patients in.", "It's a sound studio, booked solid.",
+                 "Couples get married here all year.", "Lorry drivers snooze in those rooms all afternoon.", "Our cattery is always busy."],
+    "dims": ["I've guessed the widths from an old brochure.", "My son got the figures off his phone.",
+             "The last owner scribbled some figures in a notebook.", "Figures are off an online advert."],
+    "galv": ["It'll sit beside a swimming pool, and I adore skinny rails.", "I love the look of a cattle trough, with rods as slim as knitting pins.",
+             "Rust is my big worry, and each spindle should be finger-width."],
+    "saw": ["Posts in the chunkiest tube you can source.", "Legs in 350 SHS.", "The beams are huge rectangular tube."],
+}
+DESK_PLAIN = ["Email suits me better than phone.", "We've used your firm in the past.", "Cheque or transfer, whichever suits.",
+              "The dog is friendly.", "Paint shade to be decided.", "No hurry at all."]
+
+
+def build_desk():
+    return build_final(5311, DESK, DESK_PLAIN, 4900)
+
+
+def build_decade(seed=11, extra=740):
+    """Ten years of history: 740 older jobs ahead of the usual 160, with the same mix of trouble."""
+    rng, jobs, notes, start = random.Random(seed), [], [], date(2016, 11, 1)
+    for i in range(extra):
+        r = rng.random()
+        c = ([rng.choice(["access", "occupied", "dims", "galv"])] if r < .38 else rng.sample(["access", "occupied", "dims", "galv"], 2) if r < .44
+             else [rng.choice(["sick", "van"])] if r < .58 else ["saw"] if r < .70 else [])
+        j, n = make_job(rng, 3001 + i, start + timedelta(days=int(i * 2980 / extra)), c)
+        jobs.append(j); notes += n
+    now = load()
+    return jobs + now[0], sorted(notes + now[1], key=lambda n: n["date"])
 
 
 def build_hard():

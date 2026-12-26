@@ -17,9 +17,11 @@ def job_line(j):
     return f"{j['id']} [{j['date']}] size {j['size']:g}, quoted {j['quoted']:g}h, actual {j['actual']:g}h: {j['enquiry']}"
 
 
-def ask(prompt, system=None):
+def ask(prompt, system=None, history=None):
+    """history: a long block that stays the same between quotes. It goes first and is cached by the provider."""
+    content = prompt if history is None else [dict(type="text", text=history, cache_control=dict(type="ephemeral")), dict(type="text", text=prompt)]
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", json.dumps(dict(
-        model=MODEL, max_tokens=2000, system=system or SYSTEM, messages=[dict(role="user", content=prompt)])).encode(),
+        model=MODEL, max_tokens=4000, system=system or SYSTEM, messages=[dict(role="user", content=content)])).encode(),
         {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01",
          "content-type": "application/json"})
     with urllib.request.urlopen(req, timeout=180) as r:
@@ -27,7 +29,9 @@ def ask(prompt, system=None):
     text = "".join(b.get("text", "") for b in d["content"])
     out = json.loads(re.search(r"\{.*\}", text, re.S).group())
     if "hours" in out: out["hours"] = float(out["hours"])
-    return out, dict(input=d["usage"]["input_tokens"], output=d["usage"]["output_tokens"])
+    u = d["usage"]
+    cached = (u.get("cache_read_input_tokens") or 0) + (u.get("cache_creation_input_tokens") or 0)  # still read, so still counted
+    return out, dict(input=u["input_tokens"] + cached, output=u["output_tokens"], **(dict(cached=u.get("cache_read_input_tokens") or 0) if history else {}))
 
 
 def base_prompt(t):

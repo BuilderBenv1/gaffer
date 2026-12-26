@@ -140,13 +140,49 @@ What still goes wrong:
 - The learning demo on the site was recorded in round two, with the earlier Gaffer and `context_search`.
 - One run, on synthetic jobs.
 
+## Round four: the quoting desk
+
+Fixed on 26 December 2026, before running it. Rounds one to three and their results stay as they are.
+
+`gaffer/desk.py` puts several agents and a person on one quote:
+
+1. **Lessons a person decides on.** The debrief agent groups what it learned into a handful of lessons. A person marks each
+   one as still true or put right since. Only then do they go into Meko's shared memory (`memory_promote`), and only those
+   are used. Gaffer reads the whole shared list for every quote. It doesn't search it, so a lesson can't be missed because the
+   customer used different words.
+2. **House rules** (`data/house-rules.md`) live in Meko's knowledge base.
+3. **A checker** goes through each quote before it goes out, and can send it back once.
+4. **The trace is the only copy of a quote's progress.** Every step starts by reading the conversation back from Meko, then
+   does the next one missing. The run stops its first quote on purpose after the lookup, then finishes it with a new request
+   that is given only the quote's ID.
+5. **The audit report is built from what Meko gives back**, not from anything the page kept.
+
+The test: ten years of history (900 jobs and 2,497 notes, made by adding 740 older jobs to the usual 160) and 40 new enquiries
+in new wording, under the same no-shared-words check as round three.
+
+- **Does the checker earn its place?** Each quote is scored before and after the check. It keeps the power to send quotes
+  back if the average error gets no worse, no more jobs are badly underquoted and no more clean jobs are overpriced.
+  Otherwise it stays as a comment for the estimator, and we say so.
+- **Does it hold up on a longer history?** We compare it with past hours only, and with pasting all ten years into every
+  prompt. We publish average error, bad underquotes, problems backed by a note, and tokens read. Cached tokens count as read.
+- One run. No changes to the test, prompts or limits after seeing results.
+
+What to know before reading the results:
+
+- The older jobs come from the same generator as the rest, so ten years holds more of the same trouble, not new kinds.
+- The debriefs cover the latest 160 jobs, and are the ones made in round three.
+- The person deciding on the lessons is Ben, playing the workshop manager. He was told about the new bandsaw.
+- Quote records go in round three's record datapack, which nothing searches.
+
+Run it at `/desk.html`, then `python -m gaffer.decisions results/round-4.json` adds the audit trail to the site.
+
 ## Run it
 
 1. In Vercel, set `ANTHROPIC_API_KEY`, `MEKO_TOKEN` and `RUN_PASSWORD` for Production, then deploy.
 2. Open `/lab.html`, enter the password and work down the steps.
 3. Download the results, save them in `results/`, and run `python -m gaffer.story results/<file>.json [file with the learning demo]` to update the site.
 
-Checks: `python -m unittest tests.test_all`. No packages needed.
+Checks: `python -m unittest tests.test_all tests.test_desk`. No packages needed.
 
 ## Decision rule, set before any results
 
@@ -161,6 +197,10 @@ Stop or rethink if `table` does as well. Don't change the test data after seeing
 | `memory_search` | One search per detail in the enquiry, plus workshop changes, across notes and lessons |
 | Conversations and traces | One per quote, with the reasons and the memory IDs behind it |
 | Artifacts | The full quote and its evidence, saved as JSON |
+| Shared memory (`memory_promote`) | Lessons a person has decided on, read by every agent that works on a quote (round four) |
+| Knowledge base | The house rules (round four) |
+| `conversation_get`, `session_id`, `seed` | Read a quote back, reopen it by its own ID, and never store a step twice (round four) |
+| `track_token_usage` | Tokens for each agent's step, on the quote's own trace (round four) |
 | Separate datapacks | Shop notes, lessons and quote records, so an agent can't mistake its own quotes for shop knowledge |
 
 ## Still to build
@@ -170,3 +210,7 @@ Stop or rethink if `table` does as well. Don't change the test data after seeing
   Postgres 16. It hasn't run on AMP, and the recorded tests used SQLite. AMP only accepts connections from listed
   addresses, so it suits a computer or server with a fixed one, not Vercel's changing ones.
 - Demo video under 5 minutes, screenshots, thumbnail
+
+## Licence
+
+MIT. See `LICENSE`. The Archivo font in `public/fonts` has its own licence, the SIL Open Font License.

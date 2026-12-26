@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Gaffer: the quoting desk</title><link rel="stylesheet" href="/lab.css"></head><body><main>
+<p><a href="/">Back to Gaffer</a></p><h1>The quoting desk</h1>
+<p class="mute">Round four. Live Meko and live Claude, on ten years of made-up jobs. It needs a password because each run costs money.</p>
+<section><h2>1. Check the keys</h2><form id="f"><label for="pw">Run password</label><br><input id="pw" type="password" autocomplete="off"> <button>Check</button></form><p id="keys" class="mute"></p></section>
+<section><h2>2. Run it</h2><p>One press. It loads the notes, then stops once so you can read the lessons and decide which still hold. After that it carries on by itself.</p>
+<button id="go" disabled>Run it</button><button id="stop" class="alt" disabled>Stop</button><p id="awake" class="mute"></p><ul id="list"></ul><p id="msg" class="mute" aria-live="polite">Enter the run password to start.</p></section>
+<section id="review" hidden><h2>Which of these still hold?</h2>
+<p>You're the workshop manager. The debriefs suggest these lessons. Nothing is used in a quote until you've decided. One thing you'd know: the firm bought a new bandsaw on 1 June 2026, and it cuts heavy box section square.</p>
+<div id="lessons"></div><p><label for="by">Your name</label><br><input id="by" autocomplete="given-name"></p><button id="decide">Save my decisions</button></section>
+<section><h2>3. Send the results</h2><button id="save">Download results</button><div class="wrap"><table><thead><tr><th>Version</th><th>Average error</th><th>Underquoted by over 10%</th><th>Clean jobs overpriced</th><th>Fooled by fixed problem</th><th>Problems backed by a shop note</th><th>Tokens in</th></tr></thead><tbody id="out"></tbody></table></div></section>
+</main><script src="/desk.js"></script></body></html>

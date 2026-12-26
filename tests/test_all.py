@@ -91,7 +91,7 @@ class T(unittest.TestCase):
         small = set("that this with from have will your what when they them then than only over some very must please quote site".split())
         stems = lambda s: {w[:4] for w in re.findall(r"[a-z]{4,}", s.lower()) if w not in small}
         old = stems(" ".join([n["text"] for n in self.notes] + [j["enquiry"] for j in self.jobs + self.tests]))
-        shared = {line: stems(line) & old for v in [*dataset.HARD.values(), dataset.PLAIN] for line in v if stems(line) & old}
+        shared = {line: stems(line) & old for v in [*dataset.HARD.values(), dataset.PLAIN, *dataset.DESK.values(), dataset.DESK_PLAIN] for line in v if stems(line) & old}
         self.assertEqual(shared, {})
     def test_reason_without_the_note_does_not_count_as_explained(self):
         t = next(t for t in self.tests if t["answer"]["causes"] == ["galv"]); n = next(n for n in self.notes if n["job_id"] == "J0021" and "zinc" in n["text"])
