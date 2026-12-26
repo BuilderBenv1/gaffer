@@ -1,4 +1,4 @@
-"""python -m gaffer.cli refs | load | run <none|table|all_notes|meko> [--limit N] | report"""
+"""python -m gaffer.cli refs | postgres | load | run <none|table|all_notes|meko> [--limit N] | report"""
 import json, os, sys, time
 from pathlib import Path
 
@@ -10,7 +10,7 @@ if _env.exists():  # must happen before the imports below read their settings
             if _v.strip(): os.environ.setdefault(_k.strip(), _v.strip().strip('"'))
 
 from . import dataset
-from .db import Jobs
+from .db import Jobs, same_answers
 from .estimator import MODEL, note_line, quote
 from .meko import Meko
 from .score import score
@@ -33,6 +33,10 @@ def main(a):
     jobs, notes, tests = dataset.load()
     if a[:1] == ["refs"]:
         for k, r in refs(jobs, tests).items(): print(k, json.dumps(score(r, tests)), sep="\n  ")
+    elif a[:1] == ["postgres"]:
+        url = os.environ.get("DATABASE_URL")
+        if not url: sys.exit("Put the Postgres address in .env as DATABASE_URL first.")
+        print(f"160 jobs in Postgres. {same_answers(url)} lookups checked, all the same as SQLite.")
     elif a[:1] == ["load"]:
         m = Meko(agent="shop-floor")
         print("datapack", m.new_datapack(f"gaffer-{int(time.time())}"))

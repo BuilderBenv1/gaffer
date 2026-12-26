@@ -52,6 +52,10 @@ def act(b):
                     model=estimator.MODEL, notes=len(notes), practice=[t["id"] for t in tests],
                     hard=[t["id"] for t in dataset.load("hard")[2]],
                     debriefs=[j["id"] for j in jobs if j["actual_hours"] > j["quoted_hours"] * (1 + debrief.WORTH_A_LOOK)])
+    if a == "postgres":  # which of Meko's own Postgres (AMP) tools does this account have?
+        tools = Meko().rpc("tools/list").get("tools", [])
+        return dict(total=len(tools), amp=[dict(name=t["name"], description=t.get("description", ""), args=t.get("inputSchema"))
+                                           for t in tools if t["name"].startswith("amp")])
     if a == "packs":
         when = time.strftime("%d%b-%H%M")
         return {k: Meko(agent=k).new_datapack(f"gaffer-{k}-{when}") for k in ("shop", "lessons", "record")}

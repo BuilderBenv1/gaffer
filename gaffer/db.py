@@ -1,14 +1,16 @@
 """Job hours. Uses Postgres when DATABASE_URL is set (needs psycopg), else SQLite in memory."""
 import os, sqlite3
 
+TESTS = ("heldout", "final", "hard")
+
 SCHEMA = """CREATE TABLE IF NOT EXISTS jobs (
- id TEXT PRIMARY KEY, job_date TEXT NOT NULL, type TEXT NOT NULL, size REAL NOT NULL,
- enquiry TEXT NOT NULL, quoted_hours REAL NOT NULL, actual_hours REAL)"""
+ id TEXT PRIMARY KEY, job_date TEXT NOT NULL, type TEXT NOT NULL, size DOUBLE PRECISION NOT NULL,
+ enquiry TEXT NOT NULL, quoted_hours DOUBLE PRECISION NOT NULL, actual_hours DOUBLE PRECISION)"""
 
 
 class Jobs:
-    def __init__(self, rows=()):
-        url = os.environ.get("DATABASE_URL")
+    def __init__(self, rows=(), url=None):
+        url = os.environ.get("DATABASE_URL") if url is None else url
         if url:
             import psycopg
             self.c, self.p = psycopg.connect(url, autocommit=True), "%s"
@@ -42,3 +44,20 @@ class Jobs:
     def __del__(self):
         try: self.close()
         except Exception: pass
+
+
+def same_answers(url):
+    """Load the job hours into Postgres and check every lookup the tests make matches SQLite. Returns lookups checked."""
+    from . import dataset
+    jobs = dataset.load()[0]
+    pg, lite = Jobs(jobs, url), Jobs(jobs, "")
+    n = pg.q("SELECT COUNT(*) FROM jobs")[0][0]
+    if n != len(jobs): raise RuntimeError(f"Postgres holds {n} jobs, expected {len(jobs)}. Use an empty database.")
+    checked = 0
+    for test in TESTS:
+        for t in dataset.load(test)[2]:
+            if pg.similar(t["type"], t["size"]) != lite.similar(t["type"], t["size"]): raise RuntimeError(f"{t['id']} differs")
+            checked += 1
+    ids = [j["id"] for j in jobs]
+    if pg.by_ids(ids) != lite.by_ids(ids): raise RuntimeError("job records differ")
+    return checked

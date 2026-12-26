@@ -165,5 +165,8 @@ Stop or rethink if `table` does as well. Don't change the test data after seeing
 
 ## Still to build
 
-- Job hours in Postgres inside Meko Cloud (the code takes a `DATABASE_URL`, but this is untested)
+- Job hours in Meko's own Postgres (AMP). The code is ready: set `DATABASE_URL`, install `psycopg[binary]` and run
+  `python -m gaffer.cli postgres`, which loads the 160 jobs and checks 120 lookups against SQLite. That passes on plain
+  Postgres 16. It hasn't run on AMP, and the recorded tests used SQLite. AMP only accepts connections from listed
+  addresses, so it suits a computer or server with a fixed one, not Vercel's changing ones.
 - Demo video under 5 minutes, screenshots, thumbnail
