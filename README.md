@@ -201,10 +201,11 @@ Run it at `/desk.html`, then `python -m gaffer.decisions results/round-4.json` a
 ## Run it
 
 1. In Vercel, set `ANTHROPIC_API_KEY`, `MEKO_TOKEN` and `RUN_PASSWORD` for Production, then deploy.
+   `RUN_PASSWORD` needs at least 16 characters. Without one, live runs stay off.
 2. Open `/lab.html`, enter the password and work down the steps.
 3. Download the results, save them in `results/`, and run `python -m gaffer.story results/<file>.json [file with the learning demo]` to update the site.
 
-Checks: `python -m unittest tests.test_all tests.test_desk`. No packages needed.
+Checks: `python -m unittest tests.test_all tests.test_desk tests.test_api`. No packages needed.
 
 ## Decision rule, set before any results
 

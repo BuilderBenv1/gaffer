@@ -185,7 +185,8 @@ class handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         want = os.environ.get("RUN_PASSWORD", "")
-        if not want: return self.reply(503, dict(error="RUN_PASSWORD isn't set in Vercel yet."))
+        if len(want) < 16:  # the site is public and every run costs money, so a short password switches the live runs off
+            return self.reply(503, dict(error="Live runs are switched off. To turn them on, set RUN_PASSWORD in Vercel to at least 16 characters and redeploy."))
         if not hmac.compare_digest(self.headers.get("X-Run-Password", "").encode(), want.encode()):
             return self.reply(401, dict(error="Wrong password."))
         try:
