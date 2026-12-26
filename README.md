@@ -112,14 +112,39 @@ Fixed on 24 December 2026, before running it:
 
 **Change on 26 December 2026.** The run stopped partway when the free allowance of 1,000 `context_search` calls ran out.
 Gaffer now uses `memory_search`, which looks through memories only. That is all Gaffer used from the other call. Practice
-and both Meko versions restart from zero on the new search, and the rules above stay as they were. The quotes made before
-the change are kept in the results file under `setAside`. Rounds one and two used `context_search`.
+and both Meko versions restart from zero on the new search, and the rules above stay as they were. The full test was then
+run from a clean start: new datapacks, new debriefs and all four versions. Rounds one and two used `context_search`.
+
+### Results, round three
+
+Run on 26 December 2026 with claude-sonnet-5-6. Raw quotes: `results/round-3.json`. Practice passed the gate first
+(4.3%, 0 badly underquoted, 28 of 28 backed).
+
+| Version | Average error | Underquoted by over 10% | Clean jobs overpriced by over 10% | Overpriced for a fixed problem | Problems backed by a shop note | Tokens in, per quote |
+|---|---|---|---|---|---|---|
+| Hours table | 10.0% | 11 of 40 | 2 of 10 | 4 of 6 | 0 of 28 | 822 |
+| Meko, shop notes only | 5.3% | 3 of 40 | 1 of 10 | 0 of 6 | 20 of 28 | 4,254 |
+| **Gaffer (slimmer)** | **4.6%** | **3 of 40** | **1 of 10** | **0 of 6** | **23 of 28** | **3,624** |
+| Every note pasted in | 4.8% | 4 of 40 | 1 of 10 | 0 of 6 | 24 of 28 | 25,797 |
+
+By the rule above, we enter the slimmer Gaffer. It beats the hours table by 5.4 points (95% bootstrap interval 2.8 to
+8.1). Its accuracy can't be told apart from shop notes alone (0.7 points, -1.1 to 2.7) or from pasting everything in.
+
+What still goes wrong:
+
+- Two of the three bad underquotes said "I paced it out, roughly nine strides". Gaffer didn't tie that to past trouble
+  with sizes the shop hadn't measured itself. On one it did warn the estimator to measure first.
+- The third had two problems at once. Gaffer priced the ferry but not the exams in the hall, because the customer was in
+  no rush, so it assumed the work could wait until they were over.
+- The one clean job marked as overpriced had no hours added. The standard price was 11% over because the job ran quick.
+- The learning demo on the site was recorded in round two, with the earlier Gaffer and `context_search`.
+- One run, on synthetic jobs.
 
 ## Run it
 
 1. In Vercel, set `ANTHROPIC_API_KEY`, `MEKO_TOKEN` and `RUN_PASSWORD` for Production, then deploy.
 2. Open `/lab.html`, enter the password and work down the steps.
-3. Download the results, save them in `results/`, and run `python -m gaffer.story results/<file>.json` to update the site.
+3. Download the results, save them in `results/`, and run `python -m gaffer.story results/<file>.json [file with the learning demo]` to update the site.
 
 Checks: `python -m unittest tests.test_all`. No packages needed.
 

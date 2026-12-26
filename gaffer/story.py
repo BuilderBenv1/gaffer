@@ -36,18 +36,23 @@ def tell(q, t, jobs, notes, others):
                 others=others)
 
 
-def build(path):
+def build(path, demo=None):
+    """demo: another results file to take the learning demo from, if this one doesn't hold it."""
     s = json.loads(Path(path).read_text())
-    second = s.get("v") == 2
-    rows, main = (s["rows"]["final"], "gaffer") if second else (s["rows"], "meko")
-    jobs, notes, tests = dataset.load("final" if second else "heldout")
+    v = s.get("v", 1)
+    rows, main, test = {1: (s["rows"], "meko", "heldout"), 2: (s["rows"].get("final"), "gaffer", "final"),
+                        3: (s["rows"].get("hard"), "lean", "hard")}[v]
+    jobs, notes, tests = dataset.load(test)
     lessons = [x for d in s.get("debriefs", {}).values() for x in d["lessons"]]
-    return dict(round=2 if second else 1, main=main, model=s["model"], jobs=len(jobs), notes=len(notes),
-        scores={a: score(list(r.values()), tests, notes) for a, r in rows.items()},
-        quotes=[tell(rows[main][t["id"]], t, jobs, notes, {a: r[t["id"]]["hours"] for a, r in rows.items() if a != main}) for t in tests],
+    scores = {a: score(list(r.values()), tests, notes) for a, r in rows.items()}
+    scores["standard"] = score([dict(id=t["id"], hours=t["standard_hours"]) for t in tests], tests, notes)
+    quotes = [tell(rows[main][t["id"]], t, jobs, notes, {a: r[t["id"]]["hours"] for a, r in rows.items() if a != main}) for t in tests]
+    if main == "lean":  # it skips the general "what went wrong" question
+        for q in quotes: q["asked"].pop(-2)
+    return dict(round=v, main=main, model=s["model"], jobs=len(jobs), notes=len(notes), scores=scores, quotes=quotes,
         lessons=len(lessons), bad_luck=sum(len(d["bad_luck"]) for d in s.get("debriefs", {}).values()),
-        lesson=next((x for x in lessons if re.search("dippers|zinc", x["quote"])), None), loop=s.get("loop"))
+        loop=s.get("loop") or (json.loads(Path(demo).read_text())["loop"] if demo else None))
 
 
 if __name__ == "__main__":
-    OUT.write_text(json.dumps(build(sys.argv[1]), ensure_ascii=False)); print(OUT, OUT.stat().st_size)
+    OUT.write_text(json.dumps(build(*sys.argv[1:3]), ensure_ascii=False)); print(OUT, OUT.stat().st_size)
