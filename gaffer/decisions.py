@@ -19,6 +19,7 @@ def build(path):
         steps, cited = [], set()
         for x in a["steps"]:
             y = {k: x[k] for k in ("step", "agent", "said", "why", "at", "hours", "send_back", "points", "verdict", "details", "message_id") if k in x}
+            y["at"] = (x["at"] or "").replace(" ", "T")[:23] + "Z"  # Meko gives UTC with a space, which some phones can't read
             if "reasons" in x: y["reasons"] = x["reasons"]; cited |= {j for r in x["reasons"] for j in r["job_ids"]}
             if x["step"] == "look up": y["changes"] = x["changes"][:6]
             if x.get("usage"): y["tokens"] = x["usage"]["input"] + x["usage"]["output"]

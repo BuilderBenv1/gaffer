@@ -174,6 +174,28 @@ What to know before reading the results:
 - The person deciding on the lessons is Ben, playing the workshop manager. He was told about the new bandsaw.
 - Quote records go in round three's record datapack, which nothing searches.
 
+### Results, round four
+
+Run once on 26 December 2026 on Meko Cloud with claude-sonnet-5-6. Raw results: `results/round-4.json`. The Gaffer rows are
+scored from what Meko gave back for each quote.
+
+| Version | Average error | Underquoted by over 10% | Clean jobs overpriced by over 10% | Overpriced for a fixed problem | Problems backed by a shop note | Tokens in, per quote |
+|---|---|---|---|---|---|---|
+| Past hours only | 11.6% | 12 of 40 | 2 of 10 | 4 of 6 | 0 of 28 | 815 |
+| Gaffer, before the check | 5.5% | 4 of 40 | 0 of 10 | 0 of 6 | 24 of 28 | 4,465 |
+| **Gaffer, checked** | **5.5%** | **4 of 40** | **0 of 10** | **0 of 6** | **24 of 28** | **9,293** |
+| Ten years pasted in | 4.0% | 2 of 40 | 0 of 10 | 0 of 6 | 26 of 28 | 141,790 |
+
+- **It holds up on a longer history.** Gaffer beats past hours by 6.1 points (95% bootstrap interval 2.8 to 9.5).
+- **Pasting everything in was more accurate**, by 1.5 points (0.5 to 2.9). Gaffer read 93% less, or 97% less without the check.
+- **The checker changed no hours.** It sent back one quote, and the second look came to the same number. Under the rule above
+  it keeps the power to send quotes back, because nothing got worse. It hasn't earned its place on accuracy, and it doubles the
+  tokens. On J4926 its summary said 53.6 hours when the quote was 41.2.
+- **Three of the four bad misses came with the right question** (J4908, J4925, J4926). The estimator left the hours alone, said
+  what to confirm with the customer and gave the hours to add. The fourth (J4916) added nothing and only the checker raised it.
+- **Stop and carry on worked.** J4900 was stopped after its lookup and finished by a new request about 30 seconds later.
+- The person marked the old saw lesson as put right and kept the other four. No quote charged for the old saw.
+
 Run it at `/desk.html`, then `python -m gaffer.decisions results/round-4.json` adds the audit trail to the site.
 
 ## Run it
